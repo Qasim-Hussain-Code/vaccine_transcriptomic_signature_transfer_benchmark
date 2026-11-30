@@ -1,0 +1,900 @@
+cohort,gsm,title,subject,day,day_actual,used,reason,qc_correlation,qc_robust_z,sample_key
+flu_chi_2009,GSM1147758,PBMC_200_day0,200,0,0,True,,0.9943,0.1009,200_d0
+flu_chi_2009,GSM1147759,PBMC_200_day1,200,1,1,True,,0.9823,-0.7067,200_d1
+flu_chi_2009,GSM1147760,PBMC_200_day70,200,70,70,False,day not used by any regime,0.9938,0.06792,
+flu_chi_2009,GSM1147761,PBMC_200_day7,200,7,7,True,,0.9948,0.1348,200_d7
+flu_chi_2009,GSM1147762,PBMC_200_day-7,200,-7,-7,False,day not used by any regime,0.9951,0.1592,
+flu_chi_2009,GSM1147763,PBMC_201_day0,201,0,0,True,,0.9958,0.2073,201_d0
+flu_chi_2009,GSM1147764,PBMC_201_day1,201,1,1,True,,0.9954,0.1744,201_d1
+flu_chi_2009,GSM1147765,PBMC_201_day70,201,70,70,False,day not used by any regime,0.9929,0.009304,
+flu_chi_2009,GSM1147766,PBMC_201_day7,201,7,7,True,,0.9962,0.2304,201_d7
+flu_chi_2009,GSM1147767,PBMC_201_day-7,201,-7,-7,False,day not used by any regime,0.9875,-0.3571,
+flu_chi_2009,GSM1147768,PBMC_202_day0,202,0,0,True,,0.995,0.1491,202_d0
+flu_chi_2009,GSM1147769,PBMC_202_day1,202,1,1,True,,0.9957,0.1984,202_d1
+flu_chi_2009,GSM1147770,PBMC_202_day70,202,70,70,False,day not used by any regime,0.9932,0.02679,
+flu_chi_2009,GSM1147771,PBMC_202_day7,202,7,7,True,,0.995,0.1509,202_d7
+flu_chi_2009,GSM1147772,PBMC_202_day-7,202,-7,-7,False,day not used by any regime,0.994,0.08308,
+flu_chi_2009,GSM1147773,PBMC_204_day0,204,0,0,True,,0.9919,-0.05828,204_d0
+flu_chi_2009,GSM1147774,PBMC_204_day1,204,1,1,True,,0.9933,0.0341,204_d1
+flu_chi_2009,GSM1147775,PBMC_204_day70,204,70,70,False,day not used by any regime,0.9954,0.179,
+flu_chi_2009,GSM1147776,PBMC_204_day7,204,7,7,True,,0.9943,0.1026,204_d7
+flu_chi_2009,GSM1147777,PBMC_204_day-7,204,-7,-7,False,day not used by any regime,0.9902,-0.174,
+flu_chi_2009,GSM1147778,PBMC_205_day0,205,0,0,True,,0.9949,0.1442,205_d0
+flu_chi_2009,GSM1147779,PBMC_205_day1,205,1,1,True,,0.9921,-0.04639,205_d1
+flu_chi_2009,GSM1147780,PBMC_205_day70,205,70,70,False,day not used by any regime,0.9939,0.07285,
+flu_chi_2009,GSM1147781,PBMC_205_day7,205,7,7,True,,0.9943,0.1029,205_d7
+flu_chi_2009,GSM1147782,PBMC_205_day-7,205,-7,-7,False,day not used by any regime,0.9771,-1.058,
+flu_chi_2009,GSM1147783,PBMC_206_day0,206,0,0,True,,0.9937,0.06373,206_d0
+flu_chi_2009,GSM1147784,PBMC_206_day1,206,1,1,True,,0.9934,0.04559,206_d1
+flu_chi_2009,GSM1147785,PBMC_206_day70,206,70,70,False,day not used by any regime,0.9955,0.1821,
+flu_chi_2009,GSM1147786,PBMC_206_day7,206,7,7,True,,0.9941,0.08857,206_d7
+flu_chi_2009,GSM1147787,PBMC_206_day-7,206,-7,-7,False,day not used by any regime,0.9949,0.1416,
+flu_chi_2009,GSM1147788,PBMC_207_day0,207,0,0,True,,0.9907,-0.1412,207_d0
+flu_chi_2009,GSM1147789,PBMC_207_day1,207,1,1,True,,0.9922,-0.04062,207_d1
+flu_chi_2009,GSM1147790,PBMC_207_day70,207,70,70,False,day not used by any regime,0.9915,-0.08271,
+flu_chi_2009,GSM1147791,PBMC_207_day-7,207,-7,-7,False,day not used by any regime,0.9924,-0.0262,
+flu_chi_2009,GSM1147792,PBMC_209_day0,209,0,0,True,,0.9855,-0.4905,209_d0
+flu_chi_2009,GSM1147793,PBMC_209_day1,209,1,1,True,,0.9925,-0.01967,209_d1
+flu_chi_2009,GSM1147794,PBMC_209_day70,209,70,70,False,day not used by any regime,0.9951,0.1585,
+flu_chi_2009,GSM1147795,PBMC_209_day-7,209,-7,-7,False,day not used by any regime,0.9901,-0.1807,
+flu_chi_2009,GSM1147796,PBMC_212_day0,212,0,0,True,,0.9946,0.1251,212_d0
+flu_chi_2009,GSM1147797,PBMC_212_day1,212,1,1,True,,0.9937,0.0639,212_d1
+flu_chi_2009,GSM1147798,PBMC_212_day70,212,70,70,False,day not used by any regime,0.9944,0.1089,
+flu_chi_2009,GSM1147799,PBMC_212_day7,212,7,7,True,,0.9941,0.09269,212_d7
+flu_chi_2009,GSM1147800,PBMC_212_day-7,212,-7,-7,False,day not used by any regime,0.9948,0.1353,
+flu_chi_2009,GSM1147801,PBMC_213_day0,213,0,0,True,,0.9946,0.1242,213_d0
+flu_chi_2009,GSM1147802,PBMC_213_day1,213,1,1,True,,0.9932,0.02988,213_d1
+flu_chi_2009,GSM1147803,PBMC_213_day70,213,70,70,False,day not used by any regime,0.9944,0.1093,
+flu_chi_2009,GSM1147804,PBMC_213_day7,213,7,7,True,,0.9941,0.09118,213_d7
+flu_chi_2009,GSM1147805,PBMC_213_day-7,213,-7,-7,False,day not used by any regime,0.995,0.1505,
+flu_chi_2009,GSM1147806,PBMC_215_day0,215,0,0,True,,0.9958,0.2067,215_d0
+flu_chi_2009,GSM1147807,PBMC_215_day1,215,1,1,True,,0.9949,0.1428,215_d1
+flu_chi_2009,GSM1147808,PBMC_215_day70,215,70,70,False,day not used by any regime,0.9924,-0.02842,
+flu_chi_2009,GSM1147809,PBMC_215_day7,215,7,7,True,,0.9955,0.1849,215_d7
+flu_chi_2009,GSM1147810,PBMC_215_day-7,215,-7,-7,False,day not used by any regime,0.9946,0.1202,
+flu_chi_2009,GSM1147811,PBMC_217_day0,217,0,0,True,,0.9919,-0.05948,217_d0
+flu_chi_2009,GSM1147812,PBMC_217_day1,217,1,1,True,,0.9911,-0.1137,217_d1
+flu_chi_2009,GSM1147813,PBMC_217_day70,217,70,70,False,day not used by any regime,0.9933,0.03312,
+flu_chi_2009,GSM1147814,PBMC_217_day7,217,7,7,True,,0.9908,-0.1338,217_d7
+flu_chi_2009,GSM1147815,PBMC_217_day-7,217,-7,-7,False,day not used by any regime,0.9922,-0.03803,
+flu_chi_2009,GSM1147816,PBMC_218_day0,218,0,0,True,,0.9953,0.1673,218_d0
+flu_chi_2009,GSM1147817,PBMC_218_day1,218,1,1,True,,0.9953,0.1672,218_d1
+flu_chi_2009,GSM1147818,PBMC_218_day70,218,70,70,False,day not used by any regime,0.9946,0.1231,
+flu_chi_2009,GSM1147819,PBMC_218_day7,218,7,7,True,,0.9935,0.04945,218_d7
+flu_chi_2009,GSM1147820,PBMC_218_day-7,218,-7,-7,False,day not used by any regime,0.9937,0.06209,
+flu_chi_2009,GSM1147821,PBMC_221_day0,221,0,0,False,subject has no response label,0.9897,-0.2055,
+flu_chi_2009,GSM1147822,PBMC_221_day1,221,1,1,False,subject has no response label,0.9886,-0.281,
+flu_chi_2009,GSM1147823,PBMC_221_day7,221,7,7,False,subject has no response label,0.9902,-0.1727,
+flu_chi_2009,GSM1147824,PBMC_221_day-7,221,-7,-7,False,subject has no response label,0.9902,-0.175,
+flu_chi_2009,GSM1147825,PBMC_222_day0,222,0,0,True,,0.9933,0.03467,222_d0
+flu_chi_2009,GSM1147826,PBMC_222_day1,222,1,1,True,,0.9967,0.2678,222_d1
+flu_chi_2009,GSM1147827,PBMC_222_day70,222,70,70,False,day not used by any regime,0.9953,0.1726,
+flu_chi_2009,GSM1147828,PBMC_222_day7,222,7,7,True,,0.9951,0.1582,222_d7
+flu_chi_2009,GSM1147829,PBMC_222_day-7,222,-7,-7,False,day not used by any regime,0.9955,0.1836,
+flu_chi_2009,GSM1147830,PBMC_224_day1,224,1,1,False,subject has no response label,0.9879,-0.329,
+flu_chi_2009,GSM1147831,PBMC_224_day70,224,70,70,False,subject has no response label,0.9939,0.07417,
+flu_chi_2009,GSM1147832,PBMC_224_day7,224,7,7,False,subject has no response label,0.9738,-1.28,
+flu_chi_2009,GSM1147833,PBMC_224_day-7,224,-7,-7,False,subject has no response label,0.98,-0.8632,
+flu_chi_2009,GSM1147834,PBMC_226_day0,226,0,0,True,,0.9965,0.2497,226_d0
+flu_chi_2009,GSM1147835,PBMC_226_day1,226,1,1,True,,0.9938,0.07065,226_d1
+flu_chi_2009,GSM1147836,PBMC_226_day70,226,70,70,False,day not used by any regime,0.9953,0.1715,
+flu_chi_2009,GSM1147837,PBMC_226_day7,226,7,7,True,,0.9887,-0.2768,226_d7
+flu_chi_2009,GSM1147838,PBMC_226_day-7,226,-7,-7,False,day not used by any regime,0.9952,0.1664,
+flu_chi_2009,GSM1147839,PBMC_227_day0,227,0,0,True,,0.9927,-0.00173,227_d0
+flu_chi_2009,GSM1147840,PBMC_227_day1,227,1,1,True,,0.9877,-0.3407,227_d1
+flu_chi_2009,GSM1147841,PBMC_227_day70,227,70,70,False,day not used by any regime,0.9933,0.03659,
+flu_chi_2009,GSM1147842,PBMC_227_day7,227,7,7,True,,0.9896,-0.212,227_d7
+flu_chi_2009,GSM1147843,PBMC_227_day-7,227,-7,-7,False,day not used by any regime,0.9914,-0.09187,
+flu_chi_2009,GSM1147844,PBMC_228_day0,228,0,0,True,,0.9914,-0.09539,228_d0
+flu_chi_2009,GSM1147845,PBMC_228_day1,228,1,1,True,,0.9903,-0.1652,228_d1
+flu_chi_2009,GSM1147846,PBMC_228_day70,228,70,70,False,day not used by any regime,0.9915,-0.08359,
+flu_chi_2009,GSM1147847,PBMC_228_day7,228,7,7,True,,0.9866,-0.4185,228_d7
+flu_chi_2009,GSM1147848,PBMC_228_day-7,228,-7,-7,False,day not used by any regime,0.9921,-0.04637,
+flu_chi_2009,GSM1147849,PBMC_229_day0,229,0,0,True,,0.9938,0.06998,229_d0
+flu_chi_2009,GSM1147850,PBMC_229_day1,229,1,1,True,,0.9934,0.04278,229_d1
+flu_chi_2009,GSM1147851,PBMC_229_day70,229,70,70,False,day not used by any regime,0.9928,0.004501,
+flu_chi_2009,GSM1147852,PBMC_229_day7,229,7,7,True,,0.9957,0.1981,229_d7
+flu_chi_2009,GSM1147853,PBMC_229_day-7,229,-7,-7,False,day not used by any regime,0.993,0.01595,
+flu_chi_2009,GSM1147854,PBMC_230_day0,230,0,0,True,,0.9918,-0.06814,230_d0
+flu_chi_2009,GSM1147855,PBMC_230_day1,230,1,1,True,,0.9873,-0.3675,230_d1
+flu_chi_2009,GSM1147856,PBMC_230_day70,230,70,70,False,day not used by any regime,0.9912,-0.1048,
+flu_chi_2009,GSM1147857,PBMC_230_day7,230,7,7,True,,0.9934,0.03963,230_d7
+flu_chi_2009,GSM1147858,PBMC_230_day-7,230,-7,-7,False,day not used by any regime,0.9918,-0.06595,
+flu_chi_2009,GSM1147859,PBMC_231_day0,231,0,0,True,,0.9951,0.1559,231_d0
+flu_chi_2009,GSM1147860,PBMC_231_day1,231,1,1,True,,0.9957,0.196,231_d1
+flu_chi_2009,GSM1147861,PBMC_231_day70,231,70,70,False,day not used by any regime,0.9961,0.2265,
+flu_chi_2009,GSM1147862,PBMC_231_day7,231,7,7,True,,0.993,0.01253,231_d7
+flu_chi_2009,GSM1147863,PBMC_231_day-7,231,-7,-7,False,day not used by any regime,0.9912,-0.1054,
+flu_chi_2009,GSM1147864,PBMC_232_day0,232,0,0,True,,0.9919,-0.0604,232_d0
+flu_chi_2009,GSM1147865,PBMC_232_day1,232,1,1,True,,0.9855,-0.49,232_d1
+flu_chi_2009,GSM1147866,PBMC_232_day70,232,70,70,False,day not used by any regime,0.9943,0.1004,
+flu_chi_2009,GSM1147867,PBMC_232_day7,232,7,7,True,,0.9939,0.07736,232_d7
+flu_chi_2009,GSM1147868,PBMC_232_day-7,232,-7,-7,False,day not used by any regime,0.9927,-0.00584,
+flu_chi_2009,GSM1147869,PBMC_233_day0,233,0,0,True,,0.9939,0.07695,233_d0
+flu_chi_2009,GSM1147870,PBMC_233_day1,233,1,1,True,,0.9923,-0.02924,233_d1
+flu_chi_2009,GSM1147871,PBMC_233_day70,233,70,70,False,day not used by any regime,0.9921,-0.04268,
+flu_chi_2009,GSM1147872,PBMC_233_day7,233,7,7,True,,0.9935,0.05016,233_d7
+flu_chi_2009,GSM1147873,PBMC_233_day-7,233,-7,-7,False,day not used by any regime,0.9895,-0.2195,
+flu_chi_2009,GSM1147874,PBMC_234_day0,234,0,0,True,,0.992,-0.05413,234_d0
+flu_chi_2009,GSM1147875,PBMC_234_day1,234,1,1,True,,0.9832,-0.6425,234_d1
+flu_chi_2009,GSM1147876,PBMC_234_day70,234,70,70,False,day not used by any regime,0.9919,-0.05585,
+flu_chi_2009,GSM1147877,PBMC_234_day7,234,7,7,True,,0.99,-0.1867,234_d7
+flu_chi_2009,GSM1147878,PBMC_234_day-7,234,-7,-7,False,day not used by any regime,0.9904,-0.1576,
+flu_chi_2009,GSM1147879,PBMC_235_day0,235,0,0,True,,0.9931,0.02087,235_d0
+flu_chi_2009,GSM1147880,PBMC_235_day1,235,1,1,True,,0.9926,-0.0121,235_d1
+flu_chi_2009,GSM1147881,PBMC_235_day70,235,70,70,False,day not used by any regime,0.9928,9.621e-05,
+flu_chi_2009,GSM1147882,PBMC_235_day7,235,7,7,True,,0.9928,-0.001206,235_d7
+flu_chi_2009,GSM1147883,PBMC_235_day-7,235,-7,-7,False,day not used by any regime,0.9925,-0.01762,
+flu_chi_2009,GSM1147884,PBMC_236_day0,236,0,0,True,,0.9882,-0.3081,236_d0
+flu_chi_2009,GSM1147885,PBMC_236_day1,236,1,1,True,,0.9803,-0.8415,236_d1
+flu_chi_2009,GSM1147886,PBMC_236_day70,236,70,70,False,day not used by any regime,0.9892,-0.2401,
+flu_chi_2009,GSM1147887,PBMC_236_day7,236,7,7,True,,0.9879,-0.3284,236_d7
+flu_chi_2009,GSM1147888,PBMC_237_day0,237,0,0,False,subject has no response label,0.9961,0.2242,
+flu_chi_2009,GSM1147889,PBMC_237_day1,237,1,1,False,subject has no response label,0.9928,-9.621e-05,
+flu_chi_2009,GSM1147890,PBMC_237_day7,237,7,7,False,subject has no response label,0.9962,0.2316,
+flu_chi_2009,GSM1147891,PBMC_237_day-7,237,-7,-7,False,subject has no response label,0.9952,0.1604,
+flu_chi_2009,GSM1147892,PBMC_241_day0,241,0,0,True,,0.9941,0.09086,241_d0
+flu_chi_2009,GSM1147893,PBMC_241_day1,241,1,1,True,,0.9917,-0.07405,241_d1
+flu_chi_2009,GSM1147894,PBMC_241_day70,241,70,70,False,day not used by any regime,0.9935,0.0474,
+flu_chi_2009,GSM1147895,PBMC_241_day7,241,7,7,True,,0.9909,-0.1233,241_d7
+flu_chi_2009,GSM1147896,PBMC_241_day-7,241,-7,-7,False,day not used by any regime,0.9813,-0.7766,
+flu_chi_2009,GSM1147897,PBMC_242_day1,242,1,1,False,subject has no response label,0.9893,-0.2346,
+flu_chi_2009,GSM1147898,PBMC_242_day70,242,70,70,False,subject has no response label,0.9849,-0.5282,
+flu_chi_2009,GSM1147899,PBMC_242_day7,242,7,7,False,subject has no response label,0.9923,-0.03168,
+flu_chi_2009,GSM1147900,PBMC_243_day1,243,1,1,False,subject has no response label,0.9936,0.05753,
+flu_chi_2009,GSM1147901,PBMC_243_day70,243,70,70,False,subject has no response label,0.9907,-0.1426,
+flu_chi_2009,GSM1147902,PBMC_243_day7,243,7,7,False,subject has no response label,0.9943,0.1033,
+flu_chi_2009,GSM1147903,PBMC_244_day0,244,0,0,True,,0.9926,-0.009755,244_d0
+flu_chi_2009,GSM1147904,PBMC_244_day1,244,1,1,True,,0.9919,-0.06091,244_d1
+flu_chi_2009,GSM1147905,PBMC_244_day70,244,70,70,False,day not used by any regime,0.9908,-0.1305,
+flu_chi_2009,GSM1147906,PBMC_244_day7,244,7,7,True,,0.9945,0.1177,244_d7
+flu_chi_2009,GSM1147907,PBMC_244_day-7,244,-7,-7,False,day not used by any regime,0.9949,0.1461,
+flu_chi_2009,GSM1147908,PBMC_245_day0,245,0,0,True,,0.9939,0.07762,245_d0
+flu_chi_2009,GSM1147909,PBMC_245_day1,245,1,1,True,,0.9921,-0.04272,245_d1
+flu_chi_2009,GSM1147910,PBMC_245_day70,245,70,70,False,day not used by any regime,0.9957,0.197,
+flu_chi_2009,GSM1147911,PBMC_245_day7,245,7,7,True,,0.995,0.1509,245_d7
+flu_chi_2009,GSM1147912,PBMC_245_day-7,245,-7,-7,False,day not used by any regime,0.9957,0.2002,
+flu_chi_2009,GSM1147913,PBMC_246_day0,246,0,0,True,,0.9956,0.1925,246_d0
+flu_chi_2009,GSM1147914,PBMC_246_day1,246,1,1,True,,0.9923,-0.03436,246_d1
+flu_chi_2009,GSM1147915,PBMC_246_day70,246,70,70,False,day not used by any regime,0.9953,0.1672,
+flu_chi_2009,GSM1147916,PBMC_246_day7,246,7,7,True,,0.9953,0.1733,246_d7
+flu_chi_2009,GSM1147917,PBMC_246_day-7,246,-7,-7,False,day not used by any regime,0.993,0.01522,
+flu_chi_2009,GSM1147918,PBMC_247_day0,247,0,0,True,,0.9951,0.1578,247_d0
+flu_chi_2009,GSM1147919,PBMC_247_day1,247,1,1,True,,0.994,0.08535,247_d1
+flu_chi_2009,GSM1147920,PBMC_247_day70,247,70,70,False,day not used by any regime,0.9952,0.161,
+flu_chi_2009,GSM1147921,PBMC_247_day7,247,7,7,True,,0.9903,-0.1692,247_d7
+flu_chi_2009,GSM1147922,PBMC_247_day-7,247,-7,-7,False,day not used by any regime,0.9961,0.2276,
+flu_chi_2009,GSM1147923,PBMC_248_day7,248,7,7,False,subject has no response label,0.9916,-0.08148,
+flu_chi_2009,GSM1147924,PBMC_248_day-7,248,-7,-7,False,subject has no response label,0.9854,-0.4966,
+flu_chi_2009,GSM1147925,PBMC_249_day0,249,0,0,True,,0.9885,-0.2884,249_d0
+flu_chi_2009,GSM1147926,PBMC_249_day1,249,1,1,True,,0.9933,0.03483,249_d1
+flu_chi_2009,GSM1147927,PBMC_249_day70,249,70,70,False,day not used by any regime,0.9928,0.00512,
+flu_chi_2009,GSM1147928,PBMC_249_day7,249,7,7,True,,0.995,0.1531,249_d7
+flu_chi_2009,GSM1147929,PBMC_249_day-7,249,-7,-7,False,day not used by any regime,0.9935,0.04972,
+flu_chi_2009,GSM1147930,PBMC_250_day0,250,0,0,True,,0.9939,0.0783,250_d0
+flu_chi_2009,GSM1147931,PBMC_250_day1,250,1,1,True,,0.9906,-0.1437,250_d1
+flu_chi_2009,GSM1147932,PBMC_250_day70,250,70,70,False,day not used by any regime,0.9941,0.09021,
+flu_chi_2009,GSM1147933,PBMC_250_day7,250,7,7,True,,0.992,-0.05151,250_d7
+flu_chi_2009,GSM1147934,PBMC_250_day-7,250,-7,-7,False,day not used by any regime,0.9938,0.07094,
+flu_chi_2009,GSM1147935,PBMC_251_day0,251,0,0,True,,0.9926,-0.009434,251_d0
+flu_chi_2009,GSM1147936,PBMC_251_day1,251,1,1,True,,0.9922,-0.04143,251_d1
+flu_chi_2009,GSM1147937,PBMC_251_day70,251,70,70,False,day not used by any regime,0.994,0.08433,
+flu_chi_2009,GSM1147938,PBMC_251_day7,251,7,7,True,,0.9917,-0.07433,251_d7
+flu_chi_2009,GSM1147939,PBMC_251_day-7,251,-7,-7,False,day not used by any regime,0.9944,0.1065,
+flu_chi_2009,GSM1147940,PBMC_252_day0,252,0,0,True,,0.9923,-0.02898,252_d0
+flu_chi_2009,GSM1147941,PBMC_252_day1,252,1,1,True,,0.9925,-0.01607,252_d1
+flu_chi_2009,GSM1147942,PBMC_252_day70,252,70,70,False,day not used by any regime,0.9896,-0.2136,
+flu_chi_2009,GSM1147943,PBMC_252_day7,252,7,7,True,,0.9922,-0.03614,252_d7
+flu_chi_2009,GSM1147944,PBMC_252_day-7,252,-7,-7,False,day not used by any regime,0.9928,0.00436,
+flu_chi_2009,GSM1147945,PBMC_254_day0,254,0,0,True,,0.9958,0.2036,254_d0
+flu_chi_2009,GSM1147946,PBMC_254_day1,254,1,1,True,,0.9945,0.1167,254_d1
+flu_chi_2009,GSM1147947,PBMC_254_day70,254,70,70,False,day not used by any regime,0.9947,0.1283,
+flu_chi_2009,GSM1147948,PBMC_254_day7,254,7,7,True,,0.9945,0.1146,254_d7
+flu_chi_2009,GSM1147949,PBMC_254_day-7,254,-7,-7,False,day not used by any regime,0.9953,0.1708,
+flu_chi_2009,GSM1147950,PBMC_256_day0,256,0,0,True,,0.9939,0.07389,256_d0
+flu_chi_2009,GSM1147951,PBMC_256_day1,256,1,1,True,,0.9929,0.01176,256_d1
+flu_chi_2009,GSM1147952,PBMC_256_day70,256,70,70,False,day not used by any regime,0.9927,-0.005821,
+flu_chi_2009,GSM1147953,PBMC_256_day7,256,7,7,True,,0.9925,-0.01699,256_d7
+flu_chi_2009,GSM1147954,PBMC_256_day-7,256,-7,-7,False,day not used by any regime,0.9935,0.04801,
+flu_chi_2009,GSM1147955,PBMC_257_day0,257,0,0,True,,0.9927,-0.003413,257_d0
+flu_chi_2009,GSM1147956,PBMC_257_day1,257,1,1,True,,0.9919,-0.06209,257_d1
+flu_chi_2009,GSM1147957,PBMC_257_day70,257,70,70,False,day not used by any regime,0.9928,0.00013,
+flu_chi_2009,GSM1147958,PBMC_257_day7,257,7,7,True,,0.9917,-0.07321,257_d7
+flu_chi_2009,GSM1147959,PBMC_257_day-7,257,-7,-7,False,day not used by any regime,0.9931,0.02075,
+flu_chi_2009,GSM1147960,PBMC_259_day0,259,0,0,True,,0.9909,-0.1242,259_d0
+flu_chi_2009,GSM1147961,PBMC_259_day1,259,1,1,True,,0.9892,-0.2438,259_d1
+flu_chi_2009,GSM1147962,PBMC_259_day70,259,70,70,False,day not used by any regime,0.9932,0.03079,
+flu_chi_2009,GSM1147963,PBMC_259_day7,259,7,7,True,,0.9915,-0.08785,259_d7
+flu_chi_2009,GSM1147964,PBMC_259_day-7,259,-7,-7,False,day not used by any regime,0.9934,0.04531,
+flu_chi_2009,GSM1147965,PBMC_260_day0,260,0,0,True,,0.9921,-0.04606,260_d0
+flu_chi_2009,GSM1147966,PBMC_260_day1,260,1,1,True,,0.9923,-0.03417,260_d1
+flu_chi_2009,GSM1147967,PBMC_260_day70,260,70,70,False,day not used by any regime,0.9926,-0.01337,
+flu_chi_2009,GSM1147968,PBMC_260_day7,260,7,7,True,,0.9925,-0.01555,260_d7
+flu_chi_2009,GSM1147969,PBMC_260_day-7,260,-7,-7,False,day not used by any regime,0.9926,-0.01373,
+flu_chi_2009,GSM1147970,PBMC_261_day0,261,0,0,True,,0.9935,0.05113,261_d0
+flu_chi_2009,GSM1147971,PBMC_261_day1,261,1,1,True,,0.9918,-0.06788,261_d1
+flu_chi_2009,GSM1147972,PBMC_261_day70,261,70,70,False,day not used by any regime,0.9933,0.03489,
+flu_chi_2009,GSM1147973,PBMC_261_day7,261,7,7,True,,0.9924,-0.02526,261_d7
+flu_chi_2009,GSM1147974,PBMC_261_day-7,261,-7,-7,False,day not used by any regime,0.9915,-0.08497,
+flu_chi_2009,GSM1147975,PBMC_262_day-7,262,-7,-7,False,subject has no response label,0.9946,0.12,
+flu_chi_2009,GSM1147976,PBMC_263_day0,263,0,0,True,,0.9914,-0.09365,263_d0
+flu_chi_2009,GSM1147977,PBMC_263_day1,263,1,1,True,,0.9924,-0.02289,263_d1
+flu_chi_2009,GSM1147978,PBMC_263_day70,263,70,70,False,day not used by any regime,0.992,-0.05058,
+flu_chi_2009,GSM1147979,PBMC_263_day7,263,7,7,True,,0.9918,-0.06472,263_d7
+flu_chi_2009,GSM1147980,PBMC_263_day-7,263,-7,-7,False,day not used by any regime,0.9917,-0.07332,
+flu_chi_2009,GSM1147981,PBMC_265_day0,265,0,0,True,,0.9933,0.03574,265_d0
+flu_chi_2009,GSM1147982,PBMC_265_day1,265,1,1,True,,0.9915,-0.08846,265_d1
+flu_chi_2009,GSM1147983,PBMC_265_day70,265,70,70,False,day not used by any regime,0.9943,0.1055,
+flu_chi_2009,GSM1147984,PBMC_265_day7,265,7,7,True,,0.9915,-0.08736,265_d7
+flu_chi_2009,GSM1147985,PBMC_265_day-7,265,-7,-7,False,day not used by any regime,0.9926,-0.0124,
+flu_chi_2009,GSM1147986,PBMC_267_day0,267,0,0,True,,0.9925,-0.02029,267_d0
+flu_chi_2009,GSM1147987,PBMC_267_day1,267,1,1,True,,0.9902,-0.1724,267_d1
+flu_chi_2009,GSM1147988,PBMC_267_day70,267,70,70,False,day not used by any regime,0.9915,-0.08255,
+flu_chi_2009,GSM1147989,PBMC_267_day7,267,7,7,True,,0.9932,0.02716,267_d7
+flu_chi_2009,GSM1147990,PBMC_267_day-7,267,-7,-7,False,day not used by any regime,0.9912,-0.1034,
+flu_chi_2009,GSM1147991,PBMC_268_day0,268,0,0,True,,0.9868,-0.4043,268_d0
+flu_chi_2009,GSM1147992,PBMC_268_day1,268,1,1,True,,0.9902,-0.1747,268_d1
+flu_chi_2009,GSM1147993,PBMC_268_day70,268,70,70,False,day not used by any regime,0.9894,-0.2253,
+flu_chi_2009,GSM1147994,PBMC_268_day7,268,7,7,True,,0.9873,-0.3677,268_d7
+flu_chi_2009,GSM1147995,PBMC_268_day-7,268,-7,-7,False,day not used by any regime,0.9903,-0.1678,
+flu_chi_2009,GSM1147996,PBMC_270_day0,270,0,0,True,,0.9886,-0.2806,270_d0
+flu_chi_2009,GSM1147997,PBMC_270_day1,270,1,1,True,,0.9909,-0.1296,270_d1
+flu_chi_2009,GSM1147998,PBMC_270_day70,270,70,70,False,day not used by any regime,0.9936,0.05791,
+flu_chi_2009,GSM1147999,PBMC_270_day7,270,7,7,True,,0.9898,-0.201,270_d7
+flu_chi_2009,GSM1148000,PBMC_270_day-7,270,-7,-7,False,day not used by any regime,0.9868,-0.4061,
+flu_chi_2009,GSM1148001,PBMC_272_day0,272,0,0,True,,0.994,0.08295,272_d0
+flu_chi_2009,GSM1148002,PBMC_272_day1,272,1,1,True,,0.9936,0.05561,272_d1
+flu_chi_2009,GSM1148003,PBMC_272_day70,272,70,70,False,day not used by any regime,0.9949,0.1425,
+flu_chi_2009,GSM1148004,PBMC_272_day7,272,7,7,True,,0.9941,0.08753,272_d7
+flu_chi_2009,GSM1148005,PBMC_272_day-7,272,-7,-7,False,day not used by any regime,0.9943,0.09974,
+flu_chi_2009,GSM1148006,PBMC_273_day0,273,0,0,True,,0.9897,-0.2102,273_d0
+flu_chi_2009,GSM1148007,PBMC_273_day1,273,1,1,True,,0.9872,-0.3731,273_d1
+flu_chi_2009,GSM1148008,PBMC_273_day70,273,70,70,False,day not used by any regime,0.9907,-0.1393,
+flu_chi_2009,GSM1148009,PBMC_273_day7,273,7,7,True,,0.9877,-0.3398,273_d7
+flu_chi_2009,GSM1148010,PBMC_273_day-7,273,-7,-7,False,day not used by any regime,0.9912,-0.1043,
+flu_chi_2009,GSM1148011,PBMC_274_day70,274,70,70,False,subject has no response label,0.9944,0.1107,
+flu_chi_2009,GSM1148012,PBMC_274_day-7,274,-7,-7,False,subject has no response label,0.9948,0.1384,
+flu_chi_2009,GSM1148013,PBMC_275_day0,275,0,0,False,subject has no response label,0.9912,-0.1089,
+flu_chi_2009,GSM1148014,PBMC_275_day1,275,1,1,False,subject has no response label,0.9842,-0.5814,
+flu_chi_2009,GSM1148015,PBMC_275_day-7,275,-7,-7,False,subject has no response label,0.9924,-0.02554,
+flu_chi_2009,GSM1148016,PBMC_277_day0,277,0,0,True,,0.9922,-0.03814,277_d0
+flu_chi_2009,GSM1148017,PBMC_277_day1,277,1,1,True,,0.9953,0.1673,277_d1
+flu_chi_2009,GSM1148018,PBMC_277_day70,277,70,70,False,day not used by any regime,0.9938,0.07177,
+flu_chi_2009,GSM1148019,PBMC_277_day7,277,7,7,True,,0.9932,0.0291,277_d7
+flu_chi_2009,GSM1148020,PBMC_277_day-7,277,-7,-7,False,day not used by any regime,0.9946,0.1216,
+flu_chi_2009,GSM1148021,PBMC_279_day0,279,0,0,True,,0.9922,-0.03731,279_d0
+flu_chi_2009,GSM1148022,PBMC_279_day1,279,1,1,True,,0.9895,-0.2222,279_d1
+flu_chi_2009,GSM1148023,PBMC_279_day70,279,70,70,False,day not used by any regime,0.9903,-0.1672,
+flu_chi_2009,GSM1148024,PBMC_279_day-7,279,-7,-7,False,day not used by any regime,0.9937,0.06003,
+flu_chi_2009,GSM1148025,PBMC_280_day0,280,0,0,True,,0.9929,0.006929,280_d0
+flu_chi_2009,GSM1148026,PBMC_280_day1,280,1,1,True,,0.9912,-0.1034,280_d1
+flu_chi_2009,GSM1148027,PBMC_280_day70,280,70,70,False,day not used by any regime,0.9921,-0.04752,
+flu_chi_2009,GSM1148028,PBMC_280_day7,280,7,7,True,,0.9946,0.1212,280_d7
+flu_chi_2009,GSM1148029,PBMC_280_day-7,280,-7,-7,False,day not used by any regime,0.9918,-0.06388,
+flu_chi_2009,GSM1148030,PBMC_281_day0,281,0,0,True,,0.9926,-0.01361,281_d0
+flu_chi_2009,GSM1148031,PBMC_281_day1,281,1,1,True,,0.9925,-0.01986,281_d1
+flu_chi_2009,GSM1148032,PBMC_281_day70,281,70,70,False,day not used by any regime,0.9927,-0.001719,
+flu_chi_2009,GSM1148033,PBMC_281_day7,281,7,7,True,,0.9907,-0.141,281_d7
+flu_chi_2009,GSM1148034,PBMC_281_day-7,281,-7,-7,False,day not used by any regime,0.994,0.08435,
+flu_chi_2009,GSM1148035,PBMC_282_day0,282,0,0,True,,0.9908,-0.1304,282_d0
+flu_chi_2009,GSM1148036,PBMC_282_day1,282,1,1,True,,0.9879,-0.3258,282_d1
+flu_chi_2009,GSM1148037,PBMC_282_day70,282,70,70,False,day not used by any regime,0.9946,0.1254,
+flu_chi_2009,GSM1148038,PBMC_282_day7,282,7,7,True,,0.9936,0.05344,282_d7
+flu_chi_2009,GSM1148039,PBMC_282_day-7,282,-7,-7,False,day not used by any regime,0.9932,0.0273,
+flu_chi_2009,GSM1148040,PBMC_283_day0,283,0,0,True,,0.993,0.01198,283_d0
+flu_chi_2009,GSM1148041,PBMC_283_day1,283,1,1,True,,0.9924,-0.02285,283_d1
+flu_chi_2009,GSM1148042,PBMC_283_day70,283,70,70,False,day not used by any regime,0.9939,0.07554,
+flu_chi_2009,GSM1148043,PBMC_283_day7,283,7,7,True,,0.9945,0.1184,283_d7
+flu_chi_2009,GSM1148044,PBMC_283_day-7,283,-7,-7,False,day not used by any regime,0.9931,0.02008,
+flu_chi_2009,GSM1148045,PBMC_284_day0,284,0,0,True,,0.9881,-0.3166,284_d0
+flu_chi_2009,GSM1148046,PBMC_284_day1,284,1,1,True,,0.9931,0.01947,284_d1
+flu_chi_2009,GSM1148047,PBMC_284_day70,284,70,70,False,day not used by any regime,0.9907,-0.143,
+flu_chi_2009,GSM1148048,PBMC_284_day7,284,7,7,True,,0.9939,0.07447,284_d7
+flu_chi_2009,GSM1148049,PBMC_284_day-7,284,-7,-7,False,day not used by any regime,0.9908,-0.1309,
+flu_emory_2008,GSM733942,2008 TIV subject ID 2 at D0 post-vaccination,2,0,0,True,,0.9853,-0.2177,2_d0
+flu_emory_2008,GSM733943,2008 TIV subject ID 2 at D7 post-vaccination,2,7,7,True,,0.9859,-0.1784,2_d7
+flu_emory_2008,GSM733944,2008 TIV subject ID 16 at D0 post-vaccination,16,0,0,True,,0.9791,-0.6374,16_d0
+flu_emory_2008,GSM733945,2008 TIV subject ID 16 at D3 post-vaccination,16,3,3,True,,0.9859,-0.1786,16_d3
+flu_emory_2008,GSM733946,2008 TIV subject ID 16 at D7 post-vaccination,16,7,7,True,,0.985,-0.2406,16_d7
+flu_emory_2008,GSM733947,2008 TIV subject ID 29 at D0 post-vaccination,29,0,0,True,,0.989,0.03277,29_d0
+flu_emory_2008,GSM733948,2008 TIV subject ID 29 at D3 post-vaccination,29,3,3,True,,0.9919,0.2295,29_d3
+flu_emory_2008,GSM733949,2008 TIV subject ID 29 at D7 post-vaccination,29,7,7,True,,0.9917,0.2147,29_d7
+flu_emory_2008,GSM733950,2008 TIV subject ID 3 at D0 post-vaccination,3,0,0,True,,0.9892,0.04699,3_d0
+flu_emory_2008,GSM733951,2008 TIV subject ID 3 at D3 post-vaccination,3,3,3,True,,0.9874,-0.07744,3_d3
+flu_emory_2008,GSM733952,2008 TIV subject ID 3 at D7 post-vaccination,3,7,7,True,,0.9883,-0.01825,3_d7
+flu_emory_2008,GSM733953,2008 TIV subject ID 32 at D0 post-vaccination,32,0,0,True,,0.9891,0.039,32_d0
+flu_emory_2008,GSM733954,2008 TIV subject ID 32 at D3 post-vaccination,32,3,3,True,,0.9805,-0.5441,32_d3
+flu_emory_2008,GSM733955,2008 TIV subject ID 32 at D7 post-vaccination,32,7,7,True,,0.9883,-0.0145,32_d7
+flu_emory_2008,GSM733956,2008 TIV subject ID 35 at D0 post-vaccination,35,0,0,True,,0.9902,0.1113,35_d0
+flu_emory_2008,GSM733957,2008 TIV subject ID 35 at D3 post-vaccination,35,3,3,True,,0.9867,-0.1226,35_d3
+flu_emory_2008,GSM733958,2008 TIV subject ID 35 at D7 post-vaccination,35,7,7,True,,0.9929,0.2965,35_d7
+flu_emory_2008,GSM733959,2008 TIV subject ID 38 at D0 post-vaccination,38,0,0,True,,0.9855,-0.2045,38_d0
+flu_emory_2008,GSM733960,2008 TIV subject ID 38 at D3 post-vaccination,38,3,3,True,,0.9891,0.03938,38_d3
+flu_emory_2008,GSM733961,2008 TIV subject ID 38 at D7 post-vaccination,38,7,7,True,,0.9833,-0.3536,38_d7
+flu_emory_2008,GSM733962,2008 TIV subject ID 39 at D0 post-vaccination,39,0,0,True,,0.9885,-0.0004536,39_d0
+flu_emory_2008,GSM733963,2008 TIV subject ID 39 at D3 post-vaccination,39,3,3,True,,0.9855,-0.2014,39_d3
+flu_emory_2008,GSM733964,2008 TIV subject ID 39 at D7 post-vaccination,39,7,7,True,,0.9901,0.1046,39_d7
+flu_emory_2008,GSM733965,2008 TIV subject ID 4 at D0 post-vaccination,4,0,0,True,,0.989,0.03451,4_d0
+flu_emory_2008,GSM733966,2008 TIV subject ID 4 at D3 post-vaccination,4,3,3,True,,0.9892,0.04791,4_d3
+flu_emory_2008,GSM733967,2008 TIV subject ID 42 at D0 post-vaccination,42,0,0,True,,0.9898,0.08537,42_d0
+flu_emory_2008,GSM733968,2008 TIV subject ID 42 at D3 post-vaccination,42,3,3,True,,0.9877,-0.05711,42_d3
+flu_emory_2008,GSM733969,2008 TIV subject ID 42 at D7 post-vaccination,42,7,7,True,,0.9861,-0.1654,42_d7
+flu_emory_2008,GSM733970,2008 TIV subject ID 43 at D0 post-vaccination,43,0,0,True,,0.9873,-0.0859,43_d0
+flu_emory_2008,GSM733971,2008 TIV subject ID 43 at D3 post-vaccination,43,3,3,True,,0.9906,0.1404,43_d3
+flu_emory_2008,GSM733972,2008 TIV subject ID 43 at D7 post-vaccination,43,7,7,True,,0.9904,0.1268,43_d7
+flu_emory_2008,GSM733973,2008 TIV subject ID 44 at D0 post-vaccination,44,0,0,True,,0.9821,-0.4329,44_d0
+flu_emory_2008,GSM733974,2008 TIV subject ID 44 at D3 post-vaccination,44,3,3,True,,0.9862,-0.1578,44_d3
+flu_emory_2008,GSM733975,2008 TIV subject ID 44 at D7 post-vaccination,44,7,7,True,,0.9913,0.1856,44_d7
+flu_emory_2008,GSM733976,2008 TIV subject ID 46 at D0 post-vaccination,46,0,0,True,,0.989,0.03297,46_d0
+flu_emory_2008,GSM733977,2008 TIV subject ID 46 at D3 post-vaccination,46,3,3,True,,0.9921,0.2418,46_d3
+flu_emory_2008,GSM733978,2008 TIV subject ID 46 at D7 post-vaccination,46,7,7,True,,0.9936,0.3406,46_d7
+flu_emory_2008,GSM733979,2008 TIV subject ID 47 at D0 post-vaccination,47,0,0,True,,0.974,-0.9779,47_d0
+flu_emory_2008,GSM733980,2008 TIV subject ID 47 at D3 post-vaccination,47,3,3,True,,0.9863,-0.1521,47_d3
+flu_emory_2008,GSM733981,2008 TIV subject ID 47 at D7 post-vaccination,47,7,7,True,,0.9822,-0.4262,47_d7
+flu_emory_2008,GSM733982,2008 TIV subject ID 48 at D0 post-vaccination,48,0,0,True,,0.9925,0.2695,48_d0
+flu_emory_2008,GSM733983,2008 TIV subject ID 48 at D3 post-vaccination,48,3,3,True,,0.9765,-0.8109,48_d3
+flu_emory_2008,GSM733984,2008 TIV subject ID 48 at D7 post-vaccination,48,7,7,True,,0.991,0.1656,48_d7
+flu_emory_2008,GSM733985,2008 TIV subject ID 51 at D0 post-vaccination,51,0,0,True,,0.9836,-0.3315,51_d0
+flu_emory_2008,GSM733986,2008 TIV subject ID 51 at D3 post-vaccination,51,3,3,True,,0.9911,0.1725,51_d3
+flu_emory_2008,GSM733987,2008 TIV subject ID 53 at D0 post-vaccination,53,0,0,True,,0.9923,0.2568,53_d0
+flu_emory_2008,GSM733988,2008 TIV subject ID 53 at D3 post-vaccination,53,3,3,True,,0.9904,0.1296,53_d3
+flu_emory_2008,GSM733989,2008 TIV subject ID 53 at D7 post-vaccination,53,7,7,True,,0.979,-0.6416,53_d7
+flu_emory_2008,GSM733990,2008 TIV subject ID 63 at D0 post-vaccination,63,0,0,True,,0.9918,0.2218,63_d0
+flu_emory_2008,GSM733991,2008 TIV subject ID 63 at D3 post-vaccination,63,3,3,True,,0.9885,0.0004536,63_d3
+flu_emory_2008,GSM733992,2008 TIV subject ID 63 at D7 post-vaccination,63,7,7,True,,0.9895,0.06718,63_d7
+flu_emory_2008,GSM733993,2008 TIV subject ID 65 at D0 post-vaccination,65,0,0,True,,0.9879,-0.04159,65_d0
+flu_emory_2008,GSM733994,2008 TIV subject ID 65 at D3 post-vaccination,65,3,3,True,,0.9846,-0.2631,65_d3
+flu_emory_2008,GSM733995,2008 TIV subject ID 65 at D7 post-vaccination,65,7,7,True,,0.9911,0.1707,65_d7
+flu_emory_2008,GSM733996,2008 TIV subject ID 68 at D0 post-vaccination,68,0,0,True,,0.9729,-1.057,68_d0
+flu_emory_2008,GSM733997,2008 TIV subject ID 68 at D3 post-vaccination,68,3,3,True,,0.9521,-2.46,68_d3
+flu_emory_2008,GSM733998,2008 TIV subject ID 68 at D7 post-vaccination,68,7,7,True,,0.9778,-0.7265,68_d7
+flu_emory_2008,GSM733999,2008 TIV subject ID 70 at D0 post-vaccination,70,0,0,True,,0.9902,0.1152,70_d0
+flu_emory_2008,GSM734000,2008 TIV subject ID 70 at D7 post-vaccination,70,7,7,True,,0.989,0.03457,70_d7
+flu_emory_2008,GSM734001,2008 TIV subject ID 72 at D0 post-vaccination,72,0,0,True,,0.9896,0.07221,72_d0
+flu_emory_2008,GSM734002,2008 TIV subject ID 72 at D3 post-vaccination,72,3,3,True,,0.9891,0.03924,72_d3
+flu_emory_2008,GSM734003,2008 TIV subject ID 72 at D7 post-vaccination,72,7,7,True,,0.9894,0.05612,72_d7
+flu_emory_2008,GSM734004,2008 TIV subject ID 73 at D0 post-vaccination,73,0,0,True,,0.9908,0.153,73_d0
+flu_emory_2008,GSM734005,2008 TIV subject ID 73 at D3 post-vaccination,73,3,3,True,,0.9928,0.2861,73_d3
+flu_emory_2008,GSM734006,2008 TIV subject ID 73 at D7 post-vaccination,73,7,7,True,,0.988,-0.03265,73_d7
+flu_emory_2008,GSM734007,2008 TIV subject ID 74 at D0 post-vaccination,74,0,0,True,,0.9899,0.09365,74_d0
+flu_emory_2008,GSM734008,2008 TIV subject ID 74 at D3 post-vaccination,74,3,3,True,,0.9848,-0.2522,74_d3
+flu_emory_2008,GSM734009,2008 TIV subject ID 74 at D7 post-vaccination,74,7,7,True,,0.9879,-0.0456,74_d7
+flu_emory_2008,GSM734010,2008 TIV subject ID 78 at D0 post-vaccination,78,0,0,True,,0.9917,0.2134,78_d0
+flu_emory_2008,GSM734011,2008 TIV subject ID 78 at D3 post-vaccination,78,3,3,True,,0.99,0.1019,78_d3
+flu_emory_2008,GSM734012,2008 TIV subject ID 78 at D7 post-vaccination,78,7,7,True,,0.9868,-0.1164,78_d7
+flu_emory_2008,GSM734013,2008 TIV subject ID 80 at D0 post-vaccination,80,0,0,True,,0.9877,-0.0572,80_d0
+flu_emory_2008,GSM734014,2008 TIV subject ID 80 at D3 post-vaccination,80,3,3,True,,0.9879,-0.0416,80_d3
+flu_emory_2008,GSM734015,2008 TIV subject ID 80 at D7 post-vaccination,80,7,7,True,,0.9884,-0.008996,80_d7
+flu_emory_2008,GSM734016,2008 TIV subject ID 83 at D0 post-vaccination,83,0,0,True,,0.984,-0.3068,83_d0
+flu_emory_2008,GSM734017,2008 TIV subject ID 83 at D3 post-vaccination,83,3,3,True,,0.9899,0.09378,83_d3
+flu_emory_2008,GSM734018,2008 TIV subject ID 83 at D7 post-vaccination,83,7,7,True,,0.9906,0.1414,83_d7
+flu_emory_2008,GSM734019,2008 TIV subject ID 85 at D0 post-vaccination,85,0,0,True,,0.9884,-0.01145,85_d0
+flu_emory_2008,GSM734020,2008 TIV subject ID 85 at D3 post-vaccination,85,3,3,True,,0.9843,-0.2864,85_d3
+flu_emory_2008,GSM734021,2008 TIV subject ID 85 at D7 post-vaccination,85,7,7,True,,0.9925,0.2681,85_d7
+flu_emory_2007,GSM733816,2007 TIV subject ID 12 at D0 post-vaccination,12,0,0,True,,0.9953,0.1615,12_d0
+flu_emory_2007,GSM733817,2007 TIV subject ID 12 at D3 post-vaccination,12,3,3,True,,0.9909,-0.1343,12_d3
+flu_emory_2007,GSM733818,2007 TIV subject ID 12 at D7 post-vaccination,12,7,7,True,,0.9911,-0.1212,12_d7
+flu_emory_2007,GSM733819,2007 TIV subject ID 16 at D0 post-vaccination,16,0,0,True,,0.988,-0.3308,16_d0
+flu_emory_2007,GSM733820,2007 TIV subject ID 16 at D3 post-vaccination,16,3,3,True,,0.9869,-0.4071,16_d3
+flu_emory_2007,GSM733821,2007 TIV subject ID 16 at D7 post-vaccination,16,7,7,True,,0.9914,-0.1025,16_d7
+flu_emory_2007,GSM733822,2007 TIV subject ID 18 at D0 post-vaccination,18,0,0,True,,0.9929,-0.0004715,18_d0
+flu_emory_2007,GSM733823,2007 TIV subject ID 18 at D3 post-vaccination,18,3,3,True,,0.9882,-0.3188,18_d3
+flu_emory_2007,GSM733824,2007 TIV subject ID 18 at D7 post-vaccination,18,7,7,True,,0.9936,0.05023,18_d7
+flu_emory_2007,GSM733825,2007 TIV subject ID 21 at D0 post-vaccination,21,0,0,True,,0.9929,0,21_d0
+flu_emory_2007,GSM733826,2007 TIV subject ID 21 at D3 post-vaccination,21,3,3,True,,0.9904,-0.1672,21_d3
+flu_emory_2007,GSM733827,2007 TIV subject ID 21 at D7 post-vaccination,21,7,7,True,,0.9915,-0.09225,21_d7
+flu_emory_2007,GSM733828,2007 TIV subject ID 23 at D0 post-vaccination,23,0,0,True,,0.996,0.2088,23_d0
+flu_emory_2007,GSM733829,2007 TIV subject ID 23 at D3 post-vaccination,23,3,3,True,,0.9929,0.0003703,23_d3
+flu_emory_2007,GSM733830,2007 TIV subject ID 23 at D7 post-vaccination,23,7,7,True,,0.9937,0.05116,23_d7
+flu_emory_2007,GSM733831,2007 TIV subject ID 29 at D0 post-vaccination,29,0,0,True,,0.9944,0.1024,29_d0
+flu_emory_2007,GSM733832,2007 TIV subject ID 29 at D3 post-vaccination,29,3,3,True,,0.9928,-0.007231,29_d3
+flu_emory_2007,GSM733833,2007 TIV subject ID 29 at D7 post-vaccination,29,7,7,True,,0.9957,0.1916,29_d7
+flu_emory_2007,GSM733834,2007 TIV subject ID 32 at D0 post-vaccination,32,0,0,True,,0.9942,0.09015,32_d0
+flu_emory_2007,GSM733835,2007 TIV subject ID 32 at D3 post-vaccination,32,3,3,True,,0.9943,0.09549,32_d3
+flu_emory_2007,GSM733836,2007 TIV subject ID 32 at D7 post-vaccination,32,7,7,True,,0.9914,-0.1009,32_d7
+flu_emory_2007,GSM733837,2007 TIV subject ID 35 at D0 post-vaccination,35,0,0,True,,0.9965,0.2435,35_d0
+flu_emory_2007,GSM733838,2007 TIV subject ID 35 at D3 post-vaccination,35,3,3,True,,0.9961,0.2137,35_d3
+flu_emory_2007,GSM733839,2007 TIV subject ID 35 at D7 post-vaccination,35,7,7,True,,0.9959,0.2042,35_d7
+flu_emory_2007,GSM733840,2007 TIV subject ID 39 at D0 post-vaccination,39,0,0,True,,0.9893,-0.2437,39_d0
+flu_emory_2007,GSM733841,2007 TIV subject ID 39 at D3 post-vaccination,39,3,3,True,,0.9944,0.1015,39_d3
+flu_emory_2007,GSM733842,2007 TIV subject ID 39 at D7 post-vaccination,39,7,7,True,,0.9926,-0.02181,39_d7
+flu_yale_2010,GSM1441196,101005_PBMC_0,101005,0,0,True,,0.9916,0.09844,101005_d0
+flu_yale_2010,GSM1441197,101005_PBMC_4,101005,4,4,False,day not used by any regime,0.9902,0.002602,
+flu_yale_2010,GSM1441198,101005_PBMC_7,101005,7,7,True,,0.9871,-0.2075,101005_d7
+flu_yale_2010,GSM1441199,101005_PBMC_28,101005,28,28,False,day not used by any regime,0.9881,-0.1394,
+flu_yale_2010,GSM1441200,101008_PBMC_0,101008,0,0,True,,0.9834,-0.4529,101008_d0
+flu_yale_2010,GSM1441201,101008_PBMC_4,101008,4,4,False,day not used by any regime,0.9879,-0.1533,
+flu_yale_2010,GSM1441202,101008_PBMC_28,101008,28,28,False,day not used by any regime,0.9914,0.08708,
+flu_yale_2010,GSM1441203,101021_PBMC_0,101021,0,0,True,,0.9833,-0.4576,101021_d0
+flu_yale_2010,GSM1441204,101021_PBMC_4,101021,4,4,False,day not used by any regime,0.9861,-0.2719,
+flu_yale_2010,GSM1441205,101021_PBMC_7,101021,7,7,True,,0.99,-0.01076,101021_d7
+flu_yale_2010,GSM1441206,101021_PBMC_28,101021,28,28,False,day not used by any regime,0.9838,-0.4297,
+flu_yale_2010,GSM1441207,101022_PBMC_0,101022,0,0,True,,0.9862,-0.2627,101022_d0
+flu_yale_2010,GSM1441208,101022_PBMC_4,101022,4,4,False,day not used by any regime,0.9938,0.2505,
+flu_yale_2010,GSM1441209,101022_PBMC_7,101022,7,7,True,,0.9882,-0.1332,101022_d7
+flu_yale_2010,GSM1441210,101022_PBMC_28,101022,28,28,False,day not used by any regime,0.9884,-0.1181,
+flu_yale_2010,GSM1441211,101028_PBMC_0,101028,0,0,True,,0.9841,-0.4073,101028_d0
+flu_yale_2010,GSM1441212,101028_PBMC_4,101028,4,4,False,day not used by any regime,0.9888,-0.0904,
+flu_yale_2010,GSM1441213,101028_PBMC_7,101028,7,7,True,,0.9887,-0.09856,101028_d7
+flu_yale_2010,GSM1441214,101028_PBMC_28,101028,28,28,False,day not used by any regime,0.9916,0.1014,
+flu_yale_2010,GSM1441215,101041_PBMC_0,101041,0,0,True,,0.9897,-0.02997,101041_d0
+flu_yale_2010,GSM1441216,101041_PBMC_4,101041,4,4,False,day not used by any regime,0.9884,-0.1201,
+flu_yale_2010,GSM1441217,101041_PBMC_7,101041,7,7,True,,0.9888,-0.08895,101041_d7
+flu_yale_2010,GSM1441218,101054_PBMC_0,101054,0,0,True,,0.992,0.1273,101054_d0
+flu_yale_2010,GSM1441219,101054_PBMC_4,101054,4,4,False,day not used by any regime,0.9911,0.06819,
+flu_yale_2010,GSM1441220,101054_PBMC_7,101054,7,7,True,,0.9899,-0.01816,101054_d7
+flu_yale_2010,GSM1441221,101054_PBMC_28,101054,28,28,False,day not used by any regime,0.9898,-0.02018,
+flu_yale_2010,GSM1441222,101065_PBMC_0,101065,0,0,True,,0.9925,0.1574,101065_d0
+flu_yale_2010,GSM1441223,101065_PBMC_4,101065,4,4,False,day not used by any regime,0.9837,-0.4367,
+flu_yale_2010,GSM1441224,101065_PBMC_7,101065,7,7,True,,0.9866,-0.2382,101065_d7
+flu_yale_2010,GSM1441225,101065_PBMC_28,101065,28,28,False,day not used by any regime,0.9917,0.1078,
+flu_yale_2010,GSM1441226,101076_PBMC_0,101076,0,0,True,,0.9907,0.03888,101076_d0
+flu_yale_2010,GSM1441227,101076_PBMC_4,101076,4,4,False,day not used by any regime,0.9839,-0.4203,
+flu_yale_2010,GSM1441228,101076_PBMC_7,101076,7,7,True,,0.9797,-0.7066,101076_d7
+flu_yale_2010,GSM1441229,101076_PBMC_28,101076,28,28,False,day not used by any regime,0.9908,0.04428,
+flu_yale_2010,GSM1441230,101079_PBMC_0,101079,0,0,True,,0.9932,0.2088,101079_d0
+flu_yale_2010,GSM1441231,101079_PBMC_4,101079,4,4,False,day not used by any regime,0.9904,0.02088,
+flu_yale_2010,GSM1441232,101079_PBMC_7,101079,7,7,True,,0.9891,-0.06785,101079_d7
+flu_yale_2010,GSM1441233,101079_PBMC_28,101079,28,28,False,day not used by any regime,0.994,0.2606,
+flu_yale_2010,GSM1441234,101082_PBMC_0,101082,0,0,True,,0.9903,0.01099,101082_d0
+flu_yale_2010,GSM1441235,101082_PBMC_4,101082,4,4,False,day not used by any regime,0.9894,-0.04651,
+flu_yale_2010,GSM1441236,101082_PBMC_7,101082,7,7,True,,0.9924,0.1527,101082_d7
+flu_yale_2010,GSM1441237,101082_PBMC_28,101082,28,28,False,day not used by any regime,0.9944,0.2885,
+flu_yale_2010,GSM1441238,101092_PBMC_0,101092,0,0,True,,0.9933,0.2141,101092_d0
+flu_yale_2010,GSM1441239,101092_PBMC_4,101092,4,4,False,day not used by any regime,0.9937,0.2431,
+flu_yale_2010,GSM1441240,101092_PBMC_7,101092,7,7,True,,0.9877,-0.1659,101092_d7
+flu_yale_2010,GSM1441241,101092_PBMC_28,101092,28,28,False,day not used by any regime,0.988,-0.1433,
+flu_yale_2010,GSM1441242,101098_PBMC_0,101098,0,0,True,,0.9894,-0.04952,101098_d0
+flu_yale_2010,GSM1441243,101098_PBMC_4,101098,4,4,False,day not used by any regime,0.9931,0.2005,
+flu_yale_2010,GSM1441244,101098_PBMC_7,101098,7,7,True,,0.9862,-0.2682,101098_d7
+flu_yale_2010,GSM1441245,101105_PBMC_0,101105,0,0,True,,0.9923,0.1471,101105_d0
+flu_yale_2010,GSM1441246,101105_PBMC_4,101105,4,4,False,day not used by any regime,0.9927,0.1712,
+flu_yale_2010,GSM1441247,101105_PBMC_7,101105,7,7,True,,0.9951,0.3341,101105_d7
+flu_yale_2010,GSM1441248,101105_PBMC_28,101105,28,28,False,day not used by any regime,0.9938,0.2479,
+flu_yale_2010,GSM1441249,101107_PBMC_0,101107,0,0,True,,0.9901,-0.002602,101107_d0
+flu_yale_2010,GSM1441250,101107_PBMC_4,101107,4,4,False,day not used by any regime,0.9896,-0.03452,
+flu_yale_2010,GSM1441251,101107_PBMC_7,101107,7,7,True,,0.9946,0.2986,101107_d7
+flu_yale_2010,GSM1441252,101107_PBMC_28,101107,28,28,False,day not used by any regime,0.9926,0.1677,
+flu_yale_2010,GSM1441253,101115_PBMC_0,101115,0,0,True,,0.9919,0.117,101115_d0
+flu_yale_2010,GSM1441254,101115_PBMC_4,101115,4,4,False,day not used by any regime,0.9936,0.2329,
+flu_yale_2010,GSM1441255,101115_PBMC_7,101115,7,7,True,,0.9952,0.34,101115_d7
+flu_yale_2010,GSM1441256,101115_PBMC_28,101115,28,28,False,day not used by any regime,0.9877,-0.1658,
+flu_yale_2010,GSM1441257,101117_PBMC_0,101117,0,0,True,,0.9937,0.2428,101117_d0
+flu_yale_2010,GSM1441258,101117_PBMC_4,101117,4,4,False,day not used by any regime,0.9903,0.01225,
+flu_yale_2010,GSM1441259,101117_PBMC_28,101117,28,28,False,day not used by any regime,0.9841,-0.4101,
+flu_yale_2010,GSM1441260,101119_PBMC_0,101119,0,0,True,,0.9905,0.02543,101119_d0
+flu_yale_2010,GSM1441261,101119_PBMC_4,101119,4,4,False,day not used by any regime,0.9853,-0.3264,
+flu_yale_2010,GSM1441262,101119_PBMC_7,101119,7,7,True,,0.9921,0.1355,101119_d7
+flu_yale_2010,GSM1441263,101119_PBMC_28,101119,28,28,False,day not used by any regime,0.979,-0.752,
+flu_yale_2010,GSM1441264,101128_PBMC_0,101128,0,0,True,,0.9896,-0.0362,101128_d0
+flu_yale_2010,GSM1441265,101128_PBMC_4,101128,4,4,False,day not used by any regime,0.9913,0.07726,
+flu_yale_2010,GSM1441266,101128_PBMC_7,101128,7,7,True,,0.9923,0.1475,101128_d7
+flu_yale_2010,GSM1441267,101128_PBMC_28,101128,28,28,False,day not used by any regime,0.9921,0.1343,
+flu_yale_2011,GSM1441830,110192_PBMC_0,110192,0,0,True,,0.9528,-2.472,110192_d0
+flu_yale_2011,GSM1441831,110192_PBMC_2,110192,2,2,False,day not used by any regime,0.9518,-2.537,
+flu_yale_2011,GSM1441832,110192_PBMC_7,110192,7,7,True,,0.9584,-2.092,110192_d7
+flu_yale_2011,GSM1441833,110192_PBMC_28,110192,28,28,False,day not used by any regime,0.9564,-2.226,
+flu_yale_2011,GSM1441834,110194_PBMC_0,110194,0,0,True,,0.9928,0.2294,110194_d0
+flu_yale_2011,GSM1441835,110194_PBMC_2,110194,2,2,False,day not used by any regime,0.9932,0.2516,
+flu_yale_2011,GSM1441836,110194_PBMC_7,110194,7,7,True,,0.9928,0.2285,110194_d7
+flu_yale_2011,GSM1441837,110194_PBMC_28,110194,28,28,False,day not used by any regime,0.9901,0.0427,
+flu_yale_2011,GSM1441838,110195_PBMC_0,110195,0,0,True,,0.9917,0.1504,110195_d0
+flu_yale_2011,GSM1441839,110195_PBMC_2,110195,2,2,False,day not used by any regime,0.985,-0.2978,
+flu_yale_2011,GSM1441840,110195_PBMC_7,110195,7,7,True,,0.9923,0.1908,110195_d7
+flu_yale_2011,GSM1441841,110195_PBMC_28,110195,28,28,False,day not used by any regime,0.9847,-0.3197,
+flu_yale_2011,GSM1441842,110196_PBMC_0,110196,0,0,True,,0.9894,-0.003096,110196_d0
+flu_yale_2011,GSM1441843,110196_PBMC_2,110196,2,2,False,day not used by any regime,0.9716,-1.201,
+flu_yale_2011,GSM1441844,110196_PBMC_7,110196,7,7,True,,0.99,0.03877,110196_d7
+flu_yale_2011,GSM1441845,110196_PBMC_28,110196,28,28,False,day not used by any regime,0.9895,0.006643,
+flu_yale_2011,GSM1441846,110198_PBMC_0,110198,0,0,True,,0.9913,0.1292,110198_d0
+flu_yale_2011,GSM1441847,110198_PBMC_2,110198,2,2,False,day not used by any regime,0.9854,-0.2704,
+flu_yale_2011,GSM1441848,110198_PBMC_7,110198,7,7,True,,0.9785,-0.7388,110198_d7
+flu_yale_2011,GSM1441849,110198_PBMC_28,110198,28,28,False,day not used by any regime,0.9928,0.2272,
+flu_yale_2011,GSM1441850,110199_PBMC_0,110199,0,0,True,,0.9905,0.07425,110199_d0
+flu_yale_2011,GSM1441851,110199_PBMC_2,110199,2,2,False,day not used by any regime,0.9713,-1.224,
+flu_yale_2011,GSM1441852,110199_PBMC_7,110199,7,7,True,,0.9827,-0.4555,110199_d7
+flu_yale_2011,GSM1441853,110199_PBMC_28,110199,28,28,False,day not used by any regime,0.97,-1.309,
+flu_yale_2011,GSM1441854,110201_PBMC_0,110201,0,0,True,,0.989,-0.0323,110201_d0
+flu_yale_2011,GSM1441855,110201_PBMC_2,110201,2,2,False,day not used by any regime,0.9873,-0.144,
+flu_yale_2011,GSM1441856,110201_PBMC_7,110201,7,7,True,,0.9734,-1.081,110201_d7
+flu_yale_2011,GSM1441857,110201_PBMC_28,110201,28,28,False,day not used by any regime,0.9739,-1.045,
+flu_yale_2011,GSM1441858,110202_PBMC_0,110202,0,0,True,,0.9926,0.2111,110202_d0
+flu_yale_2011,GSM1441859,110202_PBMC_2,110202,2,2,False,day not used by any regime,0.9836,-0.3963,
+flu_yale_2011,GSM1441860,110202_PBMC_7,110202,7,7,True,,0.9895,0.003738,110202_d7
+flu_yale_2011,GSM1441861,110202_PBMC_28,110202,28,28,False,day not used by any regime,0.9895,0.003395,
+flu_yale_2011,GSM1441862,110204_PBMC_0,110204,0,0,True,,0.991,0.1045,110204_d0
+flu_yale_2011,GSM1441863,110204_PBMC_2,110204,2,2,False,day not used by any regime,0.9754,-0.9491,
+flu_yale_2011,GSM1441864,110204_PBMC_7,110204,7,7,True,,0.9836,-0.3901,110204_d7
+flu_yale_2011,GSM1441865,110204_PBMC_28,110204,28,28,False,day not used by any regime,0.987,-0.1647,
+flu_yale_2011,GSM1441866,110209_PBMC_0,110209,0,0,True,,0.9889,-0.03829,110209_d0
+flu_yale_2011,GSM1441867,110209_PBMC_2,110209,2,2,False,day not used by any regime,0.9897,0.02104,
+flu_yale_2011,GSM1441868,110209_PBMC_7,110209,7,7,True,,0.9856,-0.26,110209_d7
+flu_yale_2011,GSM1441869,110209_PBMC_28,110209,28,28,False,day not used by any regime,0.983,-0.4344,
+flu_yale_2011,GSM1441870,110210_PBMC_0,110210,0,0,True,,0.9886,-0.05498,110210_d0
+flu_yale_2011,GSM1441871,110210_PBMC_2,110210,2,2,False,day not used by any regime,0.9893,-0.009505,
+flu_yale_2011,GSM1441872,110210_PBMC_7,110210,7,7,True,,0.9883,-0.07438,110210_d7
+flu_yale_2011,GSM1441873,110210_PBMC_28,110210,28,28,False,day not used by any regime,0.9888,-0.04404,
+flu_yale_2011,GSM1441874,110211_PBMC_0,110211,0,0,True,,0.9932,0.2559,110211_d0
+flu_yale_2011,GSM1441875,110211_PBMC_2,110211,2,2,False,day not used by any regime,0.9908,0.0898,
+flu_yale_2011,GSM1441876,110211_PBMC_7,110211,7,7,True,,0.9937,0.2877,110211_d7
+flu_yale_2011,GSM1441877,110211_PBMC_28,110211,28,28,False,day not used by any regime,0.9904,0.06521,
+flu_yale_2011,GSM1441878,110214_PBMC_0,110214,0,0,True,,0.9912,0.1166,110214_d0
+flu_yale_2011,GSM1441879,110214_PBMC_2,110214,2,2,False,day not used by any regime,0.9821,-0.4975,
+flu_yale_2011,GSM1441880,110214_PBMC_7,110214,7,7,True,,0.9914,0.131,110214_d7
+flu_yale_2011,GSM1441881,110214_PBMC_28,110214,28,28,False,day not used by any regime,0.9639,-1.722,
+flu_yale_2011,GSM1441882,110215_PBMC_0,110215,0,0,True,,0.9913,0.1248,110215_d0
+flu_yale_2011,GSM1441883,110215_PBMC_2,110215,2,2,False,day not used by any regime,0.9635,-1.748,
+flu_yale_2011,GSM1441884,110215_PBMC_7,110215,7,7,True,,0.9905,0.07395,110215_d7
+flu_yale_2011,GSM1441885,110215_PBMC_28,110215,28,28,False,day not used by any regime,0.9839,-0.3703,
+flu_yale_2011,GSM1441886,110216_PBMC_0,110216,0,0,True,,0.992,0.1704,110216_d0
+flu_yale_2011,GSM1441887,110216_PBMC_2,110216,2,2,False,day not used by any regime,0.9765,-0.8746,
+flu_yale_2011,GSM1441888,110216_PBMC_7,110216,7,7,True,,0.9923,0.1953,110216_d7
+flu_yale_2011,GSM1441889,110216_PBMC_28,110216,28,28,False,day not used by any regime,0.9886,-0.05519,
+flu_yale_2011,GSM1441890,110243_PBMC_0,110243,0,0,True,,0.9914,0.1351,110243_d0
+flu_yale_2011,GSM1441891,110243_PBMC_2,110243,2,2,False,day not used by any regime,0.9775,-0.8073,
+flu_yale_2011,GSM1441892,110243_PBMC_7,110243,7,7,True,,0.9898,0.02783,110243_d7
+flu_yale_2011,GSM1441893,110243_PBMC_28,110243,28,28,False,day not used by any regime,0.9904,0.06568,
+flu_yale_2011,GSM1441894,110244_PBMC_0,110244,0,0,True,,0.9928,0.2252,110244_d0
+flu_yale_2011,GSM1441895,110244_PBMC_2,110244,2,2,False,day not used by any regime,0.991,0.1074,
+flu_yale_2011,GSM1441896,110244_PBMC_7,110244,7,7,True,,0.9921,0.1799,110244_d7
+flu_yale_2011,GSM1441897,110244_PBMC_28,110244,28,28,False,day not used by any regime,0.995,0.3724,
+flu_yale_2011,GSM1441898,110248_PBMC_0,110248,0,0,True,,0.9898,0.02717,110248_d0
+flu_yale_2011,GSM1441899,110248_PBMC_2,110248,2,2,False,day not used by any regime,0.9876,-0.1266,
+flu_yale_2011,GSM1441900,110248_PBMC_7,110248,7,7,True,,0.9859,-0.2374,110248_d7
+flu_yale_2011,GSM1441901,110248_PBMC_28,110248,28,28,False,day not used by any regime,0.9804,-0.6086,
+flu_yale_2011,GSM1441902,110250_PBMC_0,110250,0,0,True,,0.9904,0.0679,110250_d0
+flu_yale_2011,GSM1441903,110250_PBMC_2,110250,2,2,False,day not used by any regime,0.9914,0.133,
+flu_yale_2011,GSM1441904,110250_PBMC_7,110250,7,7,True,,0.9917,0.1518,110250_d7
+flu_yale_2011,GSM1441905,110250_PBMC_28,110250,28,28,False,day not used by any regime,0.9887,-0.05204,
+flu_yale_2011,GSM1441906,110255_PBMC_0,110255,0,0,True,,0.9932,0.2565,110255_d0
+flu_yale_2011,GSM1441907,110255_PBMC_2,110255,2,2,False,day not used by any regime,0.9935,0.2761,
+flu_yale_2011,GSM1441908,110255_PBMC_7,110255,7,7,True,,0.993,0.2428,110255_d7
+flu_yale_2011,GSM1441909,110255_PBMC_28,110255,28,28,False,day not used by any regime,0.9903,0.05546,
+flu_yale_2011,GSM1441910,110256_PBMC_0,110256,0,0,True,,0.9932,0.251,110256_d0
+flu_yale_2011,GSM1441911,110256_PBMC_2,110256,2,2,False,day not used by any regime,0.9912,0.1164,
+flu_yale_2011,GSM1441912,110256_PBMC_7,110256,7,7,True,,0.9911,0.1095,110256_d7
+flu_yale_2011,GSM1441913,110256_PBMC_28,110256,28,28,False,day not used by any regime,0.991,0.1027,
+flu_yale_2011,GSM1441914,110257_PBMC_0,110257,0,0,True,,0.9926,0.2106,110257_d0
+flu_yale_2011,GSM1441915,110257_PBMC_2,110257,2,2,False,day not used by any regime,0.9936,0.2783,
+flu_yale_2011,GSM1441916,110257_PBMC_7,110257,7,7,True,,0.9941,0.3164,110257_d7
+flu_yale_2011,GSM1441917,110257_PBMC_28,110257,28,28,False,day not used by any regime,0.9913,0.129,
+flu_yale_2011,GSM1441918,110258_PBMC_0,110258,0,0,True,,0.9926,0.2151,110258_d0
+flu_yale_2011,GSM1441919,110258_PBMC_2,110258,2,2,False,day not used by any regime,0.9933,0.2617,
+flu_yale_2011,GSM1441920,110258_PBMC_7,110258,7,7,True,,0.9916,0.1466,110258_d7
+flu_yale_2011,GSM1441921,110258_PBMC_28,110258,28,28,False,day not used by any regime,0.9918,0.1601,
+flu_yale_2011,GSM1441922,110260_PBMC_0,110260,0,0,True,,0.9906,0.08101,110260_d0
+flu_yale_2011,GSM1441923,110260_PBMC_2,110260,2,2,False,day not used by any regime,0.9728,-1.12,
+flu_yale_2011,GSM1441924,110260_PBMC_7,110260,7,7,True,,0.9905,0.07385,110260_d7
+flu_yale_2011,GSM1441925,110260_PBMC_28,110260,28,28,False,day not used by any regime,0.9879,-0.1023,
+flu_yale_2011,GSM1441926,110264_PBMC_0,110264,0,0,True,,0.9876,-0.1226,110264_d0
+flu_yale_2011,GSM1441927,110264_PBMC_2,110264,2,2,False,day not used by any regime,0.9857,-0.2506,
+flu_yale_2011,GSM1441928,110264_PBMC_7,110264,7,7,True,,0.9923,0.1913,110264_d7
+flu_yale_2011,GSM1441929,110264_PBMC_28,110264,28,28,False,day not used by any regime,0.9908,0.09065,
+flu_yale_2011,GSM1441930,110265_PBMC_0,110265,0,0,True,,0.9902,0.04985,110265_d0
+flu_yale_2011,GSM1441931,110265_PBMC_2,110265,2,2,False,day not used by any regime,0.9928,0.2278,
+flu_yale_2011,GSM1441932,110265_PBMC_7,110265,7,7,True,,0.9863,-0.2083,110265_d7
+flu_yale_2011,GSM1441933,110265_PBMC_28,110265,28,28,False,day not used by any regime,0.9851,-0.2924,
+flu_yale_2011,GSM1441934,110267_PBMC_0,110267,0,0,True,,0.9849,-0.3041,110267_d0
+flu_yale_2011,GSM1441935,110267_PBMC_2,110267,2,2,False,day not used by any regime,0.9754,-0.9443,
+flu_yale_2011,GSM1441936,110267_PBMC_7,110267,7,7,True,,0.986,-0.2321,110267_d7
+flu_yale_2011,GSM1441937,110267_PBMC_28,110267,28,28,False,day not used by any regime,0.9874,-0.1375,
+flu_yale_2011,GSM1441938,110268_PBMC_0,110268,0,0,True,,0.9908,0.09475,110268_d0
+flu_yale_2011,GSM1441939,110268_PBMC_2,110268,2,2,False,day not used by any regime,0.9899,0.03129,
+flu_yale_2011,GSM1441940,110268_PBMC_7,110268,7,7,True,,0.9891,-0.02008,110268_d7
+flu_yale_2011,GSM1441941,110268_PBMC_24,110268,24,24,False,day not used by any regime,0.99,0.03955,
+flu_yale_2011,GSM1441942,110270_PBMC_0,110270,0,0,True,,0.9832,-0.4237,110270_d0
+flu_yale_2011,GSM1441943,110270_PBMC_2,110270,2,2,False,day not used by any regime,0.9919,0.1683,
+flu_yale_2011,GSM1441944,110270_PBMC_7,110270,7,7,True,,0.9871,-0.1575,110270_d7
+flu_yale_2011,GSM1441945,110270_PBMC_32,110270,32,32,False,day not used by any regime,0.9664,-1.551,
+flu_yale_2011,GSM1441946,110271_PBMC_0,110271,0,0,True,,0.9847,-0.3213,110271_d0
+flu_yale_2011,GSM1441947,110271_PBMC_2,110271,2,2,False,day not used by any regime,0.9856,-0.2596,
+flu_yale_2011,GSM1441948,110271_PBMC_7,110271,7,7,True,,0.9901,0.04427,110271_d7
+flu_yale_2011,GSM1441949,110271_PBMC_28,110271,28,28,False,day not used by any regime,0.9853,-0.28,
+flu_yale_2011,GSM1441950,110272_PBMC_0,110272,0,0,True,,0.9866,-0.1911,110272_d0
+flu_yale_2011,GSM1441951,110272_PBMC_2,110272,2,2,False,day not used by any regime,0.9915,0.1411,
+flu_yale_2011,GSM1441952,110272_PBMC_7,110272,7,7,True,,0.9872,-0.1502,110272_d7
+flu_yale_2011,GSM1441953,110272_PBMC_28,110272,28,28,False,day not used by any regime,0.9874,-0.1385,
+flu_yale_2011,GSM1441954,110277_PBMC_0,110277,0,0,False,subject has no response label,0.9533,-2.437,
+flu_yale_2011,GSM1441955,110277_PBMC_2,110277,2,2,False,subject has no response label,0.9517,-2.548,
+flu_yale_2011,GSM1441956,110277_PBMC_7,110277,7,7,False,subject has no response label,0.9495,-2.692,
+flu_yale_2011,GSM1441957,110277_PBMC_28,110277,28,28,False,subject has no response label,0.9374,-3.507,
+flu_yale_2011,GSM1441958,110278_PBMC_0,110278,0,0,True,,0.9912,0.1225,110278_d0
+flu_yale_2011,GSM1441959,110278_PBMC_4,110278,4,4,False,day not used by any regime,0.9925,0.2059,
+flu_yale_2011,GSM1441960,110278_PBMC_7,110278,7,7,True,,0.9945,0.3394,110278_d7
+flu_yale_2011,GSM1441961,110278_PBMC_28,110278,28,28,False,day not used by any regime,0.9935,0.2722,
+flu_yale_2011,GSM1441962,110279_PBMC_0,110279,0,0,True,,0.9917,0.1518,110279_d0
+flu_yale_2011,GSM1441963,110279_PBMC_4,110279,4,4,False,day not used by any regime,0.9921,0.1776,
+flu_yale_2011,GSM1441964,110279_PBMC_7,110279,7,7,True,,0.9912,0.1215,110279_d7
+flu_yale_2011,GSM1441965,110279_PBMC_28,110279,28,28,False,day not used by any regime,0.9924,0.1988,
+flu_yale_2011,GSM1441966,110281_PBMC_0,110281,0,0,True,,0.9874,-0.1357,110281_d0
+flu_yale_2011,GSM1441967,110281_PBMC_4,110281,4,4,False,day not used by any regime,0.9901,0.04617,
+flu_yale_2011,GSM1441968,110281_PBMC_7,110281,7,7,True,,0.9644,-1.687,110281_d7
+flu_yale_2011,GSM1441969,110281_PBMC_28,110281,28,28,False,day not used by any regime,0.9902,0.04888,
+flu_yale_2011,GSM1441970,110282_PBMC_0,110282,0,0,True,,0.9857,-0.2516,110282_d0
+flu_yale_2011,GSM1441971,110282_PBMC_4,110282,4,4,False,day not used by any regime,0.9801,-0.6273,
+flu_yale_2011,GSM1441972,110282_PBMC_7,110282,7,7,True,,0.9843,-0.3448,110282_d7
+flu_yale_2011,GSM1441973,110282_PBMC_28,110282,28,28,False,day not used by any regime,0.9887,-0.05001,
+flu_yale_2011,GSM1441974,110283_PBMC_0,110283,0,0,True,,0.9885,-0.06576,110283_d0
+flu_yale_2011,GSM1441975,110283_PBMC_4,110283,4,4,False,day not used by any regime,0.9897,0.01709,
+flu_yale_2011,GSM1441976,110283_PBMC_7,110283,7,7,True,,0.9866,-0.1906,110283_d7
+flu_yale_2011,GSM1441977,110283_PBMC_28,110283,28,28,False,day not used by any regime,0.9916,0.1493,
+flu_yale_2011,GSM1441978,110285_PBMC_0,110285,0,0,True,,0.9849,-0.3068,110285_d0
+flu_yale_2011,GSM1441979,110285_PBMC_4,110285,4,4,False,day not used by any regime,0.9856,-0.2558,
+flu_yale_2011,GSM1441980,110285_PBMC_7,110285,7,7,True,,0.9787,-0.7264,110285_d7
+flu_yale_2011,GSM1441981,110285_PBMC_28,110285,28,28,False,day not used by any regime,0.9895,0.003096,
+flu_yale_2011,GSM1441982,110286_PBMC_0,110286,0,0,True,,0.9873,-0.1431,110286_d0
+flu_yale_2011,GSM1441983,110286_PBMC_4,110286,4,4,False,day not used by any regime,0.9876,-0.1222,
+flu_yale_2011,GSM1441984,110286_PBMC_7,110286,7,7,True,,0.9864,-0.2056,110286_d7
+flu_yale_2011,GSM1441985,110286_PBMC_28,110286,28,28,False,day not used by any regime,0.9873,-0.1466,
+yf_emory,GSM339820,Trial1 Subject ID 1901 Day 0,T1_1901,0,0,True,,0.9909,0.1279,T1_1901_d0
+yf_emory,GSM339821,Trial1 Subject ID 1901 Day 3,T1_1901,3,3,True,,0.984,-0.3431,T1_1901_d3
+yf_emory,GSM339822,Trial1 Subject ID 1901 Day 7,T1_1901,7,7,True,,0.9873,-0.12,T1_1901_d7
+yf_emory,GSM339823,Trial1 Subject ID 1902 Day 0,T1_1902,0,0,True,,0.9916,0.1718,T1_1902_d0
+yf_emory,GSM339824,Trial1 Subject ID 1902 Day 3,T1_1902,3,3,True,,0.9915,0.1674,T1_1902_d3
+yf_emory,GSM339825,Trial1 Subject ID 1902 Day 7,T1_1902,7,7,True,,0.9904,0.09061,T1_1902_d7
+yf_emory,GSM339826,Trial1 Subject ID 1903 Day 0,T1_1903,0,0,True,,0.9597,-1.981,T1_1903_d0
+yf_emory,GSM339827,Trial1 Subject ID 1903 Day 3,T1_1903,3,3,True,,0.9896,0.03496,T1_1903_d3
+yf_emory,GSM339828,Trial1 Subject ID 1903 Day 7,T1_1903,7,7,True,,0.9891,0.001357,T1_1903_d7
+yf_emory,GSM339829,Trial1 Subject ID 1904 Day 0,T1_1904,0,0,True,,0.9575,-2.127,T1_1904_d0
+yf_emory,GSM339830,Trial1 Subject ID 1904 Day 3,T1_1904,3,3,True,,0.9892,0.01113,T1_1904_d3
+yf_emory,GSM339831,Trial1 Subject ID 1904 Day 7,T1_1904,7,7,True,,0.9914,0.1573,T1_1904_d7
+yf_emory,GSM339832,Trial1 Subject ID 1906 Day 0,T1_1906,0,0,True,,0.9864,-0.1757,T1_1906_d0
+yf_emory,GSM339833,Trial1 Subject ID 1906 Day 3,T1_1906,3,3,True,,0.9888,-0.01506,T1_1906_d3
+yf_emory,GSM339834,Trial1 Subject ID 1906 Day 7,T1_1906,7,7,True,,0.9929,0.2592,T1_1906_d7
+yf_emory,GSM339835,Trial1 Subject ID 1907 Day 0,T1_1907,0,0,True,,0.9763,-0.8571,T1_1907_d0
+yf_emory,GSM339836,Trial1 Subject ID 1907 Day 3,T1_1907,3,3,True,,0.9901,0.07177,T1_1907_d3
+yf_emory,GSM339837,Trial1 Subject ID 1907 Day 7,T1_1907,7,7,True,,0.9897,0.04595,T1_1907_d7
+yf_emory,GSM339838,Trial1 Subject ID 1908 Day 0,T1_1908,0,0,True,,0.9846,-0.2971,T1_1908_d0
+yf_emory,GSM339839,Trial1 Subject ID 1908 Day 1,T1_1908,1,1,True,,0.9895,0.02919,T1_1908_d1
+yf_emory,GSM339840,Trial1 Subject ID 1908 Day 3,T1_1908,3,3,True,,0.9916,0.1727,T1_1908_d3
+yf_emory,GSM339841,Trial1 Subject ID 1908 Day 7,T1_1908,7,7,True,,0.9901,0.07228,T1_1908_d7
+yf_emory,GSM339842,Trial1 Subject ID 1908 Day 21,T1_1908,21,21,False,day not used by any regime,0.9833,-0.3848,
+yf_emory,GSM339843,Trial1 Subject ID 1909 Day 0,T1_1909,0,0,True,,0.9734,-1.057,T1_1909_d0
+yf_emory,GSM339844,Trial1 Subject ID 1909 Day 1,T1_1909,1,1,True,,0.9923,0.2162,T1_1909_d1
+yf_emory,GSM339845,Trial1 Subject ID 1909 Day 3,T1_1909,3,3,True,,0.9911,0.1385,T1_1909_d3
+yf_emory,GSM339846,Trial1 Subject ID 1909 Day 7,T1_1909,7,7,True,,0.9921,0.2047,T1_1909_d7
+yf_emory,GSM339847,Trial1 Subject ID 1909 Day 21,T1_1909,21,21,False,day not used by any regime,0.9872,-0.1277,
+yf_emory,GSM339848,Trial1 Subject ID 1910 Day 0,T1_1910,0,0,True,,0.9921,0.2021,T1_1910_d0
+yf_emory,GSM339849,Trial1 Subject ID 1910 Day 1,T1_1910,1,1,True,,0.9915,0.1644,T1_1910_d1
+yf_emory,GSM339850,Trial1 Subject ID 1910 Day 3,T1_1910,3,3,True,,0.9903,0.08695,T1_1910_d3
+yf_emory,GSM339851,Trial1 Subject ID 1910 Day 7,T1_1910,7,7,True,,0.983,-0.4116,T1_1910_d7
+yf_emory,GSM339852,Trial1 Subject ID 1910 Day 21,T1_1910,21,21,False,day not used by any regime,0.985,-0.2729,
+yf_emory,GSM339853,Trial1 Subject ID 1911 Day 0,T1_1911,0,0,True,,0.9924,0.2276,T1_1911_d0
+yf_emory,GSM339854,Trial1 Subject ID 1911 Day 1,T1_1911,1,1,True,,0.9922,0.2105,T1_1911_d1
+yf_emory,GSM339855,Trial1 Subject ID 1911 Day 3,T1_1911,3,3,True,,0.9904,0.08857,T1_1911_d3
+yf_emory,GSM339856,Trial1 Subject ID 1911 Day 7,T1_1911,7,7,True,,0.992,0.2011,T1_1911_d7
+yf_emory,GSM339857,Trial1 Subject ID 1911 Day 21,T1_1911,21,21,False,day not used by any regime,0.9784,-0.7179,
+yf_emory,GSM339858,Trial1 Subject ID 1912 Day 0,T1_1912,0,0,True,,0.9901,0.07047,T1_1912_d0
+yf_emory,GSM339859,Trial1 Subject ID 1912 Day 1,T1_1912,1,1,True,,0.9916,0.1692,T1_1912_d1
+yf_emory,GSM339860,Trial1 Subject ID 1912 Day 3,T1_1912,3,3,True,,0.9924,0.2225,T1_1912_d3
+yf_emory,GSM339861,Trial1 Subject ID 1912 Day 7,T1_1912,7,7,True,,0.9901,0.06757,T1_1912_d7
+yf_emory,GSM339862,Trial1 Subject ID 1912 Day 21,T1_1912,21,21,False,day not used by any regime,0.9897,0.04452,
+yf_emory,GSM339863,Trial1 Subject ID 1913 Day 0,T1_1913,0,0,True,,0.9844,-0.3161,T1_1913_d0
+yf_emory,GSM339864,Trial1 Subject ID 1913 Day 1,T1_1913,1,1,True,,0.9921,0.2031,T1_1913_d1
+yf_emory,GSM339865,Trial1 Subject ID 1913 Day 3,T1_1913,3,3,True,,0.992,0.2015,T1_1913_d3
+yf_emory,GSM339866,Trial1 Subject ID 1913 Day 7,T1_1913,7,7,True,,0.9886,-0.02932,T1_1913_d7
+yf_emory,GSM339867,Trial1 Subject ID 1913 Day 21,T1_1913,21,21,False,day not used by any regime,0.9898,0.0481,
+yf_emory,GSM339868,Trial1 Subject ID 1914 Day 0,T1_1914,0,0,True,,0.9805,-0.577,T1_1914_d0
+yf_emory,GSM339869,Trial1 Subject ID 1914 Day 3,T1_1914,3,3,True,,0.9827,-0.4283,T1_1914_d3
+yf_emory,GSM339870,Trial1 Subject ID 1914 Day 7,T1_1914,7,7,True,,0.9887,-0.02561,T1_1914_d7
+yf_emory,GSM339871,Trial1 Subject ID 1915 Day 0,T1_1915,0,0,True,,0.9838,-0.3537,T1_1915_d0
+yf_emory,GSM339872,Trial1 Subject ID 1915 Day 3,T1_1915,3,3,True,,0.9833,-0.3855,T1_1915_d3
+yf_emory,GSM339873,Trial1 Subject ID 1915 Day 7,T1_1915,7,7,True,,0.988,-0.07424,T1_1915_d7
+yf_emory,GSM339874,Trial1 Subject ID 1916 Day 0,T1_1916,0,0,True,,0.9845,-0.3066,T1_1916_d0
+yf_emory,GSM339875,Trial1 Subject ID 1916 Day 3,T1_1916,3,3,True,,0.9877,-0.09078,T1_1916_d3
+yf_emory,GSM339876,Trial1 Subject ID 1916 Day 7,T1_1916,7,7,True,,0.9809,-0.5507,T1_1916_d7
+yf_emory,GSM339877,Trial2 Subject ID B02 Day 0,T2_B02,0,0,True,,0.9889,-0.01004,T2_B02_d0
+yf_emory,GSM339878,Trial2 Subject ID B02 Day 3,T2_B02,3,3,True,,0.9928,0.2505,T2_B02_d3
+yf_emory,GSM339879,Trial2 Subject ID B02 Day 7,T2_B02,7,7,True,,0.9819,-0.485,T2_B02_d7
+yf_emory,GSM339880,Trial2 Subject ID B03 Day 0,T2_B03,0,0,True,,0.9756,-0.9078,T2_B03_d0
+yf_emory,GSM339881,Trial2 Subject ID B03 Day 3,T2_B03,3,3,True,,0.9886,-0.03041,T2_B03_d3
+yf_emory,GSM339882,Trial2 Subject ID B03 Day 7,T2_B03,7,7,True,,0.9863,-0.1849,T2_B03_d7
+yf_emory,GSM339883,Trial2 Subject ID B08 Day 0,T2_B08,0,0,True,,0.9891,0,T2_B08_d0
+yf_emory,GSM339884,Trial2 Subject ID B08 Day 3,T2_B08,3,3,True,,0.9908,0.1184,T2_B08_d3
+yf_emory,GSM339885,Trial2 Subject ID B08 Day 7,T2_B08,7,7,True,,0.9919,0.1924,T2_B08_d7
+yf_emory,GSM339886,Trial2 Subject ID B09 Day 0,T2_B09,0,0,True,,0.9915,0.1641,T2_B09_d0
+yf_emory,GSM339887,Trial2 Subject ID B09 Day 3,T2_B09,3,3,True,,0.9935,0.2998,T2_B09_d3
+yf_emory,GSM339888,Trial2 Subject ID B09 Day 7,T2_B09,7,7,True,,0.9903,0.08084,T2_B09_d7
+yf_emory,GSM339889,Trial2 Subject ID D03 Day 0,T2_D03,0,0,True,,0.983,-0.4054,T2_D03_d0
+yf_emory,GSM339890,Trial2 Subject ID D03 Day 3,T2_D03,3,3,True,,0.9878,-0.08657,T2_D03_d3
+yf_emory,GSM339891,Trial2 Subject ID D03 Day 7,T2_D03,7,7,True,,0.9901,0.07125,T2_D03_d7
+yf_emory,GSM339892,Trial2 Subject ID E04 Day 0,T2_E04,0,0,True,,0.9883,-0.05319,T2_E04_d0
+yf_emory,GSM339893,Trial2 Subject ID E04 Day 3,T2_E04,3,3,True,,0.9863,-0.1889,T2_E04_d3
+yf_emory,GSM339894,Trial2 Subject ID E04 Day 7,T2_E04,7,7,True,,0.9683,-1.403,T2_E04_d7
+yf_emory,GSM339895,Trial2 Subject ID E08 Day 0,T2_E08,0,0,True,,0.9905,0.09849,T2_E08_d0
+yf_emory,GSM339896,Trial2 Subject ID E08 Day 3,T2_E08,3,3,True,,0.9788,-0.6937,T2_E08_d3
+yf_emory,GSM339897,Trial2 Subject ID E08 Day 7,T2_E08,7,7,True,,0.986,-0.2086,T2_E08_d7
+yf_emory,GSM339898,Trial2 Subject ID E09 Day 0,T2_E09,0,0,True,,0.9923,0.2168,T2_E09_d0
+yf_emory,GSM339899,Trial2 Subject ID E09 Day 3,T2_E09,3,3,True,,0.9924,0.2242,T2_E09_d3
+yf_emory,GSM339900,Trial2 Subject ID E09 Day 7,T2_E09,7,7,True,,0.9875,-0.107,T2_E09_d7
+yf_emory,GSM339901,Trial2 Subject ID G01 Day 0,T2_G01,0,0,True,,0.9843,-0.3186,T2_G01_d0
+yf_emory,GSM339902,Trial2 Subject ID G01 Day 3,T2_G01,3,3,True,,0.9853,-0.2516,T2_G01_d3
+yf_emory,GSM339903,Trial2 Subject ID G01 Day 7,T2_G01,7,7,True,,0.987,-0.1397,T2_G01_d7
+yf_emory,GSM339904,Trial2 Subject ID G03 Day 0,T2_G03,0,0,True,,0.991,0.1332,T2_G03_d0
+yf_emory,GSM339905,Trial2 Subject ID G03 Day 3,T2_G03,3,3,True,,0.9872,-0.1263,T2_G03_d3
+yf_emory,GSM339906,Trial2 Subject ID G03 Day 7,T2_G03,7,7,True,,0.9868,-0.15,T2_G03_d7
+mrna_bnt162b2,GSM5900628,PID2053_BL,PID2053,0,0,True,,0.9927,0.0913,PID2053_d0
+mrna_bnt162b2,GSM5900629,PID2053_Day1.2,PID2053,1,2,True,,0.9926,0.08049,PID2053_d1
+mrna_bnt162b2,GSM5900630,PID2053_Day7,PID2053,7,7,True,,0.9892,-0.1459,PID2053_d7
+mrna_bnt162b2,GSM5900631,PID2053_Day21,PID2053,21,21,False,day not used by any regime,0.9944,0.2016,
+mrna_bnt162b2,GSM5900632,PID2053_Day22.23,PID2053,22,22,False,day not used by any regime,0.9738,-1.184,
+mrna_bnt162b2,GSM5900633,PID2053_Day28,PID2053,28,28,False,day not used by any regime,0.9913,-0.005168,
+mrna_bnt162b2,GSM5900634,PID2028_BL,PID2028,0,0,True,,0.9921,0.04647,PID2028_d0
+mrna_bnt162b2,GSM5900635,PID2028_Day1.2,PID2028,1,1,True,,0.9929,0.1018,PID2028_d1
+mrna_bnt162b2,GSM5900636,PID2028_Day7,PID2028,7,7,True,,0.9777,-0.9197,PID2028_d7
+mrna_bnt162b2,GSM5900637,PID2028_Day21,PID2028,21,21,False,day not used by any regime,0.9933,0.1297,
+mrna_bnt162b2,GSM5900638,PID2028_Day22.23,PID2028,22,23,False,day not used by any regime,0.99,-0.09561,
+mrna_bnt162b2,GSM5900639,PID2028_Day28,PID2028,28,28,False,day not used by any regime,0.9932,0.1225,
+mrna_bnt162b2,GSM5900640,PID2013_BL,PID2013,0,0,True,,0.9847,-0.4493,PID2013_d0
+mrna_bnt162b2,GSM5900641,PID2013_Day1.2,PID2013,1,1,True,,0.9902,-0.08101,PID2013_d1
+mrna_bnt162b2,GSM5900642,PID2013_Day7,PID2013,7,7,False,failed the quality control of the authors,0.8226,-11.38,
+mrna_bnt162b2,GSM5900643,PID2013_Day21,PID2013,21,21,False,day not used by any regime,0.9582,-2.236,
+mrna_bnt162b2,GSM5900644,PID2013_Day28,PID2013,28,28,False,day not used by any regime,0.9944,0.2019,
+mrna_bnt162b2,GSM5900645,PID2045_BL,PID2045,0,0,True,,0.9931,0.1147,PID2045_d0
+mrna_bnt162b2,GSM5900646,PID2045_Day1.2,PID2045,1,2,True,,0.9826,-0.5945,PID2045_d1
+mrna_bnt162b2,GSM5900647,PID2045_Day7,PID2045,7,7,True,,0.9931,0.1136,PID2045_d7
+mrna_bnt162b2,GSM5900648,PID2045_Day21,PID2045,21,21,False,day not used by any regime,0.9846,-0.4554,
+mrna_bnt162b2,GSM5900649,PID2045_Day22.23,PID2045,22,22,False,day not used by any regime,0.9855,-0.3961,
+mrna_bnt162b2,GSM5900650,PID2045_Day28,PID2045,28,28,False,day not used by any regime,0.9936,0.1518,
+mrna_bnt162b2,GSM5900651,PID2018_BL,PID2018,0,0,True,,0.9929,0.1006,PID2018_d0
+mrna_bnt162b2,GSM5900652,PID2018_Day1.2,PID2018,1,1,True,,0.9838,-0.5087,PID2018_d1
+mrna_bnt162b2,GSM5900653,PID2018_Day21,PID2018,21,21,False,day not used by any regime,0.9914,-0.001587,
+mrna_bnt162b2,GSM5900654,PID2018_Day22.23,PID2018,22,23,False,day not used by any regime,0.9759,-1.045,
+mrna_bnt162b2,GSM5900655,PID2018_Day28,PID2018,28,28,False,day not used by any regime,0.988,-0.2286,
+mrna_bnt162b2,GSM5900656,PID2042_BL,PID2042,0,0,True,,0.9938,0.161,PID2042_d0
+mrna_bnt162b2,GSM5900657,PID2042_Day1.2,PID2042,1,1,True,,0.9882,-0.2135,PID2042_d1
+mrna_bnt162b2,GSM5900658,PID2042_Day7,PID2042,7,7,True,,0.9938,0.1612,PID2042_d7
+mrna_bnt162b2,GSM5900659,PID2042_Day21,PID2042,21,21,False,day not used by any regime,0.993,0.1079,
+mrna_bnt162b2,GSM5900660,PID2042_Day22.23,PID2042,22,22,False,day not used by any regime,0.9776,-0.9288,
+mrna_bnt162b2,GSM5900661,PID2042_Day28,PID2042,28,28,False,day not used by any regime,0.9938,0.1612,
+mrna_bnt162b2,GSM5900662,PID2007_BL,PID2007,0,0,True,,0.9931,0.1182,PID2007_d0
+mrna_bnt162b2,GSM5900663,PID2007_Day1.2,PID2007,1,1,True,,0.9921,0.04909,PID2007_d1
+mrna_bnt162b2,GSM5900664,PID2007_Day7,PID2007,7,7,True,,0.9718,-1.322,PID2007_d7
+mrna_bnt162b2,GSM5900665,PID2007_Day21,PID2007,21,21,False,day not used by any regime,0.9922,0.05554,
+mrna_bnt162b2,GSM5900666,PID2007_Day22.23,PID2007,22,23,False,day not used by any regime,0.9927,0.09153,
+mrna_bnt162b2,GSM5900667,PID2007_Day28,PID2007,28,28,False,day not used by any regime,0.9931,0.1176,
+mrna_bnt162b2,GSM5900668,PID2027_BL,PID2027,0,0,False,subject has no response label,0.9928,0.09361,
+mrna_bnt162b2,GSM5900669,PID2027_Day1.2,PID2027,1,2,False,subject has no response label,0.9927,0.08653,
+mrna_bnt162b2,GSM5900670,PID2027_Day7,PID2027,7,7,False,subject has no response label,0.9934,0.1373,
+mrna_bnt162b2,GSM5900671,PID2027_Day21,PID2027,21,21,False,subject has no response label,0.9936,0.15,
+mrna_bnt162b2,GSM5900672,PID2027_Day22.23,PID2027,22,22,False,subject has no response label,0.9879,-0.2364,
+mrna_bnt162b2,GSM5900673,PID2027_Day28,PID2027,28,28,False,subject has no response label,0.9926,0.08506,
+mrna_bnt162b2,GSM5900674,PID2044_BL,PID2044,0,0,True,,0.9915,0.007854,PID2044_d0
+mrna_bnt162b2,GSM5900675,PID2044_Day1.2,PID2044,1,2,True,,0.9936,0.1514,PID2044_d1
+mrna_bnt162b2,GSM5900676,PID2044_Day7,PID2044,7,7,True,,0.9948,0.2296,PID2044_d7
+mrna_bnt162b2,GSM5900677,PID2044_Day21,PID2044,21,21,False,day not used by any regime,0.9936,0.1487,
+mrna_bnt162b2,GSM5900678,PID2044_Day22.23,PID2044,22,22,False,day not used by any regime,0.992,0.03883,
+mrna_bnt162b2,GSM5900679,PID2044_Day28,PID2044,28,28,False,day not used by any regime,0.9935,0.1445,
+mrna_bnt162b2,GSM5900680,PID2048_BL,PID2048,0,0,True,,0.9925,0.07644,PID2048_d0
+mrna_bnt162b2,GSM5900681,PID2048_Day1.2,PID2048,1,2,True,,0.9932,0.1223,PID2048_d1
+mrna_bnt162b2,GSM5900682,PID2048_Day7,PID2048,7,7,True,,0.985,-0.4306,PID2048_d7
+mrna_bnt162b2,GSM5900683,PID2048_Day21,PID2048,21,21,False,day not used by any regime,0.9844,-0.4705,
+mrna_bnt162b2,GSM5900684,PID2048_Day22.23,PID2048,22,22,False,day not used by any regime,0.9918,0.02859,
+mrna_bnt162b2,GSM5900685,PID2048_Day28,PID2048,28,28,False,day not used by any regime,0.9929,0.1039,
+mrna_bnt162b2,GSM5900686,PID2012_BL,PID2012,0,0,True,,0.9919,0.03538,PID2012_d0
+mrna_bnt162b2,GSM5900687,PID2012_Day7,PID2012,7,7,True,,0.9922,0.057,PID2012_d7
+mrna_bnt162b2,GSM5900688,PID2012_Day21,PID2012,21,21,False,day not used by any regime,0.9903,-0.07162,
+mrna_bnt162b2,GSM5900689,PID2012_Day22.23,PID2012,22,22,False,day not used by any regime,0.9782,-0.8867,
+mrna_bnt162b2,GSM5900690,PID2012_Day28,PID2012,28,28,False,day not used by any regime,0.9916,0.01483,
+mrna_bnt162b2,GSM5900691,PID2052_BL,PID2052,0,0,True,,0.9879,-0.2378,PID2052_d0
+mrna_bnt162b2,GSM5900692,PID2052_Day1.2,PID2052,1,2,True,,0.9924,0.07137,PID2052_d1
+mrna_bnt162b2,GSM5900693,PID2052_Day7,PID2052,7,7,True,,0.9847,-0.4526,PID2052_d7
+mrna_bnt162b2,GSM5900694,PID2052_Day21,PID2052,21,21,False,day not used by any regime,0.994,0.1746,
+mrna_bnt162b2,GSM5900695,PID2052_Day22.23,PID2052,22,22,False,day not used by any regime,0.9869,-0.3047,
+mrna_bnt162b2,GSM5900696,PID2052_Day28,PID2052,28,28,False,day not used by any regime,0.9502,-2.779,
+mrna_bnt162b2,GSM5900697,PID2040_BL,PID2040,0,0,True,,0.9925,0.07216,PID2040_d0
+mrna_bnt162b2,GSM5900698,PID2040_Day1.2,PID2040,1,1,True,,0.9932,0.1256,PID2040_d1
+mrna_bnt162b2,GSM5900699,PID2040_Day7,PID2040,7,7,True,,0.9903,-0.07077,PID2040_d7
+mrna_bnt162b2,GSM5900700,PID2040_Day21,PID2040,21,21,False,day not used by any regime,0.9955,0.2759,
+mrna_bnt162b2,GSM5900701,PID2040_Day22.23,PID2040,22,23,False,day not used by any regime,0.9945,0.2122,
+mrna_bnt162b2,GSM5900702,PID2040_Day28,PID2040,28,28,False,day not used by any regime,0.9949,0.2392,
+mrna_bnt162b2,GSM5900703,PID2047_BL,PID2047,0,0,True,,0.9931,0.1187,PID2047_d0
+mrna_bnt162b2,GSM5900704,PID2047_Day1,PID2047,1,1,True,,0.9938,0.1621,PID2047_d1
+mrna_bnt162b2,GSM5900705,PID2047_Day2,PID2047,1,2,False,a sample from an earlier day of the same window is used,0.984,-0.4945,
+mrna_bnt162b2,GSM5900706,PID2047_Day7,PID2047,7,7,True,,0.9925,0.07659,PID2047_d7
+mrna_bnt162b2,GSM5900707,PID2047_Day21,PID2047,21,21,False,day not used by any regime,0.9955,0.275,
+mrna_bnt162b2,GSM5900708,PID2047_Day22.23,PID2047,22,22,False,day not used by any regime,0.9934,0.1389,
+mrna_bnt162b2,GSM5900709,PID2047_Day28,PID2047,28,28,False,day not used by any regime,0.9925,0.074,
+mrna_bnt162b2,GSM5900710,PID2034_BL,PID2034,0,0,False,failed the quality control of the authors,0.9631,-1.911,
+mrna_bnt162b2,GSM5900711,PID2034_Day7,PID2034,7,7,True,,0.9933,0.1271,PID2034_d7
+mrna_bnt162b2,GSM5900712,PID2034_Day21,PID2034,21,21,False,day not used by any regime,0.9936,0.1529,
+mrna_bnt162b2,GSM5900713,PID2034_Day22.23,PID2034,22,23,False,day not used by any regime,0.9908,-0.04219,
+mrna_bnt162b2,GSM5900714,PID2034_Day28,PID2034,28,28,False,day not used by any regime,0.994,0.1757,
+mrna_bnt162b2,GSM5900715,PID2056_BL,PID2056,0,0,True,,0.9896,-0.1215,PID2056_d0
+mrna_bnt162b2,GSM5900716,PID2056_Day1.2,PID2056,1,2,True,,0.991,-0.02383,PID2056_d1
+mrna_bnt162b2,GSM5900717,PID2056_Day7,PID2056,7,7,True,,0.9852,-0.4198,PID2056_d7
+mrna_bnt162b2,GSM5900718,PID2056_Day21,PID2056,21,21,False,day not used by any regime,0.9922,0.05642,
+mrna_bnt162b2,GSM5900719,PID2056_Day22.23,PID2056,22,22,False,day not used by any regime,0.9613,-2.029,
+mrna_bnt162b2,GSM5900720,PID2056_Day28,PID2056,28,28,False,day not used by any regime,0.9914,-0.0002786,
+mrna_bnt162b2,GSM5900721,PID2009_BL,PID2009,0,0,True,,0.9849,-0.4362,PID2009_d0
+mrna_bnt162b2,GSM5900722,PID2009_Day1.2,PID2009,1,1,True,,0.9859,-0.3679,PID2009_d1
+mrna_bnt162b2,GSM5900723,PID2009_Day7,PID2009,7,7,True,,0.9863,-0.3415,PID2009_d7
+mrna_bnt162b2,GSM5900724,PID2009_Day21,PID2009,21,21,False,day not used by any regime,0.9841,-0.4887,
+mrna_bnt162b2,GSM5900725,PID2030_BL,PID2030,0,0,True,,0.9893,-0.1425,PID2030_d0
+mrna_bnt162b2,GSM5900726,PID2030_Day1.2,PID2030,1,1,True,,0.9932,0.1231,PID2030_d1
+mrna_bnt162b2,GSM5900727,PID2030_Day7,PID2030,7,7,True,,0.992,0.04082,PID2030_d7
+mrna_bnt162b2,GSM5900728,PID2030_Day22.23,PID2030,22,23,False,day not used by any regime,0.9887,-0.1784,
+mrna_bnt162b2,GSM5900729,PID2030_Day28,PID2030,28,28,False,day not used by any regime,0.9934,0.1388,
+mrna_bnt162b2,GSM5900730,PID2020_BL,PID2020,0,0,True,,0.9856,-0.3903,PID2020_d0
+mrna_bnt162b2,GSM5900731,PID2020_Day1.2,PID2020,1,1,True,,0.9917,0.02098,PID2020_d1
+mrna_bnt162b2,GSM5900732,PID2020_Day7,PID2020,7,7,True,,0.9911,-0.02018,PID2020_d7
+mrna_bnt162b2,GSM5900733,PID2020_Day21,PID2020,21,21,False,day not used by any regime,0.9931,0.1144,
+mrna_bnt162b2,GSM5900734,PID2020_Day22.23,PID2020,22,23,False,day not used by any regime,0.9905,-0.05942,
+mrna_bnt162b2,GSM5900735,PID2020_Day28,PID2020,28,28,False,day not used by any regime,0.9923,0.06308,
+mrna_bnt162b2,GSM5900736,PID2054_BL,PID2054,0,0,True,,0.9909,-0.03566,PID2054_d0
+mrna_bnt162b2,GSM5900737,PID2054_Day1.2,PID2054,1,2,True,,0.9914,0,PID2054_d1
+mrna_bnt162b2,GSM5900738,PID2054_Day7,PID2054,7,7,True,,0.9912,-0.01064,PID2054_d7
+mrna_bnt162b2,GSM5900739,PID2054_Day21,PID2054,21,21,False,failed the quality control of the authors,0.9819,-0.6365,
+mrna_bnt162b2,GSM5900740,PID2054_Day22.23,PID2054,22,22,False,day not used by any regime,0.9768,-0.9828,
+mrna_bnt162b2,GSM5900741,PID2054_Day28,PID2054,28,28,False,day not used by any regime,0.9941,0.1827,
+mrna_bnt162b2,GSM5900742,PID2011_BL,PID2011,0,0,True,,0.994,0.1784,PID2011_d0
+mrna_bnt162b2,GSM5900743,PID2011_Day1.2,PID2011,1,1,True,,0.9928,0.0924,PID2011_d1
+mrna_bnt162b2,GSM5900744,PID2011_Day7,PID2011,7,7,True,,0.9918,0.02812,PID2011_d7
+mrna_bnt162b2,GSM5900745,PID2011_Day21,PID2011,21,21,False,day not used by any regime,0.9931,0.117,
+mrna_bnt162b2,GSM5900746,PID2011_Day22.23,PID2011,22,22,False,day not used by any regime,0.9831,-0.5562,
+mrna_bnt162b2,GSM5900747,PID2051_BL,PID2051,0,0,True,,0.9927,0.09178,PID2051_d0
+mrna_bnt162b2,GSM5900748,PID2051_Day1,PID2051,1,1,True,,0.9896,-0.1211,PID2051_d1
+mrna_bnt162b2,GSM5900749,PID2051_Day2,PID2051,1,2,False,a sample from an earlier day of the same window is used,0.994,0.1765,
+mrna_bnt162b2,GSM5900750,PID2051_Day7,PID2051,7,7,True,,0.9923,0.05996,PID2051_d7
+mrna_bnt162b2,GSM5900751,PID2051_Day21,PID2051,21,21,False,day not used by any regime,0.993,0.1117,
+mrna_bnt162b2,GSM5900752,PID2051_Day22.23,PID2051,22,22,False,day not used by any regime,0.9836,-0.5277,
+mrna_bnt162b2,GSM5900753,PID2051_Day28,PID2051,28,28,False,day not used by any regime,0.9925,0.07394,
+mrna_bnt162b2,GSM5900754,PID2055_BL,PID2055,0,0,True,,0.9943,0.1992,PID2055_d0
+mrna_bnt162b2,GSM5900755,PID2055_Day1.2,PID2055,1,2,True,,0.9883,-0.2085,PID2055_d1
+mrna_bnt162b2,GSM5900756,PID2055_Day7,PID2055,7,7,True,,0.9928,0.0969,PID2055_d7
+mrna_bnt162b2,GSM5900757,PID2055_Day21,PID2055,21,21,False,day not used by any regime,0.9931,0.1165,
+mrna_bnt162b2,GSM5900758,PID2055_Day22.23,PID2055,22,22,False,day not used by any regime,0.9797,-0.7846,
+mrna_bnt162b2,GSM5900759,PID2055_Day28,PID2055,28,28,False,day not used by any regime,0.9914,0.002822,
+mrna_bnt162b2,GSM5900760,PID2031_BL,PID2031,0,0,True,,0.9931,0.1186,PID2031_d0
+mrna_bnt162b2,GSM5900761,PID2031_Day1.2,PID2031,1,2,True,,0.9907,-0.04574,PID2031_d1
+mrna_bnt162b2,GSM5900762,PID2031_Day7,PID2031,7,7,True,,0.9893,-0.1378,PID2031_d7
+mrna_bnt162b2,GSM5900763,PID2031_Day21,PID2031,21,21,False,day not used by any regime,0.9871,-0.2855,
+mrna_bnt162b2,GSM5900764,PID2031_Day22.23,PID2031,22,23,False,day not used by any regime,0.9881,-0.2228,
+mrna_bnt162b2,GSM5900765,PID2031_Day28,PID2031,28,28,False,day not used by any regime,0.9919,0.03824,
+mrna_bnt162b2,GSM5900766,PID2050_BL,PID2050,0,0,True,,0.9775,-0.934,PID2050_d0
+mrna_bnt162b2,GSM5900767,PID2050_Day7,PID2050,7,7,True,,0.9925,0.07885,PID2050_d7
+mrna_bnt162b2,GSM5900768,PID2050_Day21,PID2050,21,21,False,day not used by any regime,0.9933,0.1325,
+mrna_bnt162b2,GSM5900769,PID2050_Day22.23,PID2050,22,22,False,day not used by any regime,0.9643,-1.828,
+mrna_bnt162b2,GSM5900770,PID2050_Day28,PID2050,28,28,False,day not used by any regime,0.9898,-0.1079,
+mrna_bnt162b2,GSM5900771,PID2049_BL,PID2049,0,0,True,,0.9901,-0.08474,PID2049_d0
+mrna_bnt162b2,GSM5900772,PID2049_Day1,PID2049,1,1,True,,0.9914,0.0001315,PID2049_d1
+mrna_bnt162b2,GSM5900773,PID2049_Day2,PID2049,1,2,False,a sample from an earlier day of the same window is used,0.9934,0.1345,
+mrna_bnt162b2,GSM5900774,PID2049_Day7,PID2049,7,7,True,,0.9941,0.1814,PID2049_d7
+mrna_bnt162b2,GSM5900775,PID2049_Day21,PID2049,21,21,False,day not used by any regime,0.9952,0.2599,
+mrna_bnt162b2,GSM5900776,PID2049_Day22.23,PID2049,22,22,False,day not used by any regime,0.9817,-0.6524,
+mrna_bnt162b2,GSM5900777,PID2049_Day28,PID2049,28,28,False,day not used by any regime,0.9919,0.03738,
+mrna_bnt162b2,GSM5900778,PID2036_BL,PID2036,0,0,True,,0.9812,-0.69,PID2036_d0
+mrna_bnt162b2,GSM5900779,PID2036_Day1.2,PID2036,1,1,True,,0.9931,0.1152,PID2036_d1
+mrna_bnt162b2,GSM5900780,PID2036_Day7,PID2036,7,7,True,,0.9932,0.1221,PID2036_d7
+mrna_bnt162b2,GSM5900781,PID2036_Day21,PID2036,21,21,False,day not used by any regime,0.9863,-0.3426,
+mrna_bnt162b2,GSM5900782,PID2036_Day22.23,PID2036,22,23,False,day not used by any regime,0.9879,-0.2365,
+mrna_bnt162b2,GSM5900783,PID2036_Day28,PID2036,28,28,False,day not used by any regime,0.9913,-0.005449,
+mrna_bnt162b2,GSM5900784,PID2038_BL,PID2038,0,0,True,,0.9815,-0.6685,PID2038_d0
+mrna_bnt162b2,GSM5900785,PID2038_Day7,PID2038,7,7,True,,0.9931,0.1157,PID2038_d7
+mrna_bnt162b2,GSM5900786,PID2038_Day21,PID2038,21,21,False,day not used by any regime,0.9866,-0.3256,
+mrna_bnt162b2,GSM5900787,PID2038_Day22,PID2038,22,22,False,day not used by any regime,0.9834,-0.5415,
+mrna_bnt162b2,GSM5900788,PID2038_Day28,PID2038,28,28,False,day not used by any regime,0.9942,0.1872,
+mrna_bnt162b2,GSM5900789,PID2043_BL,PID2043,0,0,True,,0.9884,-0.1987,PID2043_d0
+mrna_bnt162b2,GSM5900790,PID2043_Day1.2,PID2043,1,2,True,,0.9901,-0.0896,PID2043_d1
+mrna_bnt162b2,GSM5900791,PID2043_Day7,PID2043,7,7,True,,0.9897,-0.1141,PID2043_d7
+mrna_bnt162b2,GSM5900792,PID2043_Day21,PID2043,21,21,False,day not used by any regime,0.9837,-0.5166,
+mrna_bnt162b2,GSM5900793,PID2043_Day22.23,PID2043,22,22,False,day not used by any regime,0.9739,-1.176,
+mrna_bnt162b2,GSM5900794,PID2043_Day28,PID2043,28,28,False,day not used by any regime,0.98,-0.767,
+mrna_bnt162b2,GSM5900795,PID2000_BL,PID2000,0,0,True,,0.9853,-0.4094,PID2000_d0
+mrna_bnt162b2,GSM5900796,PID2000_Day1.2,PID2000,1,1,True,,0.9904,-0.06647,PID2000_d1
+mrna_bnt162b2,GSM5900797,PID2000_Day7,PID2000,7,7,True,,0.9896,-0.1223,PID2000_d7
+mrna_bnt162b2,GSM5900798,PID2000_Day21,PID2000,21,21,False,day not used by any regime,0.9937,0.1585,
+mrna_bnt162b2,GSM5900799,PID2000_Day22.23,PID2000,22,22,False,day not used by any regime,0.9723,-1.285,
+mrna_bnt162b2,GSM5900800,PID2000_Day28,PID2000,28,28,False,day not used by any regime,0.9889,-0.1652,
+mrna_bnt162b2,GSM5900801,PID2001_BL,PID2001,0,0,True,,0.9924,0.07006,PID2001_d0
+mrna_bnt162b2,GSM5900802,PID2001_Day1.2,PID2001,1,1,False,failed the quality control of the authors,0.9611,-2.043,
+mrna_bnt162b2,GSM5900803,PID2001_Day7,PID2001,7,7,True,,0.9886,-0.1906,PID2001_d7
+mrna_bnt162b2,GSM5900804,PID2001_Day21,PID2001,21,21,False,day not used by any regime,0.9805,-0.7326,
+mrna_bnt162b2,GSM5900805,PID2001_Day22.23,PID2001,22,23,False,day not used by any regime,0.9854,-0.402,
+mrna_bnt162b2,GSM5900806,PID2001_Day28,PID2001,28,28,False,day not used by any regime,0.9927,0.08832,
+mrna_bnt162b2,GSM5900807,PID2046_BL,PID2046,0,0,True,,0.9866,-0.3239,PID2046_d0
+mrna_bnt162b2,GSM5900808,PID2046_Day1.2,PID2046,1,2,True,,0.9889,-0.1679,PID2046_d1
+mrna_bnt162b2,GSM5900809,PID2046_Day7,PID2046,7,7,True,,0.9887,-0.1829,PID2046_d7
+mrna_bnt162b2,GSM5900810,PID2046_Day21,PID2046,21,21,False,day not used by any regime,0.9859,-0.37,
+mrna_bnt162b2,GSM5900811,PID2046_Day22.23,PID2046,22,22,False,day not used by any regime,0.9784,-0.8788,
+mrna_bnt162b2,GSM5900812,PID2046_Day28,PID2046,28,28,False,day not used by any regime,0.9889,-0.1677,

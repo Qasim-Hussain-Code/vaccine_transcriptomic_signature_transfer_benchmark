@@ -1,0 +1,8 @@
+cohort,genes_measured,takes_part,genes_in_universe
+flu_chi_2009,18827,True,11256
+flu_emory_2008,20377,True,11256
+flu_emory_2007,20327,False,11256
+flu_yale_2010,20679,True,11256
+flu_yale_2011,19294,True,11256
+yf_emory,14191,True,11256
+mrna_bnt162b2,23614,True,11256

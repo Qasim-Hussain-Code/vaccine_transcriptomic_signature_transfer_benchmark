@@ -1,0 +1,121 @@
+regime,collection,module,weight,abs_rank,targets_same_sign,targets,conserved,effect_flu_chi_2009,effect_flu_emory_2008,effect_flu_yale_2010,effect_flu_yale_2011,effect_mrna_bnt162b2,effect_yf_emory
+day0,btm,enriched in antigen presentation (II) (M95.0),0.02296,1,2,5,False,0.5522,-0.1633,-0.4889,0.1488,-0.125,0.3067
+day0,btm,TBA (M121),0.02061,2,2,5,False,0.1896,-0.1633,0,0.1131,-0.1964,0.1867
+day0,btm,TBA (M177.0),0.02048,3,2,5,False,0.489,-0.1837,-0.3111,0.03571,-0.5089,0.1867
+day0,btm,TBA (M98.0),0.01829,4,1,5,False,0.3022,-0.1633,0.3111,-0.05952,-0.125,-0.12
+day0,btm,TBA (M41.2),0.01774,5,2,5,False,0.2527,0.1429,0.02222,-0.03571,0,-0.2133
+day0,btm,TBA (M197),0.01721,6,2,5,False,0.3654,0.1939,-0.1111,-0.5298,-0.3036,0.08
+day0,btm,TBA (M120),-0.01556,7,3,5,False,-0.4588,0.04082,-0.8222,0.119,-0.02679,-0.09333
+day0,btm,TBA (source: naive B cells) (M152.1),0.01537,8,2,5,False,0.3626,0.05102,0,-0.4821,-0.1875,0.1867
+day0,btm,Naive B cell surface signature (S8),-0.01505,9,0,5,False,-0.3077,0,0.2444,0.01786,0.03571,0.3467
+day0,btm,regulation of antigen presentation and immune response (M5.0),0.0148,10,3,5,False,0.3049,-0.2347,-0.5333,0.2619,0.01786,0.5867
+day0,btm,TBA (M41.0),0.01448,11,3,5,False,0.3242,-0.1224,0.02222,-0.1012,0.4196,0.2
+day0,btm,TBA (M177.1),0.01434,12,1,5,False,0.3874,-0.2245,-0.2667,-0.05952,-0.05357,0.3333
+day0,btm,G protein coupled receptors cluster (M155),0.01403,13,2,5,False,0.4066,0.03061,-0.2,-0.1964,-0.2679,0.32
+day0,btm,activated dendritic cells (M67),0.014,14,3,5,False,0.3159,0.02041,-0.3111,0.0119,-0.2589,0.24
+day0,btm,TBA (source: B cells) (M152.0),0.01377,15,3,5,False,0.3022,0.2041,0.1111,-0.4167,0.02679,-0.06667
+day0,hallmark,HALLMARK_CHOLESTEROL_HOMEOSTASIS,-0.7251,1,3,5,False,0.04121,0.08163,-0.1111,0.08333,-0.2857,-0.2667
+day0,hallmark,HALLMARK_TGF_BETA_SIGNALING,-0.499,2,3,5,False,-0.1896,0.2755,-0.3333,0.3155,-0.2232,-0.2667
+day0,hallmark,HALLMARK_BILE_ACID_METABOLISM,0.4809,3,3,5,False,0.4231,-0.03061,0.04444,0.1071,-0.3661,0.4933
+day0,hallmark,HALLMARK_HEDGEHOG_SIGNALING,0.4551,4,4,5,False,0.206,0.06122,0.08889,0.1964,0.04464,-0.3067
+day0,hallmark,HALLMARK_UV_RESPONSE_DN,-0.4221,5,1,5,False,-0.25,0.02041,0.06667,0.2143,-0.0625,0.2
+day0,hallmark,HALLMARK_IL2_STAT5_SIGNALING,0.3802,6,1,5,False,0.217,0.1939,-0.4,-0.03571,-0.375,-0.05333
+day0,hallmark,HALLMARK_ESTROGEN_RESPONSE_LATE,0.3793,7,1,5,False,0.2115,0.1224,-0.4222,-0.02976,-0.08036,-0.3867
+day0,hallmark,HALLMARK_DNA_REPAIR,-0.3575,8,2,5,False,-0.0989,-0.07143,0.1778,0.08929,0.2411,-0.08
+day0,hallmark,HALLMARK_IL6_JAK_STAT3_SIGNALING,0.3276,9,3,5,False,0.4258,0.07143,-0.8222,0.1071,-0.3214,0.1467
+day0,hallmark,HALLMARK_HEME_METABOLISM,0.2957,10,2,5,False,0.1291,0.1633,0.2444,-0.2024,-0.1429,-0.1067
+day0,hallmark,HALLMARK_UNFOLDED_PROTEIN_RESPONSE,0.2795,11,4,5,False,0.2995,0.2041,0.1111,0.2083,-0.03571,0.04
+day0,hallmark,HALLMARK_MITOTIC_SPINDLE,0.2493,12,4,5,False,0.03846,0.5,-0.2889,0.1607,0.4554,0.2667
+day0,hallmark,HALLMARK_PROTEIN_SECRETION,0.2447,13,1,5,False,0.3077,-0.04082,-0.08889,-0.2619,-0.3036,0.4267
+day0,hallmark,HALLMARK_MYC_TARGETS_V2,0.2308,14,4,5,False,-0.1456,0.05102,0.3111,0.02976,0.3929,-0.2533
+day0,hallmark,HALLMARK_PEROXISOME,0.2192,15,2,5,False,0.3626,-0.3061,-0.1333,-0.1905,0.01786,0.2133
+day1,btm,CD1 and other DC receptors (M50),-0.008341,1,0,1,False,-0.4643,,,,0.2,
+day1,btm,G protein coupled receptors cluster (M155),-0.008164,2,1,1,True,-0.4588,,,,-0.05,
+day1,btm,TBA (M214),-0.007914,3,0,1,False,-0.5659,,,,0.2875,
+day1,btm,cytoskeletal remodeling (M32.8),0.007761,4,0,1,False,0.4451,,,,-0.175,
+day1,btm,enriched in B cells (III) (M47.2),-0.007531,5,0,1,False,-0.4588,,,,0.25,
+day1,btm,TBA (source: B cells) (M152.0),-0.007209,6,0,1,False,-0.3352,,,,0.075,
+day1,btm,CORO1A-DEF6 network (I) (M32.2),0.007121,7,0,1,False,0.4753,,,,-0.2375,
+day1,btm,T cell activation (IV) (M52),0.006984,8,0,1,False,0.4533,,,,0,
+day1,btm,"collagen, TGFB family et al (M77)",-0.006961,9,1,1,True,-0.3242,,,,-0.05,
+day1,btm,nucleotide metabolism (M181),0.006919,10,1,1,True,0.4066,,,,0.2375,
+day1,btm,TBA (M197),-0.006782,11,0,1,False,-0.3516,,,,0.1375,
+day1,btm,translation initiation (M227),-0.006649,12,0,1,False,-0.3681,,,,0,
+day1,btm,recruitment of neutrophils (M132),-0.006605,13,0,1,False,-0.3929,,,,0.2875,
+day1,btm,enriched in neutrophils (I) (M37.1),-0.006535,14,0,1,False,-0.3462,,,,0.2,
+day1,btm,TBA (M120),0.006392,15,0,1,False,0.4203,,,,-0.2,
+day1,hallmark,HALLMARK_TGF_BETA_SIGNALING,0.7888,1,0,1,False,0.1896,,,,-0.075,
+day1,hallmark,HALLMARK_ANDROGEN_RESPONSE,-0.651,2,0,1,False,-0.5769,,,,0.2625,
+day1,hallmark,HALLMARK_PROTEIN_SECRETION,-0.4829,3,0,1,False,-0.3984,,,,0.3125,
+day1,hallmark,HALLMARK_UV_RESPONSE_DN,0.4638,4,1,1,True,0.08516,,,,0.05,
+day1,hallmark,HALLMARK_MYC_TARGETS_V2,0.43,5,1,1,True,0.2802,,,,0.0875,
+day1,hallmark,HALLMARK_ESTROGEN_RESPONSE_LATE,-0.3874,6,1,1,True,-0.1044,,,,-0.1375,
+day1,hallmark,HALLMARK_MYOGENESIS,-0.3486,7,1,1,True,0.0522,,,,-0.175,
+day1,hallmark,HALLMARK_DNA_REPAIR,0.3363,8,0,1,False,0.03297,,,,-0.3125,
+day1,hallmark,HALLMARK_INTERFERON_ALPHA_RESPONSE,0.335,9,0,1,False,0.03297,,,,-0.05,
+day1,hallmark,HALLMARK_ADIPOGENESIS,0.3155,10,1,1,True,-0.1374,,,,0.25,
+day1,hallmark,HALLMARK_APOPTOSIS,0.3007,11,0,1,False,0,,,,-0.0625,
+day1,hallmark,HALLMARK_APICAL_SURFACE,-0.2778,12,0,1,False,-0.02473,,,,0.1125,
+day1,hallmark,HALLMARK_MITOTIC_SPINDLE,-0.2661,13,0,1,False,-0.2225,,,,0.05,
+day1,hallmark,HALLMARK_BILE_ACID_METABOLISM,-0.2472,14,0,1,False,-0.4286,,,,0,
+day1,hallmark,HALLMARK_G2M_CHECKPOINT,-0.2432,15,0,1,False,-0.07967,,,,0.0875,
+day3,btm,cell junction (M162.1),-0.005533,1,0,1,False,,-0.5238,,,,0.16
+day3,btm,erythrocyte differentiation (M173),-0.005088,2,0,1,False,,-0.5714,,,,0.08
+day3,btm,TBA (M249),-0.005058,3,0,1,False,,-0.5119,,,,0.28
+day3,btm,TBA (M244),-0.005029,4,0,1,False,,-0.5119,,,,0.02667
+day3,btm,cell division - E2F transcription network (M4.8),0.004895,5,0,1,False,,0.4405,,,,-0.2933
+day3,btm,E2F1 targets (Q4) (M10.1),0.004829,6,0,1,False,,0.4286,,,,-0.05333
+day3,btm,mitochondrial cluster (M235),0.004667,7,0,1,False,,0.4405,,,,-0.2667
+day3,btm,enriched in monocytes (I) (M4.15),-0.004613,8,1,1,True,,-0.4167,,,,-0.2667
+day3,btm,"extracellular matrix, complement (M140)",-0.004493,9,1,1,True,,-0.3929,,,,-0.24
+day3,btm,TBA (M177.1),0.00418,10,0,1,False,,0.4167,,,,-0.2667
+day3,btm,enriched in plasma membrane proteins (I) (M135.0),-0.004158,11,0,1,False,,-0.4048,,,,0.2267
+day3,btm,amino acid metabolishm and transport (M154.0),-0.004112,12,0,1,False,,-0.3929,,,,0.08
+day3,btm,TBA (M177.0),0.004096,13,0,1,False,,0.4286,,,,-0.1467
+day3,btm,TBA (source: memory B cells) (M152.2),-0.004069,14,0,1,False,,-0.4048,,,,0.1733
+day3,btm,TBA (M41.3),0.004058,15,1,1,True,,0.3333,,,,0.2267
+day3,hallmark,HALLMARK_PEROXISOME,0.07066,1,0,1,False,,0.75,,,,-0.2533
+day3,hallmark,HALLMARK_WNT_BETA_CATENIN_SIGNALING,0.05241,2,1,1,True,,0.4762,,,,0.48
+day3,hallmark,HALLMARK_P53_PATHWAY,-0.03587,3,0,1,False,,-0.4048,,,,0.1867
+day3,hallmark,HALLMARK_HEME_METABOLISM,-0.03292,4,0,1,False,,-0.3333,,,,0.04
+day3,hallmark,HALLMARK_UV_RESPONSE_UP,-0.03201,5,0,1,False,,-0.2857,,,,0.4533
+day3,hallmark,HALLMARK_COMPLEMENT,0.03061,6,0,1,False,,0.4405,,,,-0.1467
+day3,hallmark,HALLMARK_UV_RESPONSE_DN,-0.02971,7,1,1,True,,-0.2619,,,,-0.24
+day3,hallmark,HALLMARK_ESTROGEN_RESPONSE_EARLY,-0.02874,8,0,1,False,,-0.2262,,,,0
+day3,hallmark,HALLMARK_ANGIOGENESIS,0.02383,9,1,1,True,,0.2262,,,,0.28
+day3,hallmark,HALLMARK_APOPTOSIS,-0.02276,10,0,1,False,,-0.2262,,,,0.02667
+day3,hallmark,HALLMARK_INFLAMMATORY_RESPONSE,0.02231,11,1,1,True,,0.1667,,,,0.1467
+day3,hallmark,HALLMARK_BILE_ACID_METABOLISM,0.02093,12,0,1,False,,0.1667,,,,-0.36
+day3,hallmark,HALLMARK_PROTEIN_SECRETION,0.0208,13,0,1,False,,0.2381,,,,-0.2667
+day3,hallmark,HALLMARK_DNA_REPAIR,0.02068,14,1,1,True,,0.1548,,,,0.05333
+day3,hallmark,HALLMARK_CHOLESTEROL_HOMEOSTASIS,0.02051,15,1,1,True,,0.1548,,,,0.3333
+day7,btm,"metabolism in mitochondria, peroxisome (M187)",-0.05262,1,2,5,False,-0.4228,-0.03571,0.08571,-0.07143,0.05102,0.09333
+day7,btm,TBA (M41.2),-0.05142,2,2,5,False,-0.25,0.08333,-0.2571,-0.1012,0.2653,0.2667
+day7,btm,TBA (M41.0),-0.04573,3,2,5,False,-0.284,0.1429,-0.1429,0.02381,-0.3265,0.24
+day7,btm,transmembrane transport (SLC cluster) (M154.1),0.04511,4,3,5,False,0.2006,0.2976,0.02857,-0.4405,0.1633,-0.05333
+day7,btm,Wnt signaling pathway (M206),0.04282,5,5,5,True,0.284,0.1905,0.2857,0.3274,0.3061,0.1467
+day7,btm,TBA (M170),0.04149,6,4,5,False,0.2747,-0.2262,0.2857,0.1369,0.3776,0.2533
+day7,btm,"muscle contraction, SRF targets (M195)",-0.04081,7,2,5,False,-0.2531,0.07143,-0.2286,0.2202,-0.3367,0.1867
+day7,btm,TBA (M99),0.0408,8,2,5,False,0.4537,0.2262,-0.1429,-0.02976,0.3776,-0.2133
+day7,btm,TBA (source: B cells) (M152.0),-0.03915,9,1,5,False,-0.2284,0.03571,-0.2857,0.3036,0.02041,0.02667
+day7,btm,TBA (M98.0),-0.03857,10,1,5,False,-0.284,0.09524,0.02857,-0.08929,0.1429,0.12
+day7,btm,heme biosynthesis (II) (M222),-0.03824,11,3,5,False,-0.2284,0.1786,0.08571,-0.2738,-0.1429,-0.2267
+day7,btm,G protein coupled receptors cluster (M155),-0.03631,12,1,5,False,-0.4877,0.04762,0.08571,0.005952,0.2653,-0.3867
+day7,btm,enriched in calcium signaling proteins (M239),0.0363,13,4,5,False,0.179,-0.03571,0.3429,0.06548,0.02041,0.4267
+day7,btm,TBA (M41.1),-0.03567,14,2,5,False,-0.2562,0.369,-0.4,-0.3214,0.2041,0.1867
+day7,btm,TBA (M125),-0.03553,15,2,5,False,-0.25,0.2976,0.1714,-0.07738,-0.3265,0.1467
+day7,hallmark,HALLMARK_BILE_ACID_METABOLISM,-0.0487,1,3,5,False,-0.3457,-0.07143,0.1714,-0.2143,0.3673,-0.2667
+day7,hallmark,HALLMARK_INTERFERON_ALPHA_RESPONSE,-0.0479,2,3,5,False,-0.3148,0.2976,0.2286,-0.1548,-0.1633,-0.4
+day7,hallmark,HALLMARK_ALLOGRAFT_REJECTION,-0.04581,3,2,5,False,-0.3796,0.04762,0.4857,0.07143,-0.1122,-0.1467
+day7,hallmark,HALLMARK_TGF_BETA_SIGNALING,0.04444,4,2,5,False,0.1142,-0.3095,0.02857,-0.05952,-0.04082,0.3867
+day7,hallmark,HALLMARK_INTERFERON_GAMMA_RESPONSE,-0.04369,5,3,5,False,-0.3148,0.2976,0,-0.02381,-0.1122,-0.36
+day7,hallmark,HALLMARK_PEROXISOME,-0.04043,6,1,5,False,-0.3302,0.6786,0.4286,0.1964,0.08163,-0.2267
+day7,hallmark,HALLMARK_UV_RESPONSE_DN,0.0379,7,1,5,False,0.1698,-0.4048,-0.4,-0.25,0.3571,-0.1467
+day7,hallmark,HALLMARK_IL2_STAT5_SIGNALING,-0.03787,8,2,5,False,-0.2315,0.04762,-0.5143,0.1964,-0.1837,0
+day7,hallmark,HALLMARK_NOTCH_SIGNALING,-0.0355,9,4,5,False,-0.1574,-0.381,0.2286,-0.07738,-0.07143,-0.06667
+day7,hallmark,HALLMARK_COMPLEMENT,-0.03546,10,2,5,False,-0.2963,0.09524,0.3429,0.06548,-0.1837,-0.04
+day7,hallmark,HALLMARK_XENOBIOTIC_METABOLISM,-0.03497,11,0,5,False,-0.2623,0.3929,0.6,0.119,0.2857,0
+day7,hallmark,HALLMARK_PANCREAS_BETA_CELLS,0.03322,12,5,5,True,0.2716,0.131,0.1429,0.3988,0.3163,0.2
+day7,hallmark,HALLMARK_IL6_JAK_STAT3_SIGNALING,-0.03315,13,1,5,False,-0.2531,0.02381,0.1714,0.07738,0.07143,-0.06667
+day7,hallmark,HALLMARK_MYC_TARGETS_V2,0.03124,14,2,5,False,0.2222,0.119,0.3143,-0.1369,-0.09184,-0.02667
+day7,hallmark,HALLMARK_GLYCOLYSIS,0.03037,15,0,5,False,0.2222,-0.1429,0,-0.2202,-0.3367,-0.3867

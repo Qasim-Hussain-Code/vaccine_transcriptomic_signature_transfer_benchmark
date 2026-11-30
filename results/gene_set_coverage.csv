@@ -1,0 +1,397 @@
+collection,module,genes_listed,genes_mapped,genes_in_universe,kept
+btm,enriched for promoter motif NATCACGTGAY (putative SREBF1 targets) (M178),10,10,8,True
+btm,"plasma membrane, cell junction (M162.0)",18,18,12,True
+btm,TBA (M241),10,7,2,False
+btm,G protein coupled receptors cluster (M155),10,10,6,True
+btm,TBA (source: B cells) (M152.0),25,21,11,True
+btm,"growth factor induced, enriched in nuclear receptor subfamily 4 (M94)",12,12,10,True
+btm,glycerophospholipid metabolism (M114.1),11,10,9,True
+btm,transcription regulation in cell development (M49),47,47,38,True
+btm,Activated (LPS) dendritic cell surface signature (S11),37,37,33,True
+btm,regulation of antigen presentation and immune response (M5.0),81,81,46,True
+btm,TBA (source: B cells) (M217),10,10,7,True
+btm,"extracellular matrix, complement (M140)",14,14,14,True
+btm,TBA (M180),11,11,7,True
+btm,enriched in neutrophils (II) (M163),14,13,7,True
+btm,TBA (M72.0),24,24,18,True
+btm,RIG-1 like receptor signaling (M68),10,10,10,True
+btm,"cell movement, Adhesion & Platelet activation (M30)",20,20,13,True
+btm,enriched in monocytes (surface) (M118.1),17,16,12,True
+btm,enriched in dendritic cells (M168),19,18,11,True
+btm,enriched in DNA interacting proteins (M182),16,16,11,True
+btm,TBA (M193),11,11,7,True
+btm,"cell cycle, mitotic phase (M230)",12,12,7,True
+btm,T cell surface signature (S0),27,27,22,True
+btm,"proinflammatory dendritic cell, myeloid cell response (M86.1)",13,12,11,True
+btm,TBA (M70.0),20,18,14,True
+btm,"cell cycle, ATP binding (M144)",16,16,12,True
+btm,T cell activation (I) (M7.1),50,50,36,True
+btm,TBA (M105),18,18,15,True
+btm,Naive B cell surface signature (S8),54,54,41,True
+btm,TBA (M102),12,12,6,True
+btm,T cell activation and signaling (M5.1),25,23,18,True
+btm,enriched in monocytes (I) (M4.15),21,21,15,True
+btm,interferon alpha response (I) (M158.0),16,16,8,True
+btm,enriched in antigen presentation (I) (M71),18,17,7,True
+btm,"myeloid cell cytokines, metallopeptidases and laminins (M78)",11,11,9,True
+btm,putative targets of PAX3 (M89.1),10,10,8,True
+btm,TBA (M161),14,14,10,True
+btm,TBA (M120),11,11,8,True
+btm,"transcription elongation, RNA polymerase II (M234)",14,13,9,True
+btm,NK cell surface signature (S1),48,47,28,True
+btm,enriched in hepatocyte nuclear factors (I) (M88.1),13,13,12,True
+btm,TBA (M137),16,16,9,True
+btm,TBA (M104),10,10,6,True
+btm,AP-1 transcription factor network (M20),15,15,12,True
+btm,"RA, WNT, CSF receptors network (monocyte) (M23)",12,12,9,True
+btm,mitotic cell cycle in stimulated CD4 T cells (M4.9),11,11,7,True
+btm,BCR signaling (M54),12,12,8,True
+btm,"T & B cell development, activation (M62.0)",44,41,28,True
+btm,viral sensing & immunity; IRF2 targets network (I) (M111.0),17,17,11,True
+btm,"MAPK, RAS signaling (M100)",10,10,10,True
+btm,enriched in NK cells (II) (M61.0),24,24,10,True
+btm,antigen presentation (lipids and proteins) (M28),11,11,7,True
+btm,type I interferon response (M127),12,12,11,True
+btm,TBA (M242),11,11,8,True
+btm,transcriptional targets of glucocorticoid receptor (M74),12,10,7,True
+btm,TBA (M229),11,11,7,True
+btm,CORO1A-DEF6 network (I) (M32.2),20,20,13,True
+btm,cell cycle (I) (M4.1),145,145,109,True
+btm,enriched in B cells (III) (M47.2),37,30,13,True
+btm,cell development (M175),13,13,11,True
+btm,T cell differentiation via ITK and PKC (M18),11,11,11,True
+btm,TBA (M32.7),11,11,8,True
+btm,inflammasome receptors and signaling (M53),12,12,9,True
+btm,Rho GTPase cycle (M4.14),20,19,16,True
+btm,enriched in B cells (II) (M47.1),43,38,20,True
+btm,TBA (M205),11,11,8,True
+btm,TBA (M197),14,14,8,True
+btm,Memory B cell surface signature (S9),37,37,26,True
+btm,transmembrane and ion transporters (II) (M224),11,11,9,True
+btm,cytoskeleton/actin (SRF transcription targets) (M145.0),16,16,12,True
+btm,TBA (M99),10,10,7,True
+btm,platelet activation - actin binding (M196),17,17,9,True
+btm,cell cycle (III) (M103),51,51,41,True
+btm,platelet activation & blood coagulation (M199),13,11,6,True
+btm,spliceosome (M250),12,12,9,True
+btm,TBA (M177.1),15,14,7,True
+btm,"signal transduction, plasma membrane (M82)",13,13,6,True
+btm,TBA (M90),12,12,11,True
+btm,TBA (M108),11,11,7,True
+btm,respiratory electron transport chain (mitochondrion) (M216),12,12,8,True
+btm,antigen processing and presentation (M200),11,8,0,False
+btm,metabolism of steroids (M225),10,9,2,False
+btm,TBA (M41.0),17,16,11,True
+btm,double positive thymocytes (M126),13,11,9,True
+btm,suppression of MAPK signaling (M56),12,12,9,True
+btm,"T cell surface, activation (M36)",12,12,7,True
+btm,enriched in neutrophils (I) (M37.1),52,51,33,True
+btm,enriched in G-protein coupled receptors (M130),10,10,8,True
+btm,MHC-TLR7-TLR8 cluster (M146),17,17,1,False
+btm,enriched in plasma membrane proteins (I) (M135.0),16,14,12,True
+btm,TBA (M184.1),11,11,9,True
+btm,enriched in calcium signaling proteins (M239),15,12,9,True
+btm,Hox cluster I (M17.0),16,15,8,True
+btm,TBA (M188),10,10,7,True
+btm,Hox cluster V (M96),10,10,7,True
+btm,TBA (M208),10,10,6,True
+btm,"lipid metabolism, endoplasmic reticulum (M92)",10,10,3,False
+btm,mitosis (TF motif CCAATNNSNNNGCG) (M169),16,16,10,True
+btm,integrins and cell adhesion (M84),10,10,5,True
+btm,formyl peptide receptor mediated neutrophil response (M11.2),10,10,9,True
+btm,translation initiation (M227),10,10,8,True
+btm,enriched in naive and memory B cells (M83),10,10,4,False
+btm,E2F transcription factor network (M8),18,18,12,True
+btm,TBA (M183),10,10,9,True
+btm,mismatch repair (I) (M22.0),27,27,20,True
+btm,TBA (M201),18,17,11,True
+btm,TBA (M246),16,13,3,False
+btm,T cell activation (II) (M7.3),31,31,23,True
+btm,lysosomal/endosomal proteins (M139),11,11,10,True
+btm,cell adhesion (M51),38,38,31,True
+btm,chromosome Y linked (M240),17,16,7,True
+btm,enriched in activated dendritic cells (II) (M165),35,35,30,True
+btm,T cell activation (III) (M7.4),14,13,9,True
+btm,activated dendritic cells (M67),12,12,11,True
+btm,purine nucleotide biosynthesis (M212),12,12,9,True
+btm,transmembrane transport (II) (M191),18,18,16,True
+btm,nucleotide metabolism (M181),10,10,8,True
+btm,TBA (M26.0),30,29,23,True
+btm,complement activation (II) (M112.1),10,10,8,True
+btm,TBA (M190),11,11,8,True
+btm,C-MYC transcriptional network (M4.12),30,30,23,True
+btm,cell adhesion (GO) (M117),21,21,17,True
+btm,leukocyte migration (M88.0),51,51,39,True
+btm,enriched for ubiquitination (M138),11,11,3,False
+btm,mismatch repair (II) (M22.1),13,13,9,True
+btm,extracellular matrix (I) (M2.0),30,30,22,True
+btm,TBA (M151),10,10,5,True
+btm,cell division (stimulated CD4+ T cells) (M46),28,27,16,True
+btm,heme biosynthesis (I) (M171),11,11,10,True
+btm,"immuregulation - monocytes, T and B cells (M57)",13,13,12,True
+btm,DC surface signature (S5),82,82,66,True
+btm,E2F1 targets (Q3) (M10.0),33,33,27,True
+btm,putative targets of PAX3 (M89.0),16,16,11,True
+btm,TBA (M41.3),10,9,6,True
+btm,TBA (M176),10,10,7,True
+btm,enriched in cell cycle (M167),15,15,10,True
+btm,TBA (M116),13,13,8,True
+btm,Plasma cell surface signature (S3),24,24,18,True
+btm,signaling in T cells (I) (M35.0),14,14,12,True
+btm,TBA (M128),12,12,7,True
+btm,viral sensing & immunity; IRF2 targets network (II) (M111.1),11,11,9,True
+btm,enriched for unknown TF motif CTCNANGTGNY (M62.1),12,11,8,True
+btm,enriched in NK cells (KIR cluster) (M61.1),13,13,0,False
+btm,TBA (M211),11,11,6,True
+btm,axon guidance (M110),10,10,8,True
+btm,"cell activation (IL15, IL23, TNF) (M24)",15,15,13,True
+btm,CORO1A-DEF6 network (II) (M32.4),15,15,10,True
+btm,TBA (M48),13,13,9,True
+btm,TBA (M93),10,10,10,True
+btm,platelet activation (II) (M32.1),21,21,14,True
+btm,TLR and inflammatory signaling (M16),45,44,29,True
+btm,enriched in monocytes (II) (M11.0),189,189,133,True
+btm,B cell development/activation (M58),11,11,9,True
+btm,TBA (M243),12,12,10,True
+btm,TBA (M194),14,14,10,True
+btm,B cell surface signature (S2),169,169,120,True
+btm,TBA (M141),27,26,22,True
+btm,transmembrane and ion transporters (I) (M142),13,11,10,True
+btm,cell division (M37.3),10,10,7,True
+btm,T cell activation (IV) (M52),13,13,9,True
+btm,phosphatidylinositol signaling system (M101),14,14,12,True
+btm,chemokine cluster (I) (M27.0),26,26,21,True
+btm,TBA (M218),15,13,12,True
+btm,nuclear pore complex (M106.0),17,17,11,True
+btm,TBA (M32.6),13,13,9,True
+btm,TBA (M186),11,10,9,True
+btm,respiratory electron transport chain (mitochondrion) (M219),18,18,9,True
+btm,enriched in activated dendritic cells (I) (M119),11,11,7,True
+btm,T cell differentiation (M14),12,12,10,True
+btm,Wnt signaling pathway (M206),14,14,9,True
+btm,T cell signaling and costimulation (M44),10,10,9,True
+btm,extracellular matrix (II) (M2.1),45,45,32,True
+btm,cytokines - recepters cluster (M115),11,11,9,True
+btm,DNA repair (M76),22,22,16,True
+btm,TBA (M233),15,15,11,True
+btm,proteasome (M226),12,12,6,True
+btm,enriched in plasma membrane proteins (II) (M135.1),15,14,10,True
+btm,TBA (M177.0),34,31,16,True
+btm,cell division in stimulated CD4 T cells (M4.6),12,12,9,True
+btm,cell cycle and growth arrest (M31),12,12,9,True
+btm,heme biosynthesis (II) (M222),13,12,9,True
+btm,enriched in antigen presentation (II) (M95.0),24,21,14,True
+btm,TBA (source: memory B cells) (M152.2),18,14,8,True
+btm,"muscle contraction, SRF targets (M195)",12,10,8,True
+btm,regulation of localization (GO) (M63),12,12,10,True
+btm,"collagen, TGFB family et al (M77)",35,35,25,True
+btm,TBA (M184.0),18,18,14,True
+btm,regulation of signal transduction (M3),47,47,38,True
+btm,TBA (M98.1),10,8,4,False
+btm,Hox cluster VI (M107),11,11,6,True
+btm,antiviral IFN signature (M75),22,22,20,True
+btm,nuclear pore complex (mitosis) (M106.1),11,11,10,True
+btm,cell division - E2F transcription network (M4.8),10,10,8,True
+btm,Hox cluster II (M17.1),12,11,7,True
+btm,enriched for cell migration (M122),11,11,3,False
+btm,ATF targets network (M41.4),10,10,5,True
+btm,TBA (M80),20,19,12,True
+btm,platelet activation (I) (M32.0),23,23,16,True
+btm,CD1 and other DC receptors (M50),10,10,8,True
+btm,B cell development (M9),11,11,9,True
+btm,Monocyte surface signature (S4),94,94,63,True
+btm,TBA (M198),12,12,9,True
+btm,enriched for TF motif TTCNRGNNNNTTC (M172),10,9,9,True
+btm,immune activation - generic cluster (M37.0),254,243,170,True
+btm,CD4 T cell surface signature Th2-stimulated (S7),13,13,10,True
+btm,"receptors, cell migration (M109)",15,15,13,True
+btm,"plasma cells & B cells, immunoglobulins (M156.0)",43,35,14,True
+btm,integrin cell surface interactions (II) (M1.1),12,12,7,True
+btm,TBA (M72.2),12,12,10,True
+btm,innate activation by cytosolic DNA sensing (M13),11,11,8,True
+btm,"adhesion and migration, chemotaxis (M91)",13,13,12,True
+btm,enriched for TF motif TNCATNTCCYR (M232),13,13,10,True
+btm,enriched in B cells (V) (M47.4),11,11,8,True
+btm,TBA (M26.1),22,21,12,True
+btm,enriched in monocytes (IV) (M118.0),57,56,40,True
+btm,TBA (M32.5),15,15,13,True
+btm,TBA (M207),10,10,8,True
+btm,TBA (M185),14,14,11,True
+btm,cell junction (GO) (M4.13),35,35,27,True
+btm,cytoskeletal remodeling (M32.8),10,10,9,True
+btm,chemokines and inflammatory molecules in myeloid cells (M86.0),19,18,15,True
+btm,transmembrane transport (SLC cluster) (M154.1),17,17,14,True
+btm,enriched in NK cells (receptor activation) (M61.2),16,16,7,True
+btm,"cell adhesion, membrane (M133.0)",14,14,10,True
+btm,enriched in B cells (IV) (M47.3),16,15,7,True
+btm,TBA (M220),10,10,6,True
+btm,inositol phosphate metabolism (M129),13,13,9,True
+btm,xenobiotic metabolism (M164),10,10,6,True
+btm,TBA (source: naive B cells) (M152.1),21,17,8,True
+btm,extracellular region cluster (GO) (M189),16,16,12,True
+btm,TBA (M41.2),14,13,9,True
+btm,TBA (M79),10,10,8,True
+btm,small GTPase mediated signal transduction (M215),16,16,12,True
+btm,enriched in activated dendritic cells/monocytes (M64),17,17,15,True
+btm,E2F1 targets (Q4) (M10.1),21,21,17,True
+btm,cytoskeletal remodeling (enriched for SRF targets) (M34),10,10,6,True
+btm,enriched in antigen presentation (III) (M95.1),15,13,8,True
+btm,enriched in B cell differentiation (M123),13,11,6,True
+btm,chaperonin mediated protein folding (I) (M204.0),14,14,12,True
+btm,TBA (M125),11,11,8,True
+btm,recruitment of neutrophils (M132),11,11,7,True
+btm,TBA (M170),12,12,8,True
+btm,TBA (M131),14,14,9,True
+btm,transmembrane transport (I) (M87),24,24,19,True
+btm,chemokine cluster (II) (M27.1),15,15,12,True
+btm,erythrocyte differentiation (M173),14,14,12,True
+btm,TBA (M149),10,10,8,True
+btm,TBA (M55),12,12,9,True
+btm,golgi membrane (I) (M113),10,10,7,True
+btm,leukocyte activation and migration (M45),11,11,11,True
+btm,cell cycle (II) (M4.10),34,34,28,True
+btm,Ran mediated mitosis (M15),13,13,9,True
+btm,mitotic cell cycle in stimulated CD4 T cells (M4.11),31,31,18,True
+btm,"myeloid, dendritic cell activation via NFkB (II) (M43.1)",14,14,13,True
+btm,cell adhesion (lymphocyte homing) (M21),10,10,5,True
+btm,integrin cell surface interactions (I) (M1.0),29,29,23,True
+btm,enriched for TF motif PAX3 (M179),10,10,7,True
+btm,TBA (M26.2),14,13,9,True
+btm,Hox cluster IV (M17.3),10,10,6,True
+btm,endoplasmic reticulum (M37.2),19,19,11,True
+btm,blood coagulation (M11.1),22,22,16,True
+btm,mitotic cell cycle in stimulated CD4 T cells (M4.5),12,12,11,True
+btm,TBA (M203),13,13,10,True
+btm,TBA (M72.1),17,17,12,True
+btm,olfactory receptors (M228),13,7,1,False
+btm,enriched for SMAD2/3 signaling (M97),10,10,7,True
+btm,complement activation (I) (M112.0),17,17,17,True
+btm,proinflammatory cytokines and chemokines (M29),10,9,7,True
+btm,"regulation of transcription, transcription factors (M213)",21,20,13,True
+btm,lysosome (M209),10,10,8,True
+btm,enriched in membrane proteins (M124),19,19,15,True
+btm,"extracellular matrix, collagen (M210)",32,32,27,True
+btm,TBA (M192),12,12,10,True
+btm,TBA (M70.1),10,10,10,True
+btm,Resting dendritic cell surface signature (S10),75,74,60,True
+btm,respiratory electron transport chain (mitochondrion) (M238),17,16,12,True
+btm,TBA (M249),10,9,6,True
+btm,TBA (M153),16,16,13,True
+btm,enriched in B cells (VI) (M69),20,20,13,True
+btm,myeloid cell enriched receptors and transporters (M4.3),16,16,14,True
+btm,mitotic cell division (M6),32,32,23,True
+btm,enriched in T cells (II) (M223),13,12,9,True
+btm,TBA (M98.0),18,18,10,True
+btm,mitotic cell cycle (M4.7),11,11,6,True
+btm,PLK1 signaling events (M4.2),19,19,11,True
+btm,"myeloid, dendritic cell activation via NFkB (I) (M43.0)",15,15,11,True
+btm,TBA (M121),12,12,10,True
+btm,TBA (M214),12,12,9,True
+btm,chaperonin mediated protein folding (II) (M204.1),10,10,8,True
+btm,extracellular matrix (III) (M2.2),14,14,10,True
+btm,mitochondrial cluster (M235),19,19,14,True
+btm,enriched in myeloid cells and monocytes (M81),35,35,29,True
+btm,TBA (M114.0),39,39,30,True
+btm,platelet activation (III) (M42),10,10,7,True
+btm,KLF12 targets network (M32.3),17,17,13,True
+btm,TBA (M136),17,17,13,True
+btm,inflammatory response (M33),11,11,8,True
+btm,platelet activation and degranulation (M85),12,12,8,True
+btm,TBA (M244),13,13,8,True
+btm,lymphocyte generic cluster (M60),17,17,12,True
+btm,Hox cluster III (M17.2),12,12,7,True
+btm,targets of FOSL1/2 (M0),12,12,9,True
+btm,leukocyte differentiation (M160),16,16,12,True
+btm,innate antiviral response (M150),12,12,11,True
+btm,"IL2, IL7, TCR network (M65)",12,11,8,True
+btm,enriched in NK cells (III) (M157),14,14,10,True
+btm,mitotic cell cycle - DNA replication (M4.4),14,14,11,True
+btm,enriched in hepatocyte nuclear factors (II) (M88.2),12,12,9,True
+btm,interferon alpha response (II) (M158.1),13,13,6,True
+btm,enriched in T cells (I) (M7.0),62,62,42,True
+btm,G protein mediated calcium signaling (M159),10,10,9,True
+btm,"CCR1, 7 and cell signaling (M59)",10,10,7,True
+btm,CD4 T cell surface signature Th1-stimulated (S6),9,9,7,True
+btm,TBA (M236),14,14,8,True
+btm,"Membrane, ER proteins (M134)",17,17,13,True
+btm,enriched in nuclear pore complex interacting proteins (M247),14,9,3,False
+btm,integrin mediated leukocyte migration (M39),10,10,8,True
+btm,cytoskeleton/actin (SRF transcription targets) (M145.1),14,14,9,True
+btm,intracellular transport (M147),17,17,11,True
+btm,cell junction (M162.1),11,11,8,True
+btm,TBA (M66),17,17,13,True
+btm,cell cycle and transcription (M4.0),254,253,188,True
+btm,cell cell adhesion (M133.1),11,11,9,True
+btm,signaling in T cells (II) (M35.1),11,11,10,True
+btm,enriched in extracellular matrix & associated proteins (M202),12,12,9,True
+btm,TBA (M221),16,11,4,False
+btm,"plasma cells, immunoglobulins (M156.1)",36,27,4,False
+btm,translation initiation factor 3 complex (M245),13,11,7,True
+btm,TBA (M174),24,24,11,True
+btm,amino acid metabolishm and transport (M154.0),33,28,18,True
+btm,TBA (M41.1),15,14,7,True
+btm,enriched in NK cells (I) (M7.2),49,49,36,True
+btm,TBA (M166),17,16,13,True
+btm,T cell differentiation (Th2) (M19),17,17,15,True
+btm,enriched in monocytes (III) (M73),12,12,8,True
+btm,CD28 costimulation (M12),10,9,6,True
+btm,chemokines and receptors (M38),11,11,8,True
+btm,complement and other receptors in DCs (M40),13,13,9,True
+btm,TBA (M148),11,11,10,True
+btm,TBA (M248),11,10,8,True
+btm,"metabolism in mitochondria, peroxisome (M187)",12,10,7,True
+btm,enriched in B cells (I) (M47.0),53,50,29,True
+btm,golgi membrane (II) (M237),17,17,10,True
+btm,respiratory electron transport chain (mitochondrion) (M231),11,11,9,True
+btm,TLR8-BAFF network (M25),10,10,8,True
+btm,"nuclear pore, transport; mRNA splicing, processing (M143)",11,11,7,True
+hallmark,HALLMARK_ADIPOGENESIS,200,200,142,True
+hallmark,HALLMARK_ALLOGRAFT_REJECTION,200,200,141,True
+hallmark,HALLMARK_ANDROGEN_RESPONSE,101,101,63,True
+hallmark,HALLMARK_ANGIOGENESIS,36,36,26,True
+hallmark,HALLMARK_APICAL_JUNCTION,200,200,152,True
+hallmark,HALLMARK_APICAL_SURFACE,44,44,36,True
+hallmark,HALLMARK_APOPTOSIS,161,161,123,True
+hallmark,HALLMARK_BILE_ACID_METABOLISM,112,112,87,True
+hallmark,HALLMARK_CHOLESTEROL_HOMEOSTASIS,74,74,56,True
+hallmark,HALLMARK_COAGULATION,138,138,119,True
+hallmark,HALLMARK_COMPLEMENT,200,200,139,True
+hallmark,HALLMARK_DNA_REPAIR,150,150,106,True
+hallmark,HALLMARK_E2F_TARGETS,200,200,143,True
+hallmark,HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION,200,200,159,True
+hallmark,HALLMARK_ESTROGEN_RESPONSE_EARLY,200,200,132,True
+hallmark,HALLMARK_ESTROGEN_RESPONSE_LATE,200,200,138,True
+hallmark,HALLMARK_FATTY_ACID_METABOLISM,158,158,110,True
+hallmark,HALLMARK_G2M_CHECKPOINT,200,200,149,True
+hallmark,HALLMARK_GLYCOLYSIS,200,200,147,True
+hallmark,HALLMARK_HEDGEHOG_SIGNALING,36,36,25,True
+hallmark,HALLMARK_HEME_METABOLISM,200,200,142,True
+hallmark,HALLMARK_HYPOXIA,200,200,139,True
+hallmark,HALLMARK_IL2_STAT5_SIGNALING,199,199,161,True
+hallmark,HALLMARK_IL6_JAK_STAT3_SIGNALING,87,87,71,True
+hallmark,HALLMARK_INFLAMMATORY_RESPONSE,200,200,167,True
+hallmark,HALLMARK_INTERFERON_ALPHA_RESPONSE,97,97,77,True
+hallmark,HALLMARK_INTERFERON_GAMMA_RESPONSE,200,200,142,True
+hallmark,HALLMARK_KRAS_SIGNALING_DN,200,200,150,True
+hallmark,HALLMARK_KRAS_SIGNALING_UP,200,200,158,True
+hallmark,HALLMARK_MITOTIC_SPINDLE,199,199,156,True
+hallmark,HALLMARK_MTORC1_SIGNALING,200,200,136,True
+hallmark,HALLMARK_MYC_TARGETS_V1,200,200,121,True
+hallmark,HALLMARK_MYC_TARGETS_V2,58,58,41,True
+hallmark,HALLMARK_MYOGENESIS,200,200,161,True
+hallmark,HALLMARK_NOTCH_SIGNALING,32,32,28,True
+hallmark,HALLMARK_OXIDATIVE_PHOSPHORYLATION,200,200,143,True
+hallmark,HALLMARK_P53_PATHWAY,200,200,142,True
+hallmark,HALLMARK_PANCREAS_BETA_CELLS,40,40,26,True
+hallmark,HALLMARK_PEROXISOME,104,104,79,True
+hallmark,HALLMARK_PI3K_AKT_MTOR_SIGNALING,105,105,80,True
+hallmark,HALLMARK_PROTEIN_SECRETION,96,96,64,True
+hallmark,HALLMARK_REACTIVE_OXYGEN_SPECIES_PATHWAY,49,49,39,True
+hallmark,HALLMARK_SPERMATOGENESIS,135,135,101,True
+hallmark,HALLMARK_TGF_BETA_SIGNALING,54,54,42,True
+hallmark,HALLMARK_TNFA_SIGNALING_VIA_NFKB,200,200,153,True
+hallmark,HALLMARK_UNFOLDED_PROTEIN_RESPONSE,113,113,68,True
+hallmark,HALLMARK_UV_RESPONSE_DN,144,144,110,True
+hallmark,HALLMARK_UV_RESPONSE_UP,158,158,119,True
+hallmark,HALLMARK_WNT_BETA_CATENIN_SIGNALING,42,42,33,True
+hallmark,HALLMARK_XENOBIOTIC_METABOLISM,200,200,147,True

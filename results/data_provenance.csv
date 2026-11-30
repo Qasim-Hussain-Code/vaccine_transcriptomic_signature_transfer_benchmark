@@ -1,0 +1,18 @@
+source_id,file,url,bytes,md5,downloaded_on,licence
+gse47353_matrix,GSE47353_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE47nnn/GSE47353/matrix/GSE47353_series_matrix.txt.gz,32061471,6558ef7ea81a8b0a1504dde70c659079,2026-11-30,"GEO, no NCBI restrictions"
+gse29619_gpl13158_matrix,GSE29619-GPL13158_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE29nnn/GSE29619/matrix/GSE29619-GPL13158_series_matrix.txt.gz,28536908,dfe858da42ca74ed5e96c1b92d6befd8,2026-11-30,"GEO, no NCBI restrictions"
+gse29619_gpl570_matrix,GSE29619-GPL570_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE29nnn/GSE29619/matrix/GSE29619-GPL570_series_matrix.txt.gz,5116477,af1461b15d2fd46d7e575a00b7241cfe,2026-11-30,"GEO, no NCBI restrictions"
+gse59635_matrix,GSE59635_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE59nnn/GSE59635/matrix/GSE59635_series_matrix.txt.gz,17590307,1751a472539a469049380548fb78fb35,2026-11-30,"GEO, no NCBI restrictions"
+gse59654_matrix,GSE59654_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE59nnn/GSE59654/matrix/GSE59654_series_matrix.txt.gz,36521581,9c7888bf37c0c5f88e2dafaaa308bf51,2026-11-30,"GEO, no NCBI restrictions"
+gse13485_matrix,GSE13485_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE13nnn/GSE13485/matrix/GSE13485_series_matrix.txt.gz,9627893,1779a4aa06ce9a039423e917fdc433ef,2026-11-30,"GEO, no NCBI restrictions"
+gse169159_matrix,GSE169159_series_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE169nnn/GSE169159/matrix/GSE169159_series_matrix.txt.gz,8142,ba2dbb3e3e21c9fc93a6dc87d4302404,2026-11-30,"GEO, no NCBI restrictions"
+gse169159_counts,GSE169159_raw_counts_with_genenames_update.csv.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE169nnn/GSE169159/suppl/GSE169159_raw_counts_with_genenames_update.csv.gz,5206000,14aab7afb03acbe54afcbc84dca7b935,2026-11-30,"GEO, no NCBI restrictions"
+arunachalam_2021_fig1,arunachalam_2021_source_data_fig1.xlsx,https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-021-03791-x/MediaObjects/41586_2021_3791_MOESM4_ESM.xlsx,23825,740fe81a9704aa26c1e4c92ac5c76d3f,2026-11-30,"Springer Nature, Source Data published with the article, not redistributed here"
+gpl6244_annot,GPL6244.annot.gz,https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL6nnn/GPL6244/annot/GPL6244.annot.gz,7193437,616035283a01808f8eb4ebdbad9e29e4,2026-11-30,"GEO, no NCBI restrictions"
+gpl13158_annot,GPL13158.annot.gz,https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL13nnn/GPL13158/annot/GPL13158.annot.gz,8313277,997f90772e468605344ef6d4ccde1aa7,2026-11-30,"GEO, no NCBI restrictions"
+gpl570_annot,GPL570.annot.gz,https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz,8471521,be9fdbdb62e45257f2d3177a32f9a518,2026-11-30,"GEO, no NCBI restrictions"
+gpl10558_annot,GPL10558.annot.gz,https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL10nnn/GPL10558/annot/GPL10558.annot.gz,7290886,d5e40975c699f5fad5d41285a5612f33,2026-11-30,"GEO, no NCBI restrictions"
+gene2unigene,gene2unigene,https://ftp.ncbi.nlm.nih.gov/gene/DATA/ARCHIVE/gene2unigene,10598470,b72aa524df19fe9dc274d6031228cad9,2026-11-30,"NCBI, no restrictions"
+gene_info,Homo_sapiens.gene_info.gz,https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz,5177385,f6edbf37c85f9b2fffe4e6a7b188de8f,2026-11-30,"NCBI, no restrictions"
+btm2013,btm2013.py.txt,https://raw.githubusercontent.com/shuzhao-li/BTM/e973bf374956d40367487492d825de97f96ae095/BTM/btm2013.py,90287,6aeedfbb4cd0ef6c224ac0f5c05a4d21,2026-11-30,MIT
+hallmark,h.all.v2026.2.Hs.symbols.gmt,https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.2.Hs/h.all.v2026.2.Hs.symbols.gmt,48694,c945afd59d949398471c8768fe4d41b0,2026-11-30,CC BY 4.0

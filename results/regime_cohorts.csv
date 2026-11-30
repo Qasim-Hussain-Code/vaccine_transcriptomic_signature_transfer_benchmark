@@ -1,0 +1,29 @@
+regime,day,cohort,display,vaccine_group,role,order,n,n_high,n_low,evaluable,not_scored_because
+day0,0,flu_chi_2009,Influenza CHI 2009,influenza,source,0,54,26,28,True,
+day0,0,flu_emory_2008,Influenza Emory 2008,influenza,positive_control,1,28,14,14,True,
+day0,0,flu_emory_2007,Influenza Emory 2007,influenza,positive_control,2,9,4,5,False,fewer than 5 subjects in one class
+day0,0,flu_yale_2010,Influenza Yale 2010,influenza,positive_control,3,19,10,9,True,
+day0,0,flu_yale_2011,Influenza Yale 2011,influenza,positive_control,4,38,14,24,True,
+day0,0,yf_emory,Yellow fever YF-17D,yellow_fever,heterologous,5,25,10,15,True,
+day0,0,mrna_bnt162b2,SARS-CoV-2 BNT162b2,mrna,heterologous,6,30,14,16,True,
+day1,1,flu_chi_2009,Influenza CHI 2009,influenza,source,0,54,26,28,True,
+day1,1,flu_emory_2008,Influenza Emory 2008,influenza,positive_control,1,0,0,0,False,no samples on day 1
+day1,1,flu_emory_2007,Influenza Emory 2007,influenza,positive_control,2,0,0,0,False,no samples on day 1
+day1,1,flu_yale_2010,Influenza Yale 2010,influenza,positive_control,3,0,0,0,False,no samples on day 1
+day1,1,flu_yale_2011,Influenza Yale 2011,influenza,positive_control,4,0,0,0,False,no samples on day 1
+day1,1,yf_emory,Yellow fever YF-17D,yellow_fever,heterologous,5,6,3,3,False,fewer than 5 subjects in one class
+day1,1,mrna_bnt162b2,SARS-CoV-2 BNT162b2,mrna,heterologous,6,26,10,16,True,
+day3,3,flu_chi_2009,Influenza CHI 2009,influenza,positive_control,0,0,0,0,False,no samples on day 3
+day3,3,flu_emory_2008,Influenza Emory 2008,influenza,source,1,26,12,14,True,
+day3,3,flu_emory_2007,Influenza Emory 2007,influenza,positive_control,2,9,4,5,False,fewer than 5 subjects in one class
+day3,3,flu_yale_2010,Influenza Yale 2010,influenza,positive_control,3,0,0,0,False,no samples on day 3
+day3,3,flu_yale_2011,Influenza Yale 2011,influenza,positive_control,4,0,0,0,False,no samples on day 3
+day3,3,yf_emory,Yellow fever YF-17D,yellow_fever,heterologous,5,25,10,15,True,
+day3,3,mrna_bnt162b2,SARS-CoV-2 BNT162b2,mrna,heterologous,6,0,0,0,False,no samples on day 3
+day7,7,flu_chi_2009,Influenza CHI 2009,influenza,source,0,51,24,27,True,
+day7,7,flu_emory_2008,Influenza Emory 2008,influenza,positive_control,1,26,12,14,True,
+day7,7,flu_emory_2007,Influenza Emory 2007,influenza,positive_control,2,9,4,5,False,fewer than 5 subjects in one class
+day7,7,flu_yale_2010,Influenza Yale 2010,influenza,positive_control,3,17,10,7,True,
+day7,7,flu_yale_2011,Influenza Yale 2011,influenza,positive_control,4,38,14,24,True,
+day7,7,yf_emory,Yellow fever YF-17D,yellow_fever,heterologous,5,25,10,15,True,
+day7,7,mrna_bnt162b2,SARS-CoV-2 BNT162b2,mrna,heterologous,6,28,14,14,True,

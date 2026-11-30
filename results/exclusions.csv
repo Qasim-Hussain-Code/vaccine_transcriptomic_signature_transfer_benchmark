@@ -1,0 +1,21 @@
+cohort,geo,level,reason,n
+flu_chi_2009,GSE47353,sample,day not used by any regime,107
+flu_chi_2009,GSE47353,sample,subject has no response label,26
+flu_chi_2009,GSE47353,subject,no day 0 or day 70 titer in GEO,9
+flu_yale_2010,GSE59635,sample,day not used by any regime,36
+flu_yale_2011,GSE59654,sample,day not used by any regime,76
+flu_yale_2011,GSE59654,sample,subject has no response label,4
+flu_yale_2011,GSE59654,subject,responder group BadR has no definition,1
+yf_emory,GSE13485,sample,day not used by any regime,6
+mrna_bnt162b2,GSE169159,sample,day not used by any regime,87
+mrna_bnt162b2,GSE169159,sample,subject has no response label,6
+mrna_bnt162b2,GSE169159,sample,failed the quality control of the authors,4
+mrna_bnt162b2,GSE169159,sample,a sample from an earlier day of the same window is used,3
+mrna_bnt162b2,GSE169159,subject,no day 42 titer in the Source Data of Fig. 1b,1
+not included,GSE74817,cohort,"influenza TIV 2009 to 2011, no antibody titers or responder labels in the GEO sample records",621
+not included,GSE13699,cohort,"yellow fever whole blood (126 samples) and an in vitro model (16 samples), no neutralizing titers in GEO",142
+not included,GSE190001,cohort,"SARS-CoV-2 mRNA, antibody data are in the paper's supplementary file S1 under participant codes (PZB, MDA) that do not match the GEO codes (CVX) and no key between them is published",439
+not included,GSE201533,cohort,"ChAdOx1 prime with ChAdOx1 or BNT162b2 second dose, no per participant antibody values in GEO or in the supplementary tables of the paper",161
+not included,"GSE29619 (GPL13158, 2008 LAIV)",cohort,"live attenuated intranasal influenza vaccine, a different platform from the inactivated vaccines, 4 of 28 seroconverted",83
+not included,GSE29619 (GPL3921),cohort,"sorted B cells, monocytes and dendritic cells, not PBMC or whole blood",84
+not included,GSE13486 (GPL7566),cohort,"in vitro stimulation of PBMC with YF-17D, not vaccinees",10

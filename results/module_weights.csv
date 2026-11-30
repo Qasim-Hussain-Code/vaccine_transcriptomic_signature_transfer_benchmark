@@ -1,0 +1,1525 @@
+regime,feature_set,module,weight,abs_rank
+day0,btm,enriched for promoter motif NATCACGTGAY (putative SREBF1 targets) (M178),-0.00162,274
+day0,btm,"plasma membrane, cell junction (M162.0)",-0.01215,26
+day0,btm,G protein coupled receptors cluster (M155),0.01403,13
+day0,btm,TBA (source: B cells) (M152.0),0.01377,15
+day0,btm,"growth factor induced, enriched in nuclear receptor subfamily 4 (M94)",-0.003084,228
+day0,btm,glycerophospholipid metabolism (M114.1),0.004282,186
+day0,btm,transcription regulation in cell development (M49),0.009438,61
+day0,btm,Activated (LPS) dendritic cell surface signature (S11),-0.0001265,326
+day0,btm,regulation of antigen presentation and immune response (M5.0),0.0148,10
+day0,btm,TBA (source: B cells) (M217),0.006473,122
+day0,btm,"extracellular matrix, complement (M140)",0.005293,149
+day0,btm,TBA (M180),-0.003281,215
+day0,btm,enriched in neutrophils (II) (M163),0.006786,108
+day0,btm,TBA (M72.0),0.004722,164
+day0,btm,RIG-1 like receptor signaling (M68),0.005548,145
+day0,btm,"cell movement, Adhesion & Platelet activation (M30)",-9.519e-05,328
+day0,btm,enriched in monocytes (surface) (M118.1),0.01371,17
+day0,btm,enriched in dendritic cells (M168),0.002115,263
+day0,btm,enriched in DNA interacting proteins (M182),-0.0005479,311
+day0,btm,TBA (M193),-0.004608,171
+day0,btm,"cell cycle, mitotic phase (M230)",-0.006633,116
+day0,btm,T cell surface signature (S0),0.003159,224
+day0,btm,"proinflammatory dendritic cell, myeloid cell response (M86.1)",-0.007439,88
+day0,btm,TBA (M70.0),-0.002822,239
+day0,btm,"cell cycle, ATP binding (M144)",0.005595,144
+day0,btm,T cell activation (I) (M7.1),-0.0003448,317
+day0,btm,TBA (M105),0.003681,204
+day0,btm,Naive B cell surface signature (S8),-0.01505,9
+day0,btm,TBA (M102),-0.004048,193
+day0,btm,T cell activation and signaling (M5.1),0.00228,255
+day0,btm,enriched in monocytes (I) (M4.15),0.002251,256
+day0,btm,interferon alpha response (I) (M158.0),-0.003152,225
+day0,btm,enriched in antigen presentation (I) (M71),0.006923,100
+day0,btm,"myeloid cell cytokines, metallopeptidases and laminins (M78)",0.007372,90
+day0,btm,putative targets of PAX3 (M89.1),0.0003067,319
+day0,btm,TBA (M161),0.00688,104
+day0,btm,TBA (M120),-0.01556,7
+day0,btm,"transcription elongation, RNA polymerase II (M234)",-0.0004962,312
+day0,btm,NK cell surface signature (S1),0.00504,152
+day0,btm,enriched in hepatocyte nuclear factors (I) (M88.1),0.0005942,310
+day0,btm,TBA (M137),-0.00686,105
+day0,btm,TBA (M104),-0.006692,113
+day0,btm,AP-1 transcription factor network (M20),-0.007299,93
+day0,btm,"RA, WNT, CSF receptors network (monocyte) (M23)",0.002372,251
+day0,btm,mitotic cell cycle in stimulated CD4 T cells (M4.9),0.006138,128
+day0,btm,BCR signaling (M54),0.001345,281
+day0,btm,"T & B cell development, activation (M62.0)",-0.004415,177
+day0,btm,viral sensing & immunity; IRF2 targets network (I) (M111.0),0.01155,32
+day0,btm,"MAPK, RAS signaling (M100)",-0.00803,79
+day0,btm,enriched in NK cells (II) (M61.0),-0.002119,262
+day0,btm,antigen presentation (lipids and proteins) (M28),0.002238,257
+day0,btm,type I interferon response (M127),0.01086,46
+day0,btm,TBA (M242),-0.001001,294
+day0,btm,transcriptional targets of glucocorticoid receptor (M74),-0.009737,57
+day0,btm,TBA (M229),0.003263,218
+day0,btm,CORO1A-DEF6 network (I) (M32.2),-0.005835,138
+day0,btm,cell cycle (I) (M4.1),0.004773,162
+day0,btm,enriched in B cells (III) (M47.2),-0.0003806,316
+day0,btm,cell development (M175),0.002001,266
+day0,btm,T cell differentiation via ITK and PKC (M18),0.001549,277
+day0,btm,TBA (M32.7),-0.005956,132
+day0,btm,inflammasome receptors and signaling (M53),0.0124,24
+day0,btm,Rho GTPase cycle (M4.14),-0.0009069,298
+day0,btm,enriched in B cells (II) (M47.1),-0.005003,153
+day0,btm,TBA (M205),-0.0003967,315
+day0,btm,TBA (M197),0.01721,6
+day0,btm,Memory B cell surface signature (S9),0.004637,169
+day0,btm,transmembrane and ion transporters (II) (M224),0.006779,109
+day0,btm,cytoskeleton/actin (SRF transcription targets) (M145.0),-0.003952,195
+day0,btm,TBA (M99),0.002714,245
+day0,btm,platelet activation - actin binding (M196),-0.005882,136
+day0,btm,cell cycle (III) (M103),0.004941,154
+day0,btm,platelet activation & blood coagulation (M199),-0.004342,183
+day0,btm,spliceosome (M250),-0.00213,260
+day0,btm,TBA (M177.1),0.01434,12
+day0,btm,"signal transduction, plasma membrane (M82)",-0.0006711,307
+day0,btm,TBA (M90),-0.00239,250
+day0,btm,TBA (M108),-0.003345,211
+day0,btm,respiratory electron transport chain (mitochondrion) (M216),-0.005065,150
+day0,btm,TBA (M41.0),0.01448,11
+day0,btm,double positive thymocytes (M126),-0.004917,155
+day0,btm,suppression of MAPK signaling (M56),0.005899,134
+day0,btm,"T cell surface, activation (M36)",0.001714,273
+day0,btm,enriched in neutrophils (I) (M37.1),0.009415,63
+day0,btm,enriched in G-protein coupled receptors (M130),-0.0003285,318
+day0,btm,enriched in plasma membrane proteins (I) (M135.0),-0.002934,235
+day0,btm,TBA (M184.1),0.003028,232
+day0,btm,enriched in calcium signaling proteins (M239),-0.003821,197
+day0,btm,Hox cluster I (M17.0),0.00446,175
+day0,btm,TBA (M188),-0.0001463,325
+day0,btm,Hox cluster V (M96),0.006674,114
+day0,btm,TBA (M208),-0.008077,76
+day0,btm,mitosis (TF motif CCAATNNSNNNGCG) (M169),0.00784,82
+day0,btm,integrins and cell adhesion (M84),0.01188,28
+day0,btm,formyl peptide receptor mediated neutrophil response (M11.2),0.01082,47
+day0,btm,translation initiation (M227),0.00504,151
+day0,btm,E2F transcription factor network (M8),0.01123,36
+day0,btm,TBA (M183),0.001736,270
+day0,btm,mismatch repair (I) (M22.0),0.0001591,324
+day0,btm,TBA (M201),-0.008519,69
+day0,btm,T cell activation (II) (M7.3),-0.0009829,296
+day0,btm,lysosomal/endosomal proteins (M139),0.006635,115
+day0,btm,cell adhesion (M51),-0.007154,97
+day0,btm,chromosome Y linked (M240),-0.004778,161
+day0,btm,enriched in activated dendritic cells (II) (M165),0.005862,137
+day0,btm,T cell activation (III) (M7.4),-0.003921,196
+day0,btm,activated dendritic cells (M67),0.014,14
+day0,btm,purine nucleotide biosynthesis (M212),0.004893,156
+day0,btm,transmembrane transport (II) (M191),-0.00922,64
+day0,btm,nucleotide metabolism (M181),0.006562,118
+day0,btm,TBA (M26.0),0.00738,89
+day0,btm,complement activation (II) (M112.1),-0.006843,106
+day0,btm,TBA (M190),0.002897,236
+day0,btm,C-MYC transcriptional network (M4.12),0.003099,227
+day0,btm,cell adhesion (GO) (M117),0.005675,142
+day0,btm,leukocyte migration (M88.0),-0.003783,198
+day0,btm,mismatch repair (II) (M22.1),0.002765,242
+day0,btm,extracellular matrix (I) (M2.0),0.002777,241
+day0,btm,TBA (M151),0.01367,18
+day0,btm,cell division (stimulated CD4+ T cells) (M46),0.007559,84
+day0,btm,heme biosynthesis (I) (M171),0.008401,72
+day0,btm,"immuregulation - monocytes, T and B cells (M57)",-0.006101,129
+day0,btm,DC surface signature (S5),0.001547,278
+day0,btm,E2F1 targets (Q3) (M10.0),-0.001337,283
+day0,btm,putative targets of PAX3 (M89.0),-0.002162,258
+day0,btm,TBA (M41.3),0.006148,127
+day0,btm,TBA (M176),-0.00415,189
+day0,btm,enriched in cell cycle (M167),-0.001312,284
+day0,btm,TBA (M116),0.003535,210
+day0,btm,Plasma cell surface signature (S3),0.0123,25
+day0,btm,signaling in T cells (I) (M35.0),-0.01206,27
+day0,btm,TBA (M128),0.003235,221
+day0,btm,viral sensing & immunity; IRF2 targets network (II) (M111.1),0.01279,21
+day0,btm,enriched for unknown TF motif CTCNANGTGNY (M62.1),-0.01044,51
+day0,btm,TBA (M211),3.022e-05,331
+day0,btm,axon guidance (M110),-0.001304,285
+day0,btm,"cell activation (IL15, IL23, TNF) (M24)",7.35e-05,329
+day0,btm,CORO1A-DEF6 network (II) (M32.4),-0.006594,117
+day0,btm,TBA (M48),0.0044,179
+day0,btm,TBA (M93),-0.004393,180
+day0,btm,platelet activation (II) (M32.1),-0.004672,165
+day0,btm,TLR and inflammatory signaling (M16),0.01133,33
+day0,btm,enriched in monocytes (II) (M11.0),0.009534,60
+day0,btm,B cell development/activation (M58),-0.0008631,300
+day0,btm,TBA (M243),-0.001185,290
+day0,btm,TBA (M194),0.0009856,295
+day0,btm,B cell surface signature (S2),-0.01086,45
+day0,btm,TBA (M141),-0.003189,222
+day0,btm,transmembrane and ion transporters (I) (M142),-0.00959,59
+day0,btm,cell division (M37.3),0.006776,110
+day0,btm,T cell activation (IV) (M52),-0.01263,23
+day0,btm,phosphatidylinositol signaling system (M101),0.004619,170
+day0,btm,chemokine cluster (I) (M27.0),-0.002663,246
+day0,btm,TBA (M218),0.004095,191
+day0,btm,nuclear pore complex (M106.0),0.001232,287
+day0,btm,TBA (M32.6),-0.002136,259
+day0,btm,TBA (M186),0.002862,238
+day0,btm,respiratory electron transport chain (mitochondrion) (M219),0.0007482,304
+day0,btm,enriched in activated dendritic cells (I) (M119),0.004647,167
+day0,btm,T cell differentiation (M14),0.003701,202
+day0,btm,Wnt signaling pathway (M206),0.00377,200
+day0,btm,T cell signaling and costimulation (M44),0.0009577,297
+day0,btm,extracellular matrix (II) (M2.1),0.004305,184
+day0,btm,cytokines - recepters cluster (M115),-0.01054,50
+day0,btm,DNA repair (M76),-0.003278,216
+day0,btm,TBA (M233),-0.004197,187
+day0,btm,proteasome (M226),0.007497,87
+day0,btm,enriched in plasma membrane proteins (II) (M135.1),-0.006157,126
+day0,btm,TBA (M177.0),0.02048,3
+day0,btm,cell division in stimulated CD4 T cells (M4.6),-0.0004917,313
+day0,btm,cell cycle and growth arrest (M31),-0.003178,223
+day0,btm,heme biosynthesis (II) (M222),0.007118,98
+day0,btm,enriched in antigen presentation (II) (M95.0),0.02296,1
+day0,btm,TBA (source: memory B cells) (M152.2),0.01093,43
+day0,btm,"muscle contraction, SRF targets (M195)",0.002409,249
+day0,btm,regulation of localization (GO) (M63),-0.002562,247
+day0,btm,"collagen, TGFB family et al (M77)",0.00326,220
+day0,btm,TBA (M184.0),0.002868,237
+day0,btm,regulation of signal transduction (M3),0.005791,139
+day0,btm,Hox cluster VI (M107),-0.002335,253
+day0,btm,antiviral IFN signature (M75),0.007203,96
+day0,btm,nuclear pore complex (mitosis) (M106.1),0.006279,125
+day0,btm,cell division - E2F transcription network (M4.8),-0.0007913,303
+day0,btm,Hox cluster II (M17.1),0.004889,157
+day0,btm,ATF targets network (M41.4),-0.005895,135
+day0,btm,TBA (M80),-0.003703,201
+day0,btm,platelet activation (I) (M32.0),0.003304,214
+day0,btm,CD1 and other DC receptors (M50),0.001248,286
+day0,btm,B cell development (M9),0.003671,205
+day0,btm,Monocyte surface signature (S4),0.01114,38
+day0,btm,TBA (M198),0.006773,111
+day0,btm,enriched for TF motif TTCNRGNNNNTTC (M172),-0.004666,166
+day0,btm,immune activation - generic cluster (M37.0),0.00572,140
+day0,btm,CD4 T cell surface signature Th2-stimulated (S7),0.002739,244
+day0,btm,"receptors, cell migration (M109)",0.01326,20
+day0,btm,"plasma cells & B cells, immunoglobulins (M156.0)",-0.002076,264
+day0,btm,integrin cell surface interactions (II) (M1.1),0.0001685,323
+day0,btm,TBA (M72.2),0.005461,146
+day0,btm,innate activation by cytosolic DNA sensing (M13),0.009617,58
+day0,btm,"adhesion and migration, chemotaxis (M91)",0.001185,289
+day0,btm,enriched for TF motif TNCATNTCCYR (M232),0.004109,190
+day0,btm,enriched in B cells (V) (M47.4),0.0006867,305
+day0,btm,TBA (M26.1),0.007541,85
+day0,btm,enriched in monocytes (IV) (M118.0),0.007273,95
+day0,btm,TBA (M32.5),-0.006961,99
+day0,btm,TBA (M207),-0.007763,83
+day0,btm,TBA (M185),0.003082,229
+day0,btm,cell junction (GO) (M4.13),0.001882,268
+day0,btm,cytoskeletal remodeling (M32.8),-0.008591,68
+day0,btm,chemokines and inflammatory molecules in myeloid cells (M86.0),0.004638,168
+day0,btm,transmembrane transport (SLC cluster) (M154.1),-0.007517,86
+day0,btm,enriched in NK cells (receptor activation) (M61.2),0.003339,212
+day0,btm,"cell adhesion, membrane (M133.0)",-0.006921,101
+day0,btm,enriched in B cells (IV) (M47.3),-0.0002492,321
+day0,btm,TBA (M220),-0.003974,194
+day0,btm,inositol phosphate metabolism (M129),0.004381,181
+day0,btm,xenobiotic metabolism (M164),0.003597,208
+day0,btm,TBA (source: naive B cells) (M152.1),0.01537,8
+day0,btm,extracellular region cluster (GO) (M189),0.007276,94
+day0,btm,TBA (M41.2),0.01774,5
+day0,btm,TBA (M79),0.006431,123
+day0,btm,small GTPase mediated signal transduction (M215),0.004378,182
+day0,btm,enriched in activated dendritic cells/monocytes (M64),0.001901,267
+day0,btm,E2F1 targets (Q4) (M10.1),0.001355,280
+day0,btm,cytoskeletal remodeling (enriched for SRF targets) (M34),-0.004413,178
+day0,btm,enriched in antigen presentation (III) (M95.1),0.0117,31
+day0,btm,enriched in B cell differentiation (M123),0.003782,199
+day0,btm,chaperonin mediated protein folding (I) (M204.0),0.008036,78
+day0,btm,TBA (M125),0.004512,172
+day0,btm,recruitment of neutrophils (M132),0.01187,29
+day0,btm,TBA (M170),-0.002347,252
+day0,btm,TBA (M131),-0.0007988,301
+day0,btm,transmembrane transport (I) (M87),0.01175,30
+day0,btm,chemokine cluster (II) (M27.1),0.006767,112
+day0,btm,erythrocyte differentiation (M173),0.00571,141
+day0,btm,TBA (M149),-0.00829,73
+day0,btm,TBA (M55),0.002525,248
+day0,btm,golgi membrane (I) (M113),0.009827,55
+day0,btm,leukocyte activation and migration (M45),0.008839,67
+day0,btm,cell cycle (II) (M4.10),0.008451,71
+day0,btm,Ran mediated mitosis (M15),0.01074,48
+day0,btm,mitotic cell cycle in stimulated CD4 T cells (M4.11),0.009429,62
+day0,btm,"myeloid, dendritic cell activation via NFkB (II) (M43.1)",0.003568,209
+day0,btm,cell adhesion (lymphocyte homing) (M21),-0.00804,77
+day0,btm,integrin cell surface interactions (I) (M1.0),-0.001088,292
+day0,btm,enriched for TF motif PAX3 (M179),-0.003105,226
+day0,btm,TBA (M26.2),0.00134,282
+day0,btm,Hox cluster IV (M17.3),0.002802,240
+day0,btm,endoplasmic reticulum (M37.2),0.01096,42
+day0,btm,blood coagulation (M11.1),0.004826,159
+day0,btm,mitotic cell cycle in stimulated CD4 T cells (M4.5),0.003047,230
+day0,btm,TBA (M203),0.00332,213
+day0,btm,TBA (M72.1),0.008928,65
+day0,btm,enriched for SMAD2/3 signaling (M97),-0.01126,35
+day0,btm,complement activation (I) (M112.0),0.00891,66
+day0,btm,proinflammatory cytokines and chemokines (M29),-0.004778,160
+day0,btm,"regulation of transcription, transcription factors (M213)",-0.004487,174
+day0,btm,lysosome (M209),0.009757,56
+day0,btm,enriched in membrane proteins (M124),0.009933,54
+day0,btm,"extracellular matrix, collagen (M210)",0.0009048,299
+day0,btm,TBA (M192),-0.001572,276
+day0,btm,TBA (M70.1),0.0002798,320
+day0,btm,Resting dendritic cell surface signature (S10),0.003682,203
+day0,btm,respiratory electron transport chain (mitochondrion) (M238),-0.006553,119
+day0,btm,TBA (M249),-0.001165,291
+day0,btm,TBA (M153),0.00598,131
+day0,btm,enriched in B cells (VI) (M69),-0.006816,107
+day0,btm,myeloid cell enriched receptors and transporters (M4.3),0.001768,269
+day0,btm,mitotic cell division (M6),0.006542,120
+day0,btm,enriched in T cells (II) (M223),0.002036,265
+day0,btm,TBA (M98.0),0.01829,4
+day0,btm,mitotic cell cycle (M4.7),0.01109,40
+day0,btm,PLK1 signaling events (M4.2),0.000675,306
+day0,btm,"myeloid, dendritic cell activation via NFkB (I) (M43.0)",0.003261,219
+day0,btm,TBA (M121),0.02061,2
+day0,btm,TBA (M214),0.003614,207
+day0,btm,chaperonin mediated protein folding (II) (M204.1),0.002128,261
+day0,btm,extracellular matrix (III) (M2.2),0.01374,16
+day0,btm,mitochondrial cluster (M235),0.008009,80
+day0,btm,enriched in myeloid cells and monocytes (M81),-0.0007968,302
+day0,btm,TBA (M114.0),0.001731,271
+day0,btm,platelet activation (III) (M42),0.00274,243
+day0,btm,KLF12 targets network (M32.3),0.001578,275
+day0,btm,TBA (M136),0.0001249,327
+day0,btm,inflammatory response (M33),0.01014,52
+day0,btm,platelet activation and degranulation (M85),-0.008248,74
+day0,btm,TBA (M244),0.01101,41
+day0,btm,lymphocyte generic cluster (M60),-0.00692,102
+day0,btm,Hox cluster III (M17.2),4.63e-05,330
+day0,btm,targets of FOSL1/2 (M0),-0.0006409,308
+day0,btm,leukocyte differentiation (M160),-0.007323,92
+day0,btm,innate antiviral response (M150),0.008215,75
+day0,btm,"IL2, IL7, TCR network (M65)",0.004286,185
+day0,btm,enriched in NK cells (III) (M157),-0.001065,293
+day0,btm,mitotic cell cycle - DNA replication (M4.4),0.002286,254
+day0,btm,enriched in hepatocyte nuclear factors (II) (M88.2),0.004491,173
+day0,btm,interferon alpha response (II) (M158.1),0.003666,206
+day0,btm,enriched in T cells (I) (M7.0),-0.001217,288
+day0,btm,G protein mediated calcium signaling (M159),-0.006045,130
+day0,btm,"CCR1, 7 and cell signaling (M59)",0.0113,34
+day0,btm,CD4 T cell surface signature Th1-stimulated (S6),0.0004761,314
+day0,btm,TBA (M236),0.01337,19
+day0,btm,"Membrane, ER proteins (M134)",-0.008486,70
+day0,btm,integrin mediated leukocyte migration (M39),0.006911,103
+day0,btm,cytoskeleton/actin (SRF transcription targets) (M145.1),-0.004881,158
+day0,btm,intracellular transport (M147),0.001726,272
+day0,btm,cell junction (M162.1),-0.00327,217
+day0,btm,TBA (M66),0.006536,121
+day0,btm,cell cycle and transcription (M4.0),0.01073,49
+day0,btm,cell cell adhesion (M133.1),-0.00419,188
+day0,btm,signaling in T cells (II) (M35.1),-0.01087,44
+day0,btm,enriched in extracellular matrix & associated proteins (M202),-0.01268,22
+day0,btm,translation initiation factor 3 complex (M245),0.00543,147
+day0,btm,TBA (M174),0.003032,231
+day0,btm,amino acid metabolishm and transport (M154.0),0.009952,53
+day0,btm,TBA (M41.1),0.003014,233
+day0,btm,enriched in NK cells (I) (M7.2),0.000616,309
+day0,btm,TBA (M166),0.004084,192
+day0,btm,T cell differentiation (Th2) (M19),-0.005346,148
+day0,btm,enriched in monocytes (III) (M73),0.004769,163
+day0,btm,CD28 costimulation (M12),0.007925,81
+day0,btm,chemokines and receptors (M38),-0.002956,234
+day0,btm,complement and other receptors in DCs (M40),0.01118,37
+day0,btm,TBA (M148),0.001536,279
+day0,btm,TBA (M248),0.005942,133
+day0,btm,"metabolism in mitochondria, peroxisome (M187)",0.007342,91
+day0,btm,enriched in B cells (I) (M47.0),-0.006389,124
+day0,btm,golgi membrane (II) (M237),0.005645,143
+day0,btm,respiratory electron transport chain (mitochondrion) (M231),-0.004453,176
+day0,btm,TLR8-BAFF network (M25),0.01111,39
+day0,btm,"nuclear pore, transport; mRNA splicing, processing (M143)",-0.000204,322
+day0,hallmark,HALLMARK_ADIPOGENESIS,0.05925,44
+day0,hallmark,HALLMARK_ALLOGRAFT_REJECTION,-0.1718,23
+day0,hallmark,HALLMARK_ANDROGEN_RESPONSE,0.03574,47
+day0,hallmark,HALLMARK_ANGIOGENESIS,0.05631,45
+day0,hallmark,HALLMARK_APICAL_JUNCTION,-0.004692,50
+day0,hallmark,HALLMARK_APICAL_SURFACE,0.008398,49
+day0,hallmark,HALLMARK_APOPTOSIS,-0.07444,38
+day0,hallmark,HALLMARK_BILE_ACID_METABOLISM,0.4809,3
+day0,hallmark,HALLMARK_CHOLESTEROL_HOMEOSTASIS,-0.7251,1
+day0,hallmark,HALLMARK_COAGULATION,-0.1963,19
+day0,hallmark,HALLMARK_COMPLEMENT,0.1573,25
+day0,hallmark,HALLMARK_DNA_REPAIR,-0.3575,8
+day0,hallmark,HALLMARK_E2F_TARGETS,-0.0595,43
+day0,hallmark,HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION,-0.07313,39
+day0,hallmark,HALLMARK_ESTROGEN_RESPONSE_EARLY,-0.07306,40
+day0,hallmark,HALLMARK_ESTROGEN_RESPONSE_LATE,0.3793,7
+day0,hallmark,HALLMARK_FATTY_ACID_METABOLISM,0.1392,27
+day0,hallmark,HALLMARK_G2M_CHECKPOINT,0.08739,35
+day0,hallmark,HALLMARK_GLYCOLYSIS,-0.1768,22
+day0,hallmark,HALLMARK_HEDGEHOG_SIGNALING,0.4551,4
+day0,hallmark,HALLMARK_HEME_METABOLISM,0.2957,10
+day0,hallmark,HALLMARK_HYPOXIA,0.2092,18
+day0,hallmark,HALLMARK_IL2_STAT5_SIGNALING,0.3802,6
+day0,hallmark,HALLMARK_IL6_JAK_STAT3_SIGNALING,0.3276,9
+day0,hallmark,HALLMARK_INFLAMMATORY_RESPONSE,0.09994,32
+day0,hallmark,HALLMARK_INTERFERON_ALPHA_RESPONSE,0.07682,36
+day0,hallmark,HALLMARK_INTERFERON_GAMMA_RESPONSE,0.2177,16
+day0,hallmark,HALLMARK_KRAS_SIGNALING_DN,0.122,30
+day0,hallmark,HALLMARK_KRAS_SIGNALING_UP,0.1711,24
+day0,hallmark,HALLMARK_MITOTIC_SPINDLE,0.2493,12
+day0,hallmark,HALLMARK_MTORC1_SIGNALING,0.183,21
+day0,hallmark,HALLMARK_MYC_TARGETS_V1,0.1279,28
+day0,hallmark,HALLMARK_MYC_TARGETS_V2,0.2308,14
+day0,hallmark,HALLMARK_MYOGENESIS,0.212,17
+day0,hallmark,HALLMARK_NOTCH_SIGNALING,0.01041,48
+day0,hallmark,HALLMARK_OXIDATIVE_PHOSPHORYLATION,0.09963,33
+day0,hallmark,HALLMARK_P53_PATHWAY,-0.05402,46
+day0,hallmark,HALLMARK_PANCREAS_BETA_CELLS,-0.06763,41
+day0,hallmark,HALLMARK_PEROXISOME,0.2192,15
+day0,hallmark,HALLMARK_PI3K_AKT_MTOR_SIGNALING,-0.1274,29
+day0,hallmark,HALLMARK_PROTEIN_SECRETION,0.2447,13
+day0,hallmark,HALLMARK_REACTIVE_OXYGEN_SPECIES_PATHWAY,-0.06239,42
+day0,hallmark,HALLMARK_SPERMATOGENESIS,-0.1085,31
+day0,hallmark,HALLMARK_TGF_BETA_SIGNALING,-0.499,2
+day0,hallmark,HALLMARK_TNFA_SIGNALING_VIA_NFKB,0.09812,34
+day0,hallmark,HALLMARK_UNFOLDED_PROTEIN_RESPONSE,0.2795,11
+day0,hallmark,HALLMARK_UV_RESPONSE_DN,-0.4221,5
+day0,hallmark,HALLMARK_UV_RESPONSE_UP,0.07638,37
+day0,hallmark,HALLMARK_WNT_BETA_CATENIN_SIGNALING,-0.196,20
+day0,hallmark,HALLMARK_XENOBIOTIC_METABOLISM,-0.1412,26
+day1,btm,enriched for promoter motif NATCACGTGAY (putative SREBF1 targets) (M178),-0.003222,125
+day1,btm,"plasma membrane, cell junction (M162.0)",-4.416e-05,327
+day1,btm,G protein coupled receptors cluster (M155),-0.008164,2
+day1,btm,TBA (source: B cells) (M152.0),-0.007209,6
+day1,btm,"growth factor induced, enriched in nuclear receptor subfamily 4 (M94)",-0.001027,274
+day1,btm,glycerophospholipid metabolism (M114.1),-0.004045,85
+day1,btm,transcription regulation in cell development (M49),-0.003891,92
+day1,btm,Activated (LPS) dendritic cell surface signature (S11),-0.0001654,316
+day1,btm,regulation of antigen presentation and immune response (M5.0),0.0009146,277
+day1,btm,TBA (source: B cells) (M217),-9.327e-05,320
+day1,btm,"extracellular matrix, complement (M140)",-0.002723,152
+day1,btm,TBA (M180),-0.004177,81
+day1,btm,enriched in neutrophils (II) (M163),-0.003184,126
+day1,btm,TBA (M72.0),-0.00365,107
+day1,btm,RIG-1 like receptor signaling (M68),0.001922,209
+day1,btm,"cell movement, Adhesion & Platelet activation (M30)",-0.004449,73
+day1,btm,enriched in monocytes (surface) (M118.1),-0.00502,44
+day1,btm,enriched in dendritic cells (M168),-0.004652,63
+day1,btm,enriched in DNA interacting proteins (M182),-0.003373,118
+day1,btm,TBA (M193),0.002313,182
+day1,btm,"cell cycle, mitotic phase (M230)",-0.002158,196
+day1,btm,T cell surface signature (S0),0.001336,245
+day1,btm,"proinflammatory dendritic cell, myeloid cell response (M86.1)",0.0003832,303
+day1,btm,TBA (M70.0),-2.559e-05,329
+day1,btm,"cell cycle, ATP binding (M144)",-0.003406,117
+day1,btm,T cell activation (I) (M7.1),0.003422,116
+day1,btm,TBA (M105),-0.003135,129
+day1,btm,Naive B cell surface signature (S8),-0.001209,253
+day1,btm,TBA (M102),-0.001114,265
+day1,btm,T cell activation and signaling (M5.1),0.004801,55
+day1,btm,enriched in monocytes (I) (M4.15),-0.0007833,283
+day1,btm,interferon alpha response (I) (M158.0),-0.002544,170
+day1,btm,enriched in antigen presentation (I) (M71),-0.005137,39
+day1,btm,"myeloid cell cytokines, metallopeptidases and laminins (M78)",-0.001936,208
+day1,btm,putative targets of PAX3 (M89.1),-0.0001608,317
+day1,btm,TBA (M161),-0.002881,141
+day1,btm,TBA (M120),0.006392,15
+day1,btm,"transcription elongation, RNA polymerase II (M234)",0.001895,214
+day1,btm,NK cell surface signature (S1),-0.004206,79
+day1,btm,enriched in hepatocyte nuclear factors (I) (M88.1),-0.002655,158
+day1,btm,TBA (M137),-0.00361,110
+day1,btm,TBA (M104),-6.132e-05,326
+day1,btm,AP-1 transcription factor network (M20),0.00114,259
+day1,btm,"RA, WNT, CSF receptors network (monocyte) (M23)",-0.002037,203
+day1,btm,mitotic cell cycle in stimulated CD4 T cells (M4.9),-0.001176,255
+day1,btm,BCR signaling (M54),0.002783,147
+day1,btm,"T & B cell development, activation (M62.0)",-0.004786,57
+day1,btm,viral sensing & immunity; IRF2 targets network (I) (M111.0),-0.002212,188
+day1,btm,"MAPK, RAS signaling (M100)",0.005123,40
+day1,btm,enriched in NK cells (II) (M61.0),0.0006122,292
+day1,btm,antigen presentation (lipids and proteins) (M28),-0.003759,99
+day1,btm,type I interferon response (M127),0.0002608,309
+day1,btm,TBA (M242),0.001634,229
+day1,btm,transcriptional targets of glucocorticoid receptor (M74),-0.003662,105
+day1,btm,TBA (M229),-0.004885,49
+day1,btm,CORO1A-DEF6 network (I) (M32.2),0.007121,7
+day1,btm,cell cycle (I) (M4.1),-0.002741,150
+day1,btm,enriched in B cells (III) (M47.2),-0.007531,5
+day1,btm,cell development (M175),-0.002697,155
+day1,btm,T cell differentiation via ITK and PKC (M18),0.002598,163
+day1,btm,TBA (M32.7),0.005038,43
+day1,btm,inflammasome receptors and signaling (M53),-0.003488,115
+day1,btm,Rho GTPase cycle (M4.14),-0.0005335,298
+day1,btm,enriched in B cells (II) (M47.1),-0.004401,75
+day1,btm,TBA (M205),-0.004062,84
+day1,btm,TBA (M197),-0.006782,11
+day1,btm,Memory B cell surface signature (S9),-0.004099,83
+day1,btm,transmembrane and ion transporters (II) (M224),-0.0002685,308
+day1,btm,cytoskeleton/actin (SRF transcription targets) (M145.0),-0.002045,202
+day1,btm,TBA (M99),0.0007768,284
+day1,btm,platelet activation - actin binding (M196),-0.002196,190
+day1,btm,cell cycle (III) (M103),-0.0008523,280
+day1,btm,platelet activation & blood coagulation (M199),-0.002515,173
+day1,btm,spliceosome (M250),0.001168,256
+day1,btm,TBA (M177.1),-0.002869,144
+day1,btm,"signal transduction, plasma membrane (M82)",-0.005449,35
+day1,btm,TBA (M90),0.001527,236
+day1,btm,TBA (M108),-0.00103,273
+day1,btm,respiratory electron transport chain (mitochondrion) (M216),0.004025,86
+day1,btm,TBA (M41.0),0.003285,121
+day1,btm,double positive thymocytes (M126),0.002878,142
+day1,btm,suppression of MAPK signaling (M56),-0.002873,143
+day1,btm,"T cell surface, activation (M36)",0.0006566,289
+day1,btm,enriched in neutrophils (I) (M37.1),-0.006535,14
+day1,btm,enriched in G-protein coupled receptors (M130),-0.002644,159
+day1,btm,enriched in plasma membrane proteins (I) (M135.0),0.001646,228
+day1,btm,TBA (M184.1),-0.002573,164
+day1,btm,enriched in calcium signaling proteins (M239),0.001606,231
+day1,btm,Hox cluster I (M17.0),-0.002218,187
+day1,btm,TBA (M188),0.002523,172
+day1,btm,Hox cluster V (M96),-8.767e-05,322
+day1,btm,TBA (M208),-0.002563,165
+day1,btm,mitosis (TF motif CCAATNNSNNNGCG) (M169),-0.002551,168
+day1,btm,integrins and cell adhesion (M84),0.001193,254
+day1,btm,formyl peptide receptor mediated neutrophil response (M11.2),-0.002556,167
+day1,btm,translation initiation (M227),-0.006649,12
+day1,btm,E2F transcription factor network (M8),-0.001649,227
+day1,btm,TBA (M183),-0.002115,199
+day1,btm,mismatch repair (I) (M22.0),-0.002253,184
+day1,btm,TBA (M201),0.002935,139
+day1,btm,T cell activation (II) (M7.3),0.001972,206
+day1,btm,lysosomal/endosomal proteins (M139),-0.001226,249
+day1,btm,cell adhesion (M51),-0.001503,238
+day1,btm,chromosome Y linked (M240),0.001564,234
+day1,btm,enriched in activated dendritic cells (II) (M165),-0.002757,148
+day1,btm,T cell activation (III) (M7.4),0.004459,71
+day1,btm,activated dendritic cells (M67),1.408e-05,330
+day1,btm,purine nucleotide biosynthesis (M212),0.004819,53
+day1,btm,transmembrane transport (II) (M191),0.004734,58
+day1,btm,nucleotide metabolism (M181),0.006919,10
+day1,btm,TBA (M26.0),-0.0001709,313
+day1,btm,complement activation (II) (M112.1),0.00107,270
+day1,btm,TBA (M190),-0.001157,258
+day1,btm,C-MYC transcriptional network (M4.12),7.754e-05,324
+day1,btm,cell adhesion (GO) (M117),0.002612,162
+day1,btm,leukocyte migration (M88.0),0.001987,205
+day1,btm,mismatch repair (II) (M22.1),-0.002541,171
+day1,btm,extracellular matrix (I) (M2.0),-0.001957,207
+day1,btm,TBA (M151),-0.003361,119
+day1,btm,cell division (stimulated CD4+ T cells) (M46),-0.003151,128
+day1,btm,heme biosynthesis (I) (M171),-0.0008341,281
+day1,btm,"immuregulation - monocytes, T and B cells (M57)",-0.003081,133
+day1,btm,DC surface signature (S5),-0.002115,198
+day1,btm,E2F1 targets (Q3) (M10.0),-0.0005948,296
+day1,btm,putative targets of PAX3 (M89.0),-0.001026,275
+day1,btm,TBA (M41.3),-0.001108,266
+day1,btm,TBA (M176),0.003359,120
+day1,btm,enriched in cell cycle (M167),0.006169,19
+day1,btm,TBA (M116),-0.00192,210
+day1,btm,Plasma cell surface signature (S3),-0.002224,186
+day1,btm,signaling in T cells (I) (M35.0),0.002738,151
+day1,btm,TBA (M128),-0.002073,200
+day1,btm,viral sensing & immunity; IRF2 targets network (II) (M111.1),0.001087,267
+day1,btm,enriched for unknown TF motif CTCNANGTGNY (M62.1),0.001127,264
+day1,btm,TBA (M211),-0.003877,93
+day1,btm,axon guidance (M110),-0.001082,269
+day1,btm,"cell activation (IL15, IL23, TNF) (M24)",0.003006,136
+day1,btm,CORO1A-DEF6 network (II) (M32.4),0.006241,18
+day1,btm,TBA (M48),-0.001462,241
+day1,btm,TBA (M93),0.002849,146
+day1,btm,platelet activation (II) (M32.1),0.003855,95
+day1,btm,TLR and inflammatory signaling (M16),-0.005466,34
+day1,btm,enriched in monocytes (II) (M11.0),-0.003791,98
+day1,btm,B cell development/activation (M58),-0.004806,54
+day1,btm,TBA (M243),0.003241,123
+day1,btm,TBA (M194),-0.001812,218
+day1,btm,B cell surface signature (S2),-0.0009856,276
+day1,btm,TBA (M141),-0.005117,41
+day1,btm,transmembrane and ion transporters (I) (M142),0.0006004,294
+day1,btm,cell division (M37.3),-0.004533,67
+day1,btm,T cell activation (IV) (M52),0.006984,8
+day1,btm,phosphatidylinositol signaling system (M101),-0.002888,140
+day1,btm,chemokine cluster (I) (M27.0),-0.001908,212
+day1,btm,TBA (M218),-0.003094,131
+day1,btm,nuclear pore complex (M106.0),0.002463,174
+day1,btm,TBA (M32.6),0.004496,70
+day1,btm,TBA (M186),-0.003225,124
+day1,btm,respiratory electron transport chain (mitochondrion) (M219),0.003861,94
+day1,btm,enriched in activated dendritic cells (I) (M119),-0.0008872,278
+day1,btm,T cell differentiation (M14),0.002622,160
+day1,btm,Wnt signaling pathway (M206),0.002862,145
+day1,btm,T cell signaling and costimulation (M44),0.004967,47
+day1,btm,extracellular matrix (II) (M2.1),-0.002059,201
+day1,btm,cytokines - recepters cluster (M115),-0.0001666,315
+day1,btm,DNA repair (M76),8.938e-05,321
+day1,btm,TBA (M233),0.002618,161
+day1,btm,proteasome (M226),-0.002174,192
+day1,btm,enriched in plasma membrane proteins (II) (M135.1),0.002942,138
+day1,btm,TBA (M177.0),-0.005275,38
+day1,btm,cell division in stimulated CD4 T cells (M4.6),-0.00354,113
+day1,btm,cell cycle and growth arrest (M31),-0.0001883,311
+day1,btm,heme biosynthesis (II) (M222),-0.004839,51
+day1,btm,enriched in antigen presentation (II) (M95.0),0.000342,305
+day1,btm,TBA (source: memory B cells) (M152.2),-0.004541,66
+day1,btm,"muscle contraction, SRF targets (M195)",-0.001592,233
+day1,btm,regulation of localization (GO) (M63),0.005935,25
+day1,btm,"collagen, TGFB family et al (M77)",-0.006961,9
+day1,btm,TBA (M184.0),-0.001596,232
+day1,btm,regulation of signal transduction (M3),-0.004456,72
+day1,btm,Hox cluster VI (M107),-0.002423,179
+day1,btm,antiviral IFN signature (M75),0.0006701,285
+day1,btm,nuclear pore complex (mitosis) (M106.1),-0.0004641,301
+day1,btm,cell division - E2F transcription network (M4.8),-0.002344,180
+day1,btm,Hox cluster II (M17.1),-0.001086,268
+day1,btm,ATF targets network (M41.4),0.001486,240
+day1,btm,TBA (M80),-0.005389,36
+day1,btm,platelet activation (I) (M32.0),0.003665,104
+day1,btm,CD1 and other DC receptors (M50),-0.008341,1
+day1,btm,B cell development (M9),-0.001914,211
+day1,btm,Monocyte surface signature (S4),-0.005831,28
+day1,btm,TBA (M198),-0.004599,64
+day1,btm,enriched for TF motif TTCNRGNNNNTTC (M172),0.002209,189
+day1,btm,immune activation - generic cluster (M37.0),-0.006145,20
+day1,btm,CD4 T cell surface signature Th2-stimulated (S7),0.0002802,307
+day1,btm,"receptors, cell migration (M109)",-0.006287,16
+day1,btm,"plasma cells & B cells, immunoglobulins (M156.0)",-0.0006382,291
+day1,btm,integrin cell surface interactions (II) (M1.1),-0.004009,88
+day1,btm,TBA (M72.2),-0.003797,97
+day1,btm,innate activation by cytosolic DNA sensing (M13),0.001217,251
+day1,btm,"adhesion and migration, chemotaxis (M91)",-0.004185,80
+day1,btm,enriched for TF motif TNCATNTCCYR (M232),-0.002174,193
+day1,btm,enriched in B cells (V) (M47.4),-0.003998,89
+day1,btm,TBA (M26.1),-0.002544,169
+day1,btm,enriched in monocytes (IV) (M118.0),-0.004377,76
+day1,btm,TBA (M32.5),0.004587,65
+day1,btm,TBA (M207),0.003822,96
+day1,btm,TBA (M185),-0.006024,22
+day1,btm,cell junction (GO) (M4.13),-0.001705,226
+day1,btm,cytoskeletal remodeling (M32.8),0.007761,4
+day1,btm,chemokines and inflammatory molecules in myeloid cells (M86.0),-0.001423,244
+day1,btm,transmembrane transport (SLC cluster) (M154.1),-0.0006563,290
+day1,btm,enriched in NK cells (receptor activation) (M61.2),0.003,137
+day1,btm,"cell adhesion, membrane (M133.0)",-0.001256,247
+day1,btm,enriched in B cells (IV) (M47.3),-0.006119,21
+day1,btm,TBA (M220),-0.0005203,299
+day1,btm,inositol phosphate metabolism (M129),-0.0005494,297
+day1,btm,xenobiotic metabolism (M164),-0.002254,183
+day1,btm,TBA (source: naive B cells) (M152.1),-0.00216,195
+day1,btm,extracellular region cluster (GO) (M189),-0.001739,224
+day1,btm,TBA (M41.2),-0.00116,257
+day1,btm,TBA (M79),-0.005357,37
+day1,btm,small GTPase mediated signal transduction (M215),0.00501,45
+day1,btm,enriched in activated dendritic cells/monocytes (M64),-0.001249,248
+day1,btm,E2F1 targets (Q4) (M10.1),-0.0006574,288
+day1,btm,cytoskeletal remodeling (enriched for SRF targets) (M34),-0.0001522,318
+day1,btm,enriched in antigen presentation (III) (M95.1),0.001059,271
+day1,btm,enriched in B cell differentiation (M123),-0.002018,204
+day1,btm,chaperonin mediated protein folding (I) (M204.0),0.001217,252
+day1,btm,TBA (M125),-0.003898,91
+day1,btm,recruitment of neutrophils (M132),-0.006605,13
+day1,btm,TBA (M170),0.005969,24
+day1,btm,TBA (M131),-0.003577,111
+day1,btm,transmembrane transport (I) (M87),-0.002323,181
+day1,btm,chemokine cluster (II) (M27.1),-0.00173,225
+day1,btm,erythrocyte differentiation (M173),0.0006591,287
+day1,btm,TBA (M149),0.001134,261
+day1,btm,TBA (M55),-0.001494,239
+day1,btm,golgi membrane (I) (M113),-0.005919,26
+day1,btm,leukocyte activation and migration (M45),0.004371,77
+day1,btm,cell cycle (II) (M4.10),-0.003008,135
+day1,btm,Ran mediated mitosis (M15),-0.002707,153
+day1,btm,mitotic cell cycle in stimulated CD4 T cells (M4.11),-0.003017,134
+day1,btm,"myeloid, dendritic cell activation via NFkB (II) (M43.1)",0.001743,222
+day1,btm,cell adhesion (lymphocyte homing) (M21),0.002425,178
+day1,btm,integrin cell surface interactions (I) (M1.0),-0.004328,78
+day1,btm,enriched for TF motif PAX3 (M179),-0.003734,101
+day1,btm,TBA (M26.2),-0.001451,243
+day1,btm,Hox cluster IV (M17.3),0.001139,260
+day1,btm,endoplasmic reticulum (M37.2),-0.005764,30
+day1,btm,blood coagulation (M11.1),-0.004884,50
+day1,btm,mitotic cell cycle in stimulated CD4 T cells (M4.5),-0.004518,68
+day1,btm,TBA (M203),-0.004933,48
+day1,btm,TBA (M72.1),-0.004498,69
+day1,btm,enriched for SMAD2/3 signaling (M97),-0.003656,106
+day1,btm,complement activation (I) (M112.0),-0.001133,262
+day1,btm,proinflammatory cytokines and chemokines (M29),0.001739,223
+day1,btm,"regulation of transcription, transcription factors (M213)",-0.0006688,286
+day1,btm,lysosome (M209),-0.001526,237
+day1,btm,enriched in membrane proteins (M124),-0.00312,130
+day1,btm,"extracellular matrix, collagen (M210)",-8.683e-05,323
+day1,btm,TBA (M192),0.005824,29
+day1,btm,TBA (M70.1),7.023e-05,325
+day1,btm,Resting dendritic cell surface signature (S10),-0.004666,61
+day1,btm,respiratory electron transport chain (mitochondrion) (M238),0.004434,74
+day1,btm,TBA (M249),0.004703,59
+day1,btm,TBA (M153),-0.005477,33
+day1,btm,enriched in B cells (VI) (M69),-0.003715,102
+day1,btm,myeloid cell enriched receptors and transporters (M4.3),-0.002454,176
+day1,btm,mitotic cell division (M6),-0.003634,108
+day1,btm,enriched in T cells (II) (M223),0.0001229,319
+day1,btm,TBA (M98.0),-0.005574,32
+day1,btm,mitotic cell cycle (M4.7),-0.001219,250
+day1,btm,PLK1 signaling events (M4.2),0.002697,156
+day1,btm,"myeloid, dendritic cell activation via NFkB (I) (M43.0)",-0.001035,272
+day1,btm,TBA (M121),-0.001546,235
+day1,btm,TBA (M214),-0.007914,3
+day1,btm,chaperonin mediated protein folding (II) (M204.1),-0.0007957,282
+day1,btm,extracellular matrix (III) (M2.2),-0.002456,175
+day1,btm,mitochondrial cluster (M235),-0.001791,219
+day1,btm,enriched in myeloid cells and monocytes (M81),-0.004977,46
+day1,btm,TBA (M114.0),-0.005911,27
+day1,btm,platelet activation (III) (M42),0.001275,246
+day1,btm,KLF12 targets network (M32.3),0.003517,114
+day1,btm,TBA (M136),0.003179,127
+day1,btm,inflammatory response (M33),-0.001455,242
+day1,btm,platelet activation and degranulation (M85),0.0003077,306
+day1,btm,TBA (M244),-0.004106,82
+day1,btm,lymphocyte generic cluster (M60),0.0001828,312
+day1,btm,Hox cluster III (M17.2),-0.0001692,314
+day1,btm,targets of FOSL1/2 (M0),-0.001764,221
+day1,btm,leukocyte differentiation (M160),0.002176,191
+day1,btm,innate antiviral response (M150),-0.0004457,302
+day1,btm,"IL2, IL7, TCR network (M65)",0.003692,103
+day1,btm,enriched in NK cells (III) (M157),-1.088e-05,331
+day1,btm,mitotic cell cycle - DNA replication (M4.4),-0.0008772,279
+day1,btm,enriched in hepatocyte nuclear factors (II) (M88.2),-0.001903,213
+day1,btm,interferon alpha response (II) (M158.1),-0.004677,60
+day1,btm,enriched in T cells (I) (M7.0),0.002436,177
+day1,btm,G protein mediated calcium signaling (M159),-0.00398,90
+day1,btm,"CCR1, 7 and cell signaling (M59)",-0.006024,23
+day1,btm,CD4 T cell surface signature Th1-stimulated (S6),-0.003086,132
+day1,btm,TBA (M236),-0.002168,194
+day1,btm,"Membrane, ER proteins (M134)",-0.003753,100
+day1,btm,integrin mediated leukocyte migration (M39),0.005041,42
+day1,btm,cytoskeleton/actin (SRF transcription targets) (M145.1),0.001823,217
+day1,btm,intracellular transport (M147),-0.004017,87
+day1,btm,cell junction (M162.1),-0.002686,157
+day1,btm,TBA (M66),-0.001128,263
+day1,btm,cell cycle and transcription (M4.0),-0.004653,62
+day1,btm,cell cell adhesion (M133.1),-0.001615,230
+day1,btm,signaling in T cells (II) (M35.1),0.0006122,293
+day1,btm,enriched in extracellular matrix & associated proteins (M202),0.002249,185
+day1,btm,translation initiation factor 3 complex (M245),0.004789,56
+day1,btm,TBA (M174),-0.003267,122
+day1,btm,amino acid metabolishm and transport (M154.0),0.0004702,300
+day1,btm,TBA (M41.1),-0.0002563,310
+day1,btm,enriched in NK cells (I) (M7.2),3.764e-05,328
+day1,btm,TBA (M166),0.0027,154
+day1,btm,T cell differentiation (Th2) (M19),0.001788,220
+day1,btm,enriched in monocytes (III) (M73),-0.003613,109
+day1,btm,CD28 costimulation (M12),0.0003534,304
+day1,btm,chemokines and receptors (M38),0.0005951,295
+day1,btm,complement and other receptors in DCs (M40),-0.00256,166
+day1,btm,TBA (M148),-0.006264,17
+day1,btm,TBA (M248),0.004838,52
+day1,btm,"metabolism in mitochondria, peroxisome (M187)",-0.001855,215
+day1,btm,enriched in B cells (I) (M47.0),-0.002742,149
+day1,btm,golgi membrane (II) (M237),-0.003575,112
+day1,btm,respiratory electron transport chain (mitochondrion) (M231),-0.001844,216
+day1,btm,TLR8-BAFF network (M25),-0.005717,31
+day1,btm,"nuclear pore, transport; mRNA splicing, processing (M143)",0.002131,197
+day1,hallmark,HALLMARK_ADIPOGENESIS,0.3155,10
+day1,hallmark,HALLMARK_ALLOGRAFT_REJECTION,-0.1284,28
+day1,hallmark,HALLMARK_ANDROGEN_RESPONSE,-0.651,2
+day1,hallmark,HALLMARK_ANGIOGENESIS,-0.2109,18
+day1,hallmark,HALLMARK_APICAL_JUNCTION,-0.06127,43
+day1,hallmark,HALLMARK_APICAL_SURFACE,-0.2778,12
+day1,hallmark,HALLMARK_APOPTOSIS,0.3007,11
+day1,hallmark,HALLMARK_BILE_ACID_METABOLISM,-0.2472,14
+day1,hallmark,HALLMARK_CHOLESTEROL_HOMEOSTASIS,-0.03392,46
+day1,hallmark,HALLMARK_COAGULATION,0.04114,45
+day1,hallmark,HALLMARK_COMPLEMENT,-0.1465,26
+day1,hallmark,HALLMARK_DNA_REPAIR,0.3363,8
+day1,hallmark,HALLMARK_E2F_TARGETS,-0.02951,47
+day1,hallmark,HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION,-0.2104,19
+day1,hallmark,HALLMARK_ESTROGEN_RESPONSE_EARLY,-0.1048,34
+day1,hallmark,HALLMARK_ESTROGEN_RESPONSE_LATE,-0.3874,6
+day1,hallmark,HALLMARK_FATTY_ACID_METABOLISM,-0.1031,35
+day1,hallmark,HALLMARK_G2M_CHECKPOINT,-0.2432,15
+day1,hallmark,HALLMARK_GLYCOLYSIS,0.1116,32
+day1,hallmark,HALLMARK_HEDGEHOG_SIGNALING,-0.1703,25
+day1,hallmark,HALLMARK_HEME_METABOLISM,-0.0216,48
+day1,hallmark,HALLMARK_HYPOXIA,-0.1274,29
+day1,hallmark,HALLMARK_IL2_STAT5_SIGNALING,0.06127,44
+day1,hallmark,HALLMARK_IL6_JAK_STAT3_SIGNALING,-0.174,24
+day1,hallmark,HALLMARK_INFLAMMATORY_RESPONSE,-0.1258,30
+day1,hallmark,HALLMARK_INTERFERON_ALPHA_RESPONSE,0.335,9
+day1,hallmark,HALLMARK_INTERFERON_GAMMA_RESPONSE,0.2014,20
+day1,hallmark,HALLMARK_KRAS_SIGNALING_DN,-0.1121,31
+day1,hallmark,HALLMARK_KRAS_SIGNALING_UP,-0.2424,16
+day1,hallmark,HALLMARK_MITOTIC_SPINDLE,-0.2661,13
+day1,hallmark,HALLMARK_MTORC1_SIGNALING,-0.1899,22
+day1,hallmark,HALLMARK_MYC_TARGETS_V1,-0.1069,33
+day1,hallmark,HALLMARK_MYC_TARGETS_V2,0.43,5
+day1,hallmark,HALLMARK_MYOGENESIS,-0.3486,7
+day1,hallmark,HALLMARK_NOTCH_SIGNALING,-0.005438,50
+day1,hallmark,HALLMARK_OXIDATIVE_PHOSPHORYLATION,0.08588,39
+day1,hallmark,HALLMARK_P53_PATHWAY,0.2137,17
+day1,hallmark,HALLMARK_PANCREAS_BETA_CELLS,-0.0935,38
+day1,hallmark,HALLMARK_PEROXISOME,-0.1988,21
+day1,hallmark,HALLMARK_PI3K_AKT_MTOR_SIGNALING,0.07851,41
+day1,hallmark,HALLMARK_PROTEIN_SECRETION,-0.4829,3
+day1,hallmark,HALLMARK_REACTIVE_OXYGEN_SPECIES_PATHWAY,0.1886,23
+day1,hallmark,HALLMARK_SPERMATOGENESIS,0.09985,36
+day1,hallmark,HALLMARK_TGF_BETA_SIGNALING,0.7888,1
+day1,hallmark,HALLMARK_TNFA_SIGNALING_VIA_NFKB,-0.006416,49
+day1,hallmark,HALLMARK_UNFOLDED_PROTEIN_RESPONSE,-0.09718,37
+day1,hallmark,HALLMARK_UV_RESPONSE_DN,0.4638,4
+day1,hallmark,HALLMARK_UV_RESPONSE_UP,-0.1309,27
+day1,hallmark,HALLMARK_WNT_BETA_CATENIN_SIGNALING,-0.08246,40
+day1,hallmark,HALLMARK_XENOBIOTIC_METABOLISM,-0.06225,42
+day3,btm,enriched for promoter motif NATCACGTGAY (putative SREBF1 targets) (M178),-0.00344,33
+day3,btm,"plasma membrane, cell junction (M162.0)",-0.00146,178
+day3,btm,G protein coupled receptors cluster (M155),0.001846,138
+day3,btm,TBA (source: B cells) (M152.0),-0.001024,226
+day3,btm,"growth factor induced, enriched in nuclear receptor subfamily 4 (M94)",9.956e-05,322
+day3,btm,glycerophospholipid metabolism (M114.1),0.0006967,261
+day3,btm,transcription regulation in cell development (M49),0.0006099,268
+day3,btm,Activated (LPS) dendritic cell surface signature (S11),0.001951,129
+day3,btm,regulation of antigen presentation and immune response (M5.0),0.0001424,317
+day3,btm,TBA (source: B cells) (M217),-0.003862,20
+day3,btm,"extracellular matrix, complement (M140)",-0.004493,9
+day3,btm,TBA (M180),0.002832,55
+day3,btm,enriched in neutrophils (II) (M163),0.001227,206
+day3,btm,TBA (M72.0),0.0009674,231
+day3,btm,RIG-1 like receptor signaling (M68),0.001736,148
+day3,btm,"cell movement, Adhesion & Platelet activation (M30)",0.0001797,311
+day3,btm,enriched in monocytes (surface) (M118.1),0.001327,192
+day3,btm,enriched in dendritic cells (M168),0.0008571,241
+day3,btm,enriched in DNA interacting proteins (M182),0.0009229,236
+day3,btm,TBA (M193),-0.003443,32
+day3,btm,"cell cycle, mitotic phase (M230)",-0.000942,233
+day3,btm,T cell surface signature (S0),-0.003165,46
+day3,btm,"proinflammatory dendritic cell, myeloid cell response (M86.1)",0.0001671,313
+day3,btm,TBA (M70.0),-0.0006283,266
+day3,btm,"cell cycle, ATP binding (M144)",-0.0012,209
+day3,btm,T cell activation (I) (M7.1),-0.002383,92
+day3,btm,TBA (M105),-0.001301,196
+day3,btm,Naive B cell surface signature (S8),-0.00228,100
+day3,btm,TBA (M102),-0.000738,256
+day3,btm,T cell activation and signaling (M5.1),-0.002318,97
+day3,btm,enriched in monocytes (I) (M4.15),-0.004613,8
+day3,btm,interferon alpha response (I) (M158.0),-0.002887,52
+day3,btm,enriched in antigen presentation (I) (M71),0.0008446,242
+day3,btm,"myeloid cell cytokines, metallopeptidases and laminins (M78)",-0.002078,115
+day3,btm,putative targets of PAX3 (M89.1),-0.0002744,303
+day3,btm,TBA (M161),-0.004058,16
+day3,btm,TBA (M120),-0.0009994,229
+day3,btm,"transcription elongation, RNA polymerase II (M234)",-0.001469,174
+day3,btm,NK cell surface signature (S1),0.001414,183
+day3,btm,enriched in hepatocyte nuclear factors (I) (M88.1),-0.0007686,252
+day3,btm,TBA (M137),-0.0002587,305
+day3,btm,TBA (M104),0.001377,186
+day3,btm,AP-1 transcription factor network (M20),-0.001336,191
+day3,btm,"RA, WNT, CSF receptors network (monocyte) (M23)",0.001084,221
+day3,btm,mitotic cell cycle in stimulated CD4 T cells (M4.9),0.00207,116
+day3,btm,BCR signaling (M54),0.003159,47
+day3,btm,"T & B cell development, activation (M62.0)",-0.003085,48
+day3,btm,viral sensing & immunity; IRF2 targets network (I) (M111.0),0.002195,105
+day3,btm,"MAPK, RAS signaling (M100)",0.002748,67
+day3,btm,enriched in NK cells (II) (M61.0),0.0005187,283
+day3,btm,antigen presentation (lipids and proteins) (M28),0.0002513,306
+day3,btm,type I interferon response (M127),0.001843,139
+day3,btm,TBA (M242),-0.001169,213
+day3,btm,transcriptional targets of glucocorticoid receptor (M74),0.001086,220
+day3,btm,TBA (M229),-0.002745,68
+day3,btm,CORO1A-DEF6 network (I) (M32.2),0.001675,155
+day3,btm,cell cycle (I) (M4.1),0.001059,222
+day3,btm,enriched in B cells (III) (M47.2),-0.0003247,300
+day3,btm,cell development (M175),0.001967,128
+day3,btm,T cell differentiation via ITK and PKC (M18),-0.002493,82
+day3,btm,TBA (M32.7),0.0003932,292
+day3,btm,inflammasome receptors and signaling (M53),0.002544,79
+day3,btm,Rho GTPase cycle (M4.14),0.001293,200
+day3,btm,enriched in B cells (II) (M47.1),-0.0006958,262
+day3,btm,TBA (M205),0.0001629,315
+day3,btm,TBA (M197),-0.001673,156
+day3,btm,Memory B cell surface signature (S9),-0.00377,22
+day3,btm,transmembrane and ion transporters (II) (M224),-0.0007413,255
+day3,btm,cytoskeleton/actin (SRF transcription targets) (M145.0),-0.0013,197
+day3,btm,TBA (M99),0.0007086,260
+day3,btm,platelet activation - actin binding (M196),-0.0005284,281
+day3,btm,cell cycle (III) (M103),0.001655,157
+day3,btm,platelet activation & blood coagulation (M199),-0.00191,133
+day3,btm,spliceosome (M250),-0.001255,204
+day3,btm,TBA (M177.1),0.00418,10
+day3,btm,"signal transduction, plasma membrane (M82)",4.557e-05,327
+day3,btm,TBA (M90),0.003367,38
+day3,btm,TBA (M108),0.0004154,288
+day3,btm,respiratory electron transport chain (mitochondrion) (M216),-0.002436,87
+day3,btm,TBA (M41.0),-0.000411,289
+day3,btm,double positive thymocytes (M126),-0.002137,112
+day3,btm,suppression of MAPK signaling (M56),0.002296,98
+day3,btm,"T cell surface, activation (M36)",-0.001601,164
+day3,btm,enriched in neutrophils (I) (M37.1),2.298e-05,328
+day3,btm,enriched in G-protein coupled receptors (M130),-0.0004049,290
+day3,btm,enriched in plasma membrane proteins (I) (M135.0),-0.004158,11
+day3,btm,TBA (M184.1),-0.002291,99
+day3,btm,enriched in calcium signaling proteins (M239),0.0003599,297
+day3,btm,Hox cluster I (M17.0),-0.00271,69
+day3,btm,TBA (M188),-0.003506,27
+day3,btm,Hox cluster V (M96),0.0007633,254
+day3,btm,TBA (M208),-0.002451,85
+day3,btm,mitosis (TF motif CCAATNNSNNNGCG) (M169),0.002626,76
+day3,btm,integrins and cell adhesion (M84),0.003559,26
+day3,btm,formyl peptide receptor mediated neutrophil response (M11.2),0.002417,91
+day3,btm,translation initiation (M227),0.002007,125
+day3,btm,E2F transcription factor network (M8),0.001494,171
+day3,btm,TBA (M183),-0.002095,114
+day3,btm,mismatch repair (I) (M22.0),0.001833,141
+day3,btm,TBA (M201),-0.002583,78
+day3,btm,T cell activation (II) (M7.3),-0.002678,73
+day3,btm,lysosomal/endosomal proteins (M139),0.002799,63
+day3,btm,cell adhesion (M51),0.0009285,234
+day3,btm,chromosome Y linked (M240),0.003263,40
+day3,btm,enriched in activated dendritic cells (II) (M165),0.001364,188
+day3,btm,T cell activation (III) (M7.4),-0.002184,107
+day3,btm,activated dendritic cells (M67),0.001604,163
+day3,btm,purine nucleotide biosynthesis (M212),-5.715e-05,326
+day3,btm,transmembrane transport (II) (M191),-0.0003829,294
+day3,btm,nucleotide metabolism (M181),0.002424,90
+day3,btm,TBA (M26.0),0.002812,60
+day3,btm,complement activation (II) (M112.1),0.0004738,286
+day3,btm,TBA (M190),0.0008931,238
+day3,btm,C-MYC transcriptional network (M4.12),0.002607,77
+day3,btm,cell adhesion (GO) (M117),-0.001636,160
+day3,btm,leukocyte migration (M88.0),0.001229,205
+day3,btm,mismatch repair (II) (M22.1),0.001861,135
+day3,btm,extracellular matrix (I) (M2.0),0.001649,158
+day3,btm,TBA (M151),0.002696,70
+day3,btm,cell division (stimulated CD4+ T cells) (M46),0.0007685,253
+day3,btm,heme biosynthesis (I) (M171),-0.002681,72
+day3,btm,"immuregulation - monocytes, T and B cells (M57)",-0.00277,65
+day3,btm,DC surface signature (S5),0.002024,123
+day3,btm,E2F1 targets (Q3) (M10.0),0.001126,217
+day3,btm,putative targets of PAX3 (M89.0),-0.0001021,321
+day3,btm,TBA (M41.3),0.004058,15
+day3,btm,TBA (M176),0.002042,120
+day3,btm,enriched in cell cycle (M167),-0.003184,44
+day3,btm,TBA (M116),0.00376,23
+day3,btm,Plasma cell surface signature (S3),-0.001117,218
+day3,btm,signaling in T cells (I) (M35.0),-0.0008237,244
+day3,btm,TBA (M128),-0.002884,53
+day3,btm,viral sensing & immunity; IRF2 targets network (II) (M111.1),0.001849,136
+day3,btm,enriched for unknown TF motif CTCNANGTGNY (M62.1),-0.002824,58
+day3,btm,TBA (M211),-0.001467,175
+day3,btm,axon guidance (M110),0.001296,198
+day3,btm,"cell activation (IL15, IL23, TNF) (M24)",-0.002228,102
+day3,btm,CORO1A-DEF6 network (II) (M32.4),0.002067,117
+day3,btm,TBA (M48),0.002212,104
+day3,btm,TBA (M93),0.0007856,249
+day3,btm,platelet activation (II) (M32.1),0.002489,83
+day3,btm,TLR and inflammatory signaling (M16),0.001443,180
+day3,btm,enriched in monocytes (II) (M11.0),0.00243,88
+day3,btm,B cell development/activation (M58),0.0004861,285
+day3,btm,TBA (M243),-0.0003067,301
+day3,btm,TBA (M194),0.001365,187
+day3,btm,B cell surface signature (S2),-0.003473,30
+day3,btm,TBA (M141),0.0002133,308
+day3,btm,transmembrane and ion transporters (I) (M142),0.0002088,309
+day3,btm,cell division (M37.3),0.0008982,237
+day3,btm,T cell activation (IV) (M52),-0.004053,17
+day3,btm,phosphatidylinositol signaling system (M101),0.001197,210
+day3,btm,chemokine cluster (I) (M27.0),0.0005308,279
+day3,btm,TBA (M218),0.002849,54
+day3,btm,nuclear pore complex (M106.0),-0.0005848,273
+day3,btm,TBA (M32.6),0.00116,214
+day3,btm,TBA (M186),-0.0005298,280
+day3,btm,respiratory electron transport chain (mitochondrion) (M219),-0.001698,154
+day3,btm,enriched in activated dendritic cells (I) (M119),-0.0002151,307
+day3,btm,T cell differentiation (M14),-0.002758,66
+day3,btm,Wnt signaling pathway (M206),0.00155,167
+day3,btm,T cell signaling and costimulation (M44),-0.002425,89
+day3,btm,extracellular matrix (II) (M2.1),0.002171,110
+day3,btm,cytokines - recepters cluster (M115),0.0002624,304
+day3,btm,DNA repair (M76),0.0006186,267
+day3,btm,TBA (M233),-0.003429,34
+day3,btm,proteasome (M226),0.001053,223
+day3,btm,enriched in plasma membrane proteins (II) (M135.1),-0.002438,86
+day3,btm,TBA (M177.0),0.004096,13
+day3,btm,cell division in stimulated CD4 T cells (M4.6),-0.0001362,318
+day3,btm,cell cycle and growth arrest (M31),0.0001657,314
+day3,btm,heme biosynthesis (II) (M222),0.001836,140
+day3,btm,enriched in antigen presentation (II) (M95.0),0.003907,19
+day3,btm,TBA (source: memory B cells) (M152.2),-0.004069,14
+day3,btm,"muscle contraction, SRF targets (M195)",-0.000111,319
+day3,btm,regulation of localization (GO) (M63),0.002684,71
+day3,btm,"collagen, TGFB family et al (M77)",-0.0001949,310
+day3,btm,TBA (M184.0),0.002898,50
+day3,btm,regulation of signal transduction (M3),0.001294,199
+day3,btm,Hox cluster VI (M107),-0.002824,59
+day3,btm,antiviral IFN signature (M75),0.001993,126
+day3,btm,nuclear pore complex (mitosis) (M106.1),1.63e-05,331
+day3,btm,cell division - E2F transcription network (M4.8),0.004895,5
+day3,btm,Hox cluster II (M17.1),0.0006035,270
+day3,btm,ATF targets network (M41.4),0.0005683,275
+day3,btm,TBA (M80),-0.001599,165
+day3,btm,platelet activation (I) (M32.0),0.002632,75
+day3,btm,CD1 and other DC receptors (M50),0.001518,170
+day3,btm,B cell development (M9),7.106e-05,324
+day3,btm,Monocyte surface signature (S4),0.001764,145
+day3,btm,TBA (M198),0.001925,131
+day3,btm,enriched for TF motif TTCNRGNNNNTTC (M172),0.0007097,259
+day3,btm,immune activation - generic cluster (M37.0),0.001308,195
+day3,btm,CD4 T cell surface signature Th2-stimulated (S7),-0.0005502,277
+day3,btm,"receptors, cell migration (M109)",0.001808,143
+day3,btm,"plasma cells & B cells, immunoglobulins (M156.0)",0.0003636,295
+day3,btm,integrin cell surface interactions (II) (M1.1),0.001623,161
+day3,btm,TBA (M72.2),-0.0003618,296
+day3,btm,innate activation by cytosolic DNA sensing (M13),0.00336,39
+day3,btm,"adhesion and migration, chemotaxis (M91)",0.0006905,263
+day3,btm,enriched for TF motif TNCATNTCCYR (M232),0.002779,64
+day3,btm,enriched in B cells (V) (M47.4),-0.00119,212
+day3,btm,TBA (M26.1),0.00218,108
+day3,btm,enriched in monocytes (IV) (M118.0),0.001442,181
+day3,btm,TBA (M32.5),0.001409,184
+day3,btm,TBA (M207),-6.337e-05,325
+day3,btm,TBA (M185),0.0005918,272
+day3,btm,cell junction (GO) (M4.13),-0.001019,227
+day3,btm,cytoskeletal remodeling (M32.8),0.0007986,247
+day3,btm,chemokines and inflammatory molecules in myeloid cells (M86.0),0.001287,201
+day3,btm,transmembrane transport (SLC cluster) (M154.1),0.001473,173
+day3,btm,enriched in NK cells (receptor activation) (M61.2),-0.001128,216
+day3,btm,"cell adhesion, membrane (M133.0)",-0.001712,152
+day3,btm,enriched in B cells (IV) (M47.3),-8.261e-05,323
+day3,btm,TBA (M220),0.002362,94
+day3,btm,inositol phosphate metabolism (M129),-0.0005372,278
+day3,btm,xenobiotic metabolism (M164),0.003196,43
+day3,btm,TBA (source: naive B cells) (M152.1),-0.001131,215
+day3,btm,extracellular region cluster (GO) (M189),-0.0003512,299
+day3,btm,TBA (M41.2),-0.001931,130
+day3,btm,TBA (M79),0.002174,109
+day3,btm,small GTPase mediated signal transduction (M215),0.001191,211
+day3,btm,enriched in activated dendritic cells/monocytes (M64),0.00126,203
+day3,btm,E2F1 targets (Q4) (M10.1),0.004829,6
+day3,btm,cytoskeletal remodeling (enriched for SRF targets) (M34),-0.002186,106
+day3,btm,enriched in antigen presentation (III) (M95.1),0.003956,18
+day3,btm,enriched in B cell differentiation (M123),-0.0007724,250
+day3,btm,chaperonin mediated protein folding (I) (M204.0),-0.00173,149
+day3,btm,TBA (M125),0.0007278,257
+day3,btm,recruitment of neutrophils (M132),0.0004981,284
+day3,btm,TBA (M170),-0.002036,121
+day3,btm,TBA (M131),-0.003478,29
+day3,btm,transmembrane transport (I) (M87),0.0004039,291
+day3,btm,chemokine cluster (II) (M27.1),0.0006618,264
+day3,btm,erythrocyte differentiation (M173),-0.005088,2
+day3,btm,TBA (M149),0.0003569,298
+day3,btm,TBA (M55),0.001883,134
+day3,btm,golgi membrane (I) (M113),0.0008402,243
+day3,btm,leukocyte activation and migration (M45),0.001052,224
+day3,btm,cell cycle (II) (M4.10),-0.001388,185
+day3,btm,Ran mediated mitosis (M15),0.0007704,251
+day3,btm,mitotic cell cycle in stimulated CD4 T cells (M4.11),0.003632,24
+day3,btm,"myeloid, dendritic cell activation via NFkB (II) (M43.1)",2.292e-05,329
+day3,btm,cell adhesion (lymphocyte homing) (M21),0.0008723,240
+day3,btm,integrin cell surface interactions (I) (M1.0),-0.000301,302
+day3,btm,enriched for TF motif PAX3 (M179),-0.001452,179
+day3,btm,TBA (M26.2),0.001519,169
+day3,btm,Hox cluster IV (M17.3),-0.002025,122
+day3,btm,endoplasmic reticulum (M37.2),0.002829,57
+day3,btm,blood coagulation (M11.1),0.002801,62
+day3,btm,mitotic cell cycle in stimulated CD4 T cells (M4.5),0.001431,182
+day3,btm,TBA (M203),-0.0009569,232
+day3,btm,TBA (M72.1),-0.000787,248
+day3,btm,enriched for SMAD2/3 signaling (M97),-0.001321,193
+day3,btm,complement activation (I) (M112.0),0.001703,153
+day3,btm,proinflammatory cytokines and chemokines (M29),0.0007098,258
+day3,btm,"regulation of transcription, transcription factors (M213)",-0.003167,45
+day3,btm,lysosome (M209),0.002358,95
+day3,btm,enriched in membrane proteins (M124),-0.001722,150
+day3,btm,"extracellular matrix, collagen (M210)",-0.00217,111
+day3,btm,TBA (M192),0.001847,137
+day3,btm,TBA (M70.1),-0.0001728,312
+day3,btm,Resting dendritic cell surface signature (S10),0.002357,96
+day3,btm,respiratory electron transport chain (mitochondrion) (M238),-0.002366,93
+day3,btm,TBA (M249),-0.005058,3
+day3,btm,TBA (M153),-0.001753,147
+day3,btm,enriched in B cells (VI) (M69),-0.001774,144
+day3,btm,myeloid cell enriched receptors and transporters (M4.3),0.002897,51
+day3,btm,mitotic cell division (M6),-0.002503,81
+day3,btm,enriched in T cells (II) (M223),-0.001319,194
+day3,btm,TBA (M98.0),0.001208,208
+day3,btm,mitotic cell cycle (M4.7),0.002226,103
+day3,btm,PLK1 signaling events (M4.2),-0.001359,189
+day3,btm,"myeloid, dendritic cell activation via NFkB (I) (M43.0)",-0.002131,113
+day3,btm,TBA (M121),0.0005923,271
+day3,btm,TBA (M214),0.003585,25
+day3,btm,chaperonin mediated protein folding (II) (M204.1),-0.0009274,235
+day3,btm,extracellular matrix (III) (M2.2),0.0009849,230
+day3,btm,mitochondrial cluster (M235),0.004667,7
+day3,btm,enriched in myeloid cells and monocytes (M81),-0.000104,320
+day3,btm,TBA (M114.0),-0.001274,202
+day3,btm,platelet activation (III) (M42),0.001463,177
+day3,btm,KLF12 targets network (M32.3),0.0032,42
+day3,btm,TBA (M136),0.0004591,287
+day3,btm,inflammatory response (M33),0.002659,74
+day3,btm,platelet activation and degranulation (M85),0.001648,159
+day3,btm,TBA (M244),-0.005029,4
+day3,btm,lymphocyte generic cluster (M60),0.0005577,276
+day3,btm,Hox cluster III (M17.2),0.0005807,274
+day3,btm,targets of FOSL1/2 (M0),-0.000875,239
+day3,btm,leukocyte differentiation (M160),-0.0008177,246
+day3,btm,innate antiviral response (M150),0.00176,146
+day3,btm,"IL2, IL7, TCR network (M65)",-0.002452,84
+day3,btm,enriched in NK cells (III) (M157),0.001107,219
+day3,btm,mitotic cell cycle - DNA replication (M4.4),-0.001918,132
+day3,btm,enriched in hepatocyte nuclear factors (II) (M88.2),0.001344,190
+day3,btm,interferon alpha response (II) (M158.1),-0.003444,31
+day3,btm,enriched in T cells (I) (M7.0),-0.00223,101
+day3,btm,G protein mediated calcium signaling (M159),0.0006533,265
+day3,btm,"CCR1, 7 and cell signaling (M59)",0.0008198,245
+day3,btm,CD4 T cell surface signature Th1-stimulated (S6),-0.001477,172
+day3,btm,TBA (M236),0.00283,56
+day3,btm,"Membrane, ER proteins (M134)",0.001611,162
+day3,btm,integrin mediated leukocyte migration (M39),0.0006097,269
+day3,btm,cytoskeleton/actin (SRF transcription targets) (M145.1),-0.002044,119
+day3,btm,intracellular transport (M147),0.0001584,316
+day3,btm,cell junction (M162.1),-0.005533,1
+day3,btm,TBA (M66),0.001464,176
+day3,btm,cell cycle and transcription (M4.0),0.00385,21
+day3,btm,cell cell adhesion (M133.1),-0.003389,35
+day3,btm,signaling in T cells (II) (M35.1),0.0005275,282
+day3,btm,enriched in extracellular matrix & associated proteins (M202),-0.001531,168
+day3,btm,translation initiation factor 3 complex (M245),-0.003478,28
+day3,btm,TBA (M174),-0.003228,41
+day3,btm,amino acid metabolishm and transport (M154.0),-0.004112,12
+day3,btm,TBA (M41.1),0.003373,37
+day3,btm,enriched in NK cells (I) (M7.2),0.0003916,293
+day3,btm,TBA (M166),-0.001833,142
+day3,btm,T cell differentiation (Th2) (M19),-0.003078,49
+day3,btm,enriched in monocytes (III) (M73),0.001721,151
+day3,btm,CD28 costimulation (M12),-0.002058,118
+day3,btm,chemokines and receptors (M38),-0.001008,228
+day3,btm,complement and other receptors in DCs (M40),0.003383,36
+day3,btm,TBA (M148),0.001969,127
+day3,btm,TBA (M248),-0.002536,80
+day3,btm,"metabolism in mitochondria, peroxisome (M187)",-0.00202,124
+day3,btm,enriched in B cells (I) (M47.0),-0.001045,225
+day3,btm,golgi membrane (II) (M237),0.001597,166
+day3,btm,respiratory electron transport chain (mitochondrion) (M231),0.002803,61
+day3,btm,TLR8-BAFF network (M25),0.001218,207
+day3,btm,"nuclear pore, transport; mRNA splicing, processing (M143)",-1.801e-05,330
+day3,hallmark,HALLMARK_ADIPOGENESIS,-0.01279,22
+day3,hallmark,HALLMARK_ALLOGRAFT_REJECTION,0.007782,33
+day3,hallmark,HALLMARK_ANDROGEN_RESPONSE,0.01009,30
+day3,hallmark,HALLMARK_ANGIOGENESIS,0.02383,9
+day3,hallmark,HALLMARK_APICAL_JUNCTION,0.001964,45
+day3,hallmark,HALLMARK_APICAL_SURFACE,-0.006517,37
+day3,hallmark,HALLMARK_APOPTOSIS,-0.02276,10
+day3,hallmark,HALLMARK_BILE_ACID_METABOLISM,0.02093,12
+day3,hallmark,HALLMARK_CHOLESTEROL_HOMEOSTASIS,0.02051,15
+day3,hallmark,HALLMARK_COAGULATION,0.01265,25
+day3,hallmark,HALLMARK_COMPLEMENT,0.03061,6
+day3,hallmark,HALLMARK_DNA_REPAIR,0.02068,14
+day3,hallmark,HALLMARK_E2F_TARGETS,-0.002988,43
+day3,hallmark,HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION,0.01276,23
+day3,hallmark,HALLMARK_ESTROGEN_RESPONSE_EARLY,-0.02874,8
+day3,hallmark,HALLMARK_ESTROGEN_RESPONSE_LATE,-0.007627,34
+day3,hallmark,HALLMARK_FATTY_ACID_METABOLISM,0.01879,16
+day3,hallmark,HALLMARK_G2M_CHECKPOINT,0.01513,18
+day3,hallmark,HALLMARK_GLYCOLYSIS,-0.0004149,50
+day3,hallmark,HALLMARK_HEDGEHOG_SIGNALING,0.003217,42
+day3,hallmark,HALLMARK_HEME_METABOLISM,-0.03292,4
+day3,hallmark,HALLMARK_HYPOXIA,-0.01202,27
+day3,hallmark,HALLMARK_IL2_STAT5_SIGNALING,0.007517,35
+day3,hallmark,HALLMARK_IL6_JAK_STAT3_SIGNALING,0.01283,21
+day3,hallmark,HALLMARK_INFLAMMATORY_RESPONSE,0.02231,11
+day3,hallmark,HALLMARK_INTERFERON_ALPHA_RESPONSE,0.01343,19
+day3,hallmark,HALLMARK_INTERFERON_GAMMA_RESPONSE,0.01267,24
+day3,hallmark,HALLMARK_KRAS_SIGNALING_DN,-0.0007002,48
+day3,hallmark,HALLMARK_KRAS_SIGNALING_UP,0.01285,20
+day3,hallmark,HALLMARK_MITOTIC_SPINDLE,-0.000669,49
+day3,hallmark,HALLMARK_MTORC1_SIGNALING,0.005083,38
+day3,hallmark,HALLMARK_MYC_TARGETS_V1,-0.007272,36
+day3,hallmark,HALLMARK_MYC_TARGETS_V2,-0.01163,28
+day3,hallmark,HALLMARK_MYOGENESIS,-0.01098,29
+day3,hallmark,HALLMARK_NOTCH_SIGNALING,0.01535,17
+day3,hallmark,HALLMARK_OXIDATIVE_PHOSPHORYLATION,0.001826,46
+day3,hallmark,HALLMARK_P53_PATHWAY,-0.03587,3
+day3,hallmark,HALLMARK_PANCREAS_BETA_CELLS,0.008878,31
+day3,hallmark,HALLMARK_PEROXISOME,0.07066,1
+day3,hallmark,HALLMARK_PI3K_AKT_MTOR_SIGNALING,-0.002872,44
+day3,hallmark,HALLMARK_PROTEIN_SECRETION,0.0208,13
+day3,hallmark,HALLMARK_REACTIVE_OXYGEN_SPECIES_PATHWAY,0.004163,39
+day3,hallmark,HALLMARK_SPERMATOGENESIS,0.008462,32
+day3,hallmark,HALLMARK_TGF_BETA_SIGNALING,0.00114,47
+day3,hallmark,HALLMARK_TNFA_SIGNALING_VIA_NFKB,0.003502,40
+day3,hallmark,HALLMARK_UNFOLDED_PROTEIN_RESPONSE,0.003358,41
+day3,hallmark,HALLMARK_UV_RESPONSE_DN,-0.02971,7
+day3,hallmark,HALLMARK_UV_RESPONSE_UP,-0.03201,5
+day3,hallmark,HALLMARK_WNT_BETA_CATENIN_SIGNALING,0.05241,2
+day3,hallmark,HALLMARK_XENOBIOTIC_METABOLISM,0.01204,26
+day7,btm,enriched for promoter motif NATCACGTGAY (putative SREBF1 targets) (M178),0.01437,109
+day7,btm,"plasma membrane, cell junction (M162.0)",0.0005867,318
+day7,btm,G protein coupled receptors cluster (M155),-0.03631,12
+day7,btm,TBA (source: B cells) (M152.0),-0.03915,9
+day7,btm,"growth factor induced, enriched in nuclear receptor subfamily 4 (M94)",0.005271,236
+day7,btm,glycerophospholipid metabolism (M114.1),-0.01927,80
+day7,btm,transcription regulation in cell development (M49),0.005303,235
+day7,btm,Activated (LPS) dendritic cell surface signature (S11),0.01198,138
+day7,btm,regulation of antigen presentation and immune response (M5.0),0.001011,312
+day7,btm,TBA (source: B cells) (M217),-0.01242,133
+day7,btm,"extracellular matrix, complement (M140)",0.02812,31
+day7,btm,TBA (M180),-0.007664,192
+day7,btm,enriched in neutrophils (II) (M163),0.004505,249
+day7,btm,TBA (M72.0),-0.002124,284
+day7,btm,RIG-1 like receptor signaling (M68),0.008857,172
+day7,btm,"cell movement, Adhesion & Platelet activation (M30)",-0.004885,242
+day7,btm,enriched in monocytes (surface) (M118.1),-0.01255,132
+day7,btm,enriched in dendritic cells (M168),-0.01259,129
+day7,btm,enriched in DNA interacting proteins (M182),-0.004967,240
+day7,btm,TBA (M193),0.008232,184
+day7,btm,"cell cycle, mitotic phase (M230)",0.007046,208
+day7,btm,T cell surface signature (S0),0.001793,291
+day7,btm,"proinflammatory dendritic cell, myeloid cell response (M86.1)",0.004862,244
+day7,btm,TBA (M70.0),-0.006596,216
+day7,btm,"cell cycle, ATP binding (M144)",-0.005343,234
+day7,btm,T cell activation (I) (M7.1),0.00692,210
+day7,btm,TBA (M105),0.01704,92
+day7,btm,Naive B cell surface signature (S8),0.01958,77
+day7,btm,TBA (M102),0.02282,54
+day7,btm,T cell activation and signaling (M5.1),0.003277,260
+day7,btm,enriched in monocytes (I) (M4.15),0.008174,186
+day7,btm,interferon alpha response (I) (M158.0),-0.02601,41
+day7,btm,enriched in antigen presentation (I) (M71),0.01177,142
+day7,btm,"myeloid cell cytokines, metallopeptidases and laminins (M78)",-0.007798,190
+day7,btm,putative targets of PAX3 (M89.1),-0.00112,308
+day7,btm,TBA (M161),0.01232,134
+day7,btm,TBA (M120),0.01,158
+day7,btm,"transcription elongation, RNA polymerase II (M234)",0.0001175,327
+day7,btm,NK cell surface signature (S1),-0.02368,53
+day7,btm,enriched in hepatocyte nuclear factors (I) (M88.1),0.009502,167
+day7,btm,TBA (M137),0.01139,147
+day7,btm,TBA (M104),-0.02699,37
+day7,btm,AP-1 transcription factor network (M20),0.008248,183
+day7,btm,"RA, WNT, CSF receptors network (monocyte) (M23)",0.01257,130
+day7,btm,mitotic cell cycle in stimulated CD4 T cells (M4.9),0.004071,255
+day7,btm,BCR signaling (M54),-0.01442,108
+day7,btm,"T & B cell development, activation (M62.0)",-0.01604,103
+day7,btm,viral sensing & immunity; IRF2 targets network (I) (M111.0),-0.01663,100
+day7,btm,"MAPK, RAS signaling (M100)",0.003953,257
+day7,btm,enriched in NK cells (II) (M61.0),-0.008711,175
+day7,btm,antigen presentation (lipids and proteins) (M28),-0.006346,218
+day7,btm,type I interferon response (M127),-0.01971,74
+day7,btm,TBA (M242),0.01261,128
+day7,btm,transcriptional targets of glucocorticoid receptor (M74),-0.001236,305
+day7,btm,TBA (M229),0.002998,268
+day7,btm,CORO1A-DEF6 network (I) (M32.2),0.01651,102
+day7,btm,cell cycle (I) (M4.1),0.003183,263
+day7,btm,enriched in B cells (III) (M47.2),0.02473,48
+day7,btm,cell development (M175),0.001215,306
+day7,btm,T cell differentiation via ITK and PKC (M18),0.01496,107
+day7,btm,TBA (M32.7),0.009683,164
+day7,btm,inflammasome receptors and signaling (M53),-0.02256,55
+day7,btm,Rho GTPase cycle (M4.14),-0.0008204,315
+day7,btm,enriched in B cells (II) (M47.1),0.02586,42
+day7,btm,TBA (M205),-0.004472,250
+day7,btm,TBA (M197),-0.01195,139
+day7,btm,Memory B cell surface signature (S9),0.005133,238
+day7,btm,transmembrane and ion transporters (II) (M224),0.01964,75
+day7,btm,cytoskeleton/actin (SRF transcription targets) (M145.0),-0.01905,81
+day7,btm,TBA (M99),0.0408,8
+day7,btm,platelet activation - actin binding (M196),-0.007575,195
+day7,btm,cell cycle (III) (M103),0.006671,212
+day7,btm,platelet activation & blood coagulation (M199),-0.01016,155
+day7,btm,spliceosome (M250),0.01324,124
+day7,btm,TBA (M177.1),-0.01029,154
+day7,btm,"signal transduction, plasma membrane (M82)",0.02538,43
+day7,btm,TBA (M90),0.008781,174
+day7,btm,TBA (M108),-0.02425,51
+day7,btm,respiratory electron transport chain (mitochondrion) (M216),0.0133,123
+day7,btm,TBA (M41.0),-0.04573,3
+day7,btm,double positive thymocytes (M126),0.001367,304
+day7,btm,suppression of MAPK signaling (M56),-0.009609,165
+day7,btm,"T cell surface, activation (M36)",-0.01797,90
+day7,btm,enriched in neutrophils (I) (M37.1),0.005662,227
+day7,btm,enriched in G-protein coupled receptors (M130),-0.01204,137
+day7,btm,enriched in plasma membrane proteins (I) (M135.0),0.009874,162
+day7,btm,TBA (M184.1),-0.007503,198
+day7,btm,enriched in calcium signaling proteins (M239),0.0363,13
+day7,btm,Hox cluster I (M17.0),-0.01899,83
+day7,btm,TBA (M188),0.01701,93
+day7,btm,Hox cluster V (M96),-0.01279,126
+day7,btm,TBA (M208),-0.003127,265
+day7,btm,mitosis (TF motif CCAATNNSNNNGCG) (M169),-0.02484,47
+day7,btm,integrins and cell adhesion (M84),-0.02225,56
+day7,btm,formyl peptide receptor mediated neutrophil response (M11.2),-0.01047,152
+day7,btm,translation initiation (M227),-0.02823,29
+day7,btm,E2F transcription factor network (M8),-0.004108,253
+day7,btm,TBA (M183),0.007134,207
+day7,btm,mismatch repair (I) (M22.0),-0.001707,294
+day7,btm,TBA (M201),0.0282,30
+day7,btm,T cell activation (II) (M7.3),-0.00286,272
+day7,btm,lysosomal/endosomal proteins (M139),-0.003456,259
+day7,btm,cell adhesion (M51),0.0115,145
+day7,btm,chromosome Y linked (M240),-0.02163,62
+day7,btm,enriched in activated dendritic cells (II) (M165),-0.01705,91
+day7,btm,T cell activation (III) (M7.4),0.01862,87
+day7,btm,activated dendritic cells (M67),-0.01567,105
+day7,btm,purine nucleotide biosynthesis (M212),0.02859,28
+day7,btm,transmembrane transport (II) (M191),0.02507,44
+day7,btm,nucleotide metabolism (M181),0.01694,96
+day7,btm,TBA (M26.0),-0.02795,33
+day7,btm,complement activation (II) (M112.1),-0.0244,50
+day7,btm,TBA (M190),-0.01401,113
+day7,btm,C-MYC transcriptional network (M4.12),-0.002839,273
+day7,btm,cell adhesion (GO) (M117),0.01144,146
+day7,btm,leukocyte migration (M88.0),0.001417,299
+day7,btm,mismatch repair (II) (M22.1),-0.009932,160
+day7,btm,extracellular matrix (I) (M2.0),0.0188,85
+day7,btm,TBA (M151),-0.02491,45
+day7,btm,cell division (stimulated CD4+ T cells) (M46),0.01087,149
+day7,btm,heme biosynthesis (I) (M171),0.003037,267
+day7,btm,"immuregulation - monocytes, T and B cells (M57)",0.01436,110
+day7,btm,DC surface signature (S5),-0.01162,144
+day7,btm,E2F1 targets (Q3) (M10.0),0.01367,118
+day7,btm,putative targets of PAX3 (M89.0),0.001394,301
+day7,btm,TBA (M41.3),-0.0311,23
+day7,btm,TBA (M176),0.03438,18
+day7,btm,enriched in cell cycle (M167),0.01379,116
+day7,btm,TBA (M116),0.02944,27
+day7,btm,Plasma cell surface signature (S3),0.0074,202
+day7,btm,signaling in T cells (I) (M35.0),-0.001049,309
+day7,btm,TBA (M128),0.001556,298
+day7,btm,viral sensing & immunity; IRF2 targets network (II) (M111.1),-0.02795,34
+day7,btm,enriched for unknown TF motif CTCNANGTGNY (M62.1),-0.009756,163
+day7,btm,TBA (M211),0.008451,178
+day7,btm,axon guidance (M110),-0.003954,256
+day7,btm,"cell activation (IL15, IL23, TNF) (M24)",-0.01806,89
+day7,btm,CORO1A-DEF6 network (II) (M32.4),0.001814,290
+day7,btm,TBA (M48),-0.005675,226
+day7,btm,TBA (M93),-0.01358,120
+day7,btm,platelet activation (II) (M32.1),-0.0001058,328
+day7,btm,TLR and inflammatory signaling (M16),0.0009147,313
+day7,btm,enriched in monocytes (II) (M11.0),-0.007563,196
+day7,btm,B cell development/activation (M58),-0.01418,111
+day7,btm,TBA (M243),0.002031,286
+day7,btm,TBA (M194),-0.01076,150
+day7,btm,B cell surface signature (S2),0.01958,76
+day7,btm,TBA (M141),0.02166,61
+day7,btm,transmembrane and ion transporters (I) (M142),0.01676,97
+day7,btm,cell division (M37.3),-0.002068,285
+day7,btm,T cell activation (IV) (M52),0.004072,254
+day7,btm,phosphatidylinositol signaling system (M101),-0.007795,191
+day7,btm,chemokine cluster (I) (M27.0),-0.006666,214
+day7,btm,TBA (M218),-0.006667,213
+day7,btm,nuclear pore complex (M106.0),0.008811,173
+day7,btm,TBA (M32.6),0.007973,189
+day7,btm,TBA (M186),-0.02173,60
+day7,btm,respiratory electron transport chain (mitochondrion) (M219),0.0099,161
+day7,btm,enriched in activated dendritic cells (I) (M119),-0.00699,209
+day7,btm,T cell differentiation (M14),0.009397,169
+day7,btm,Wnt signaling pathway (M206),0.04282,5
+day7,btm,T cell signaling and costimulation (M44),0.00806,188
+day7,btm,extracellular matrix (II) (M2.1),0.01949,78
+day7,btm,cytokines - recepters cluster (M115),0.01054,151
+day7,btm,DNA repair (M76),-0.002242,283
+day7,btm,TBA (M233),0.0127,127
+day7,btm,proteasome (M226),-0.03295,20
+day7,btm,enriched in plasma membrane proteins (II) (M135.1),0.02607,40
+day7,btm,TBA (M177.0),-0.01385,115
+day7,btm,cell division in stimulated CD4 T cells (M4.6),0.0002114,324
+day7,btm,cell cycle and growth arrest (M31),0.009516,166
+day7,btm,heme biosynthesis (II) (M222),-0.03824,11
+day7,btm,enriched in antigen presentation (II) (M95.0),-0.03214,22
+day7,btm,TBA (source: memory B cells) (M152.2),-0.02661,39
+day7,btm,"muscle contraction, SRF targets (M195)",-0.04081,7
+day7,btm,regulation of localization (GO) (M63),0.001012,311
+day7,btm,"collagen, TGFB family et al (M77)",-0.01365,119
+day7,btm,TBA (M184.0),0.002304,281
+day7,btm,regulation of signal transduction (M3),-0.002671,277
+day7,btm,Hox cluster VI (M107),-0.03491,16
+day7,btm,antiviral IFN signature (M75),-0.01012,157
+day7,btm,nuclear pore complex (mitosis) (M106.1),0.004417,252
+day7,btm,cell division - E2F transcription network (M4.8),0.0004995,319
+day7,btm,Hox cluster II (M17.1),-0.02485,46
+day7,btm,ATF targets network (M41.4),-0.002948,270
+day7,btm,TBA (M80),-0.02118,67
+day7,btm,platelet activation (I) (M32.0),-0.007482,199
+day7,btm,CD1 and other DC receptors (M50),-0.00168,295
+day7,btm,B cell development (M9),-0.006253,219
+day7,btm,Monocyte surface signature (S4),-0.009183,170
+day7,btm,TBA (M198),-0.00536,233
+day7,btm,enriched for TF motif TTCNRGNNNNTTC (M172),-0.00845,179
+day7,btm,immune activation - generic cluster (M37.0),0.001033,310
+day7,btm,CD4 T cell surface signature Th2-stimulated (S7),0.005501,231
+day7,btm,"receptors, cell migration (M109)",-0.02961,26
+day7,btm,"plasma cells & B cells, immunoglobulins (M156.0)",0.03019,24
+day7,btm,integrin cell surface interactions (II) (M1.1),0.0214,64
+day7,btm,TBA (M72.2),7.495e-05,329
+day7,btm,innate activation by cytosolic DNA sensing (M13),-0.00763,194
+day7,btm,"adhesion and migration, chemotaxis (M91)",-0.01171,143
+day7,btm,enriched for TF motif TNCATNTCCYR (M232),-0.009004,171
+day7,btm,enriched in B cells (V) (M47.4),0.01668,99
+day7,btm,TBA (M26.1),-0.02802,32
+day7,btm,enriched in monocytes (IV) (M118.0),0.001924,288
+day7,btm,TBA (M32.5),0.01395,114
+day7,btm,TBA (M207),0.01136,148
+day7,btm,TBA (M185),-0.00304,266
+day7,btm,cell junction (GO) (M4.13),0.005934,224
+day7,btm,cytoskeletal remodeling (M32.8),0.01185,141
+day7,btm,chemokines and inflammatory molecules in myeloid cells (M86.0),0.006647,215
+day7,btm,transmembrane transport (SLC cluster) (M154.1),0.04511,4
+day7,btm,enriched in NK cells (receptor activation) (M61.2),-0.001394,302
+day7,btm,"cell adhesion, membrane (M133.0)",-0.009427,168
+day7,btm,enriched in B cells (IV) (M47.3),0.01407,112
+day7,btm,TBA (M220),-0.008338,180
+day7,btm,inositol phosphate metabolism (M129),2.39e-05,330
+day7,btm,xenobiotic metabolism (M164),-0.02044,70
+day7,btm,TBA (source: naive B cells) (M152.1),-0.00817,187
+day7,btm,extracellular region cluster (GO) (M189),0.002387,278
+day7,btm,TBA (M41.2),-0.05142,2
+day7,btm,TBA (M79),0.01332,122
+day7,btm,small GTPase mediated signal transduction (M215),-0.007451,201
+day7,btm,enriched in activated dendritic cells/monocytes (M64),0.01548,106
+day7,btm,E2F1 targets (Q4) (M10.1),0.005851,225
+day7,btm,cytoskeletal remodeling (enriched for SRF targets) (M34),0.02186,58
+day7,btm,enriched in antigen presentation (III) (M95.1),-0.001725,293
+day7,btm,enriched in B cell differentiation (M123),-0.0004109,320
+day7,btm,chaperonin mediated protein folding (I) (M204.0),-0.002808,274
+day7,btm,TBA (M125),-0.03553,15
+day7,btm,recruitment of neutrophils (M132),-0.002802,275
+day7,btm,TBA (M170),0.04149,6
+day7,btm,TBA (M131),0.0001898,325
+day7,btm,transmembrane transport (I) (M87),-0.003135,264
+day7,btm,chemokine cluster (II) (M27.1),-0.0326,21
+day7,btm,erythrocyte differentiation (M173),0.005042,239
+day7,btm,TBA (M149),0.01882,84
+day7,btm,TBA (M55),0.005523,230
+day7,btm,golgi membrane (I) (M113),0.006745,211
+day7,btm,leukocyte activation and migration (M45),-0.02129,66
+day7,btm,cell cycle (II) (M4.10),0.004433,251
+day7,btm,Ran mediated mitosis (M15),-0.005385,232
+day7,btm,mitotic cell cycle in stimulated CD4 T cells (M4.11),-0.02423,52
+day7,btm,"myeloid, dendritic cell activation via NFkB (II) (M43.1)",0.019,82
+day7,btm,cell adhesion (lymphocyte homing) (M21),0.002903,271
+day7,btm,integrin cell surface interactions (I) (M1.0),-0.008299,182
+day7,btm,enriched for TF motif PAX3 (M179),-0.005629,229
+day7,btm,TBA (M26.2),-0.02002,73
+day7,btm,Hox cluster IV (M17.3),-0.02151,63
+day7,btm,endoplasmic reticulum (M37.2),-0.006199,220
+day7,btm,blood coagulation (M11.1),-0.005187,237
+day7,btm,mitotic cell cycle in stimulated CD4 T cells (M4.5),0.01371,117
+day7,btm,TBA (M203),-0.001663,296
+day7,btm,TBA (M72.1),-0.004517,248
+day7,btm,enriched for SMAD2/3 signaling (M97),0.03414,19
+day7,btm,complement activation (I) (M112.0),-0.02025,71
+day7,btm,proinflammatory cytokines and chemokines (M29),0.007453,200
+day7,btm,"regulation of transcription, transcription factors (M213)",0.01219,135
+day7,btm,lysosome (M209),-0.006061,221
+day7,btm,enriched in membrane proteins (M124),-0.004877,243
+day7,btm,"extracellular matrix, collagen (M210)",0.00228,282
+day7,btm,TBA (M192),0.00647,217
+day7,btm,TBA (M70.1),-0.02667,38
+day7,btm,Resting dendritic cell surface signature (S10),-0.01942,79
+day7,btm,respiratory electron transport chain (mitochondrion) (M238),0.009989,159
+day7,btm,TBA (M249),0.03446,17
+day7,btm,TBA (M153),0.001368,303
+day7,btm,enriched in B cells (VI) (M69),0.02174,59
+day7,btm,myeloid cell enriched receptors and transporters (M4.3),0.0003248,321
+day7,btm,mitotic cell division (M6),0.001752,292
+day7,btm,enriched in T cells (II) (M223),-0.007323,204
+day7,btm,TBA (M98.0),-0.03857,10
+day7,btm,mitotic cell cycle (M4.7),-0.02202,57
+day7,btm,PLK1 signaling events (M4.2),-0.003475,258
+day7,btm,"myeloid, dendritic cell activation via NFkB (I) (M43.0)",-0.008472,177
+day7,btm,TBA (M121),-0.007215,205
+day7,btm,TBA (M214),-0.008333,181
+day7,btm,chaperonin mediated protein folding (II) (M204.1),0.001408,300
+day7,btm,extracellular matrix (III) (M2.2),0.0008269,314
+day7,btm,mitochondrial cluster (M235),-0.007658,193
+day7,btm,enriched in myeloid cells and monocytes (M81),-0.002322,280
+day7,btm,TBA (M114.0),-0.004957,241
+day7,btm,platelet activation (III) (M42),-0.004657,246
+day7,btm,KLF12 targets network (M32.3),0.0006873,316
+day7,btm,TBA (M136),0.002738,276
+day7,btm,inflammatory response (M33),-0.01257,131
+day7,btm,platelet activation and degranulation (M85),-0.003201,262
+day7,btm,TBA (M244),0.0002596,322
+day7,btm,lymphocyte generic cluster (M60),-0.01354,121
+day7,btm,Hox cluster III (M17.2),-0.01674,98
+day7,btm,targets of FOSL1/2 (M0),0.02131,65
+day7,btm,leukocyte differentiation (M160),0.002962,269
+day7,btm,innate antiviral response (M150),-0.01874,86
+day7,btm,"IL2, IL7, TCR network (M65)",0.01694,95
+day7,btm,enriched in NK cells (III) (M157),-0.01195,140
+day7,btm,mitotic cell cycle - DNA replication (M4.4),0.007144,206
+day7,btm,enriched in hepatocyte nuclear factors (II) (M88.2),-0.00754,197
+day7,btm,interferon alpha response (II) (M158.1),-0.00235,279
+day7,btm,enriched in T cells (I) (M7.0),-0.001949,287
+day7,btm,G protein mediated calcium signaling (M159),-0.00566,228
+day7,btm,"CCR1, 7 and cell signaling (M59)",-0.02084,68
+day7,btm,CD4 T cell surface signature Th1-stimulated (S6),-0.02992,25
+day7,btm,TBA (M236),-0.008202,185
+day7,btm,"Membrane, ER proteins (M134)",-0.01698,94
+day7,btm,integrin mediated leukocyte migration (M39),0.008617,176
+day7,btm,cytoskeleton/actin (SRF transcription targets) (M145.1),-0.0002555,323
+day7,btm,intracellular transport (M147),-0.0001402,326
+day7,btm,cell junction (M162.1),-0.004845,245
+day7,btm,TBA (M66),-0.01655,101
+day7,btm,cell cycle and transcription (M4.0),-0.003222,261
+day7,btm,cell cell adhesion (M133.1),-0.02462,49
+day7,btm,signaling in T cells (II) (M35.1),0.001605,297
+day7,btm,enriched in extracellular matrix & associated proteins (M202),0.02708,36
+day7,btm,translation initiation factor 3 complex (M245),-2.571e-06,331
+day7,btm,TBA (M174),-0.001131,307
+day7,btm,amino acid metabolishm and transport (M154.0),-0.02775,35
+day7,btm,TBA (M41.1),-0.03567,14
+day7,btm,enriched in NK cells (I) (M7.2),-0.01206,136
+day7,btm,TBA (M166),-0.01015,156
+day7,btm,T cell differentiation (Th2) (M19),0.004611,247
+day7,btm,enriched in monocytes (III) (M73),-0.0129,125
+day7,btm,CD28 costimulation (M12),-0.02051,69
+day7,btm,chemokines and receptors (M38),0.01825,88
+day7,btm,complement and other receptors in DCs (M40),-0.007359,203
+day7,btm,TBA (M148),-0.006037,223
+day7,btm,TBA (M248),0.000611,317
+day7,btm,"metabolism in mitochondria, peroxisome (M187)",-0.05262,1
+day7,btm,enriched in B cells (I) (M47.0),0.02006,72
+day7,btm,golgi membrane (II) (M237),0.001846,289
+day7,btm,respiratory electron transport chain (mitochondrion) (M231),-0.006041,222
+day7,btm,TLR8-BAFF network (M25),-0.0103,153
+day7,btm,"nuclear pore, transport; mRNA splicing, processing (M143)",0.01588,104
+day7,hallmark,HALLMARK_ADIPOGENESIS,0.006604,40
+day7,hallmark,HALLMARK_ALLOGRAFT_REJECTION,-0.04581,3
+day7,hallmark,HALLMARK_ANDROGEN_RESPONSE,-0.001231,48
+day7,hallmark,HALLMARK_ANGIOGENESIS,-0.01643,29
+day7,hallmark,HALLMARK_APICAL_JUNCTION,0.003944,42
+day7,hallmark,HALLMARK_APICAL_SURFACE,-0.02974,17
+day7,hallmark,HALLMARK_APOPTOSIS,0.0006168,49
+day7,hallmark,HALLMARK_BILE_ACID_METABOLISM,-0.0487,1
+day7,hallmark,HALLMARK_CHOLESTEROL_HOMEOSTASIS,0.002651,46
+day7,hallmark,HALLMARK_COAGULATION,-0.02332,23
+day7,hallmark,HALLMARK_COMPLEMENT,-0.03546,10
+day7,hallmark,HALLMARK_DNA_REPAIR,-6.99e-05,50
+day7,hallmark,HALLMARK_E2F_TARGETS,0.02803,19
+day7,hallmark,HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION,0.01784,28
+day7,hallmark,HALLMARK_ESTROGEN_RESPONSE_EARLY,0.006323,41
+day7,hallmark,HALLMARK_ESTROGEN_RESPONSE_LATE,0.02003,24
+day7,hallmark,HALLMARK_FATTY_ACID_METABOLISM,-0.02984,16
+day7,hallmark,HALLMARK_G2M_CHECKPOINT,0.02625,21
+day7,hallmark,HALLMARK_GLYCOLYSIS,0.03037,15
+day7,hallmark,HALLMARK_HEDGEHOG_SIGNALING,-0.003337,43
+day7,hallmark,HALLMARK_HEME_METABOLISM,0.01552,30
+day7,hallmark,HALLMARK_HYPOXIA,0.02793,20
+day7,hallmark,HALLMARK_IL2_STAT5_SIGNALING,-0.03787,8
+day7,hallmark,HALLMARK_IL6_JAK_STAT3_SIGNALING,-0.03315,13
+day7,hallmark,HALLMARK_INFLAMMATORY_RESPONSE,-0.01332,32
+day7,hallmark,HALLMARK_INTERFERON_ALPHA_RESPONSE,-0.0479,2
+day7,hallmark,HALLMARK_INTERFERON_GAMMA_RESPONSE,-0.04369,5
+day7,hallmark,HALLMARK_KRAS_SIGNALING_DN,0.0179,27
+day7,hallmark,HALLMARK_KRAS_SIGNALING_UP,-0.01869,26
+day7,hallmark,HALLMARK_MITOTIC_SPINDLE,0.009411,35
+day7,hallmark,HALLMARK_MTORC1_SIGNALING,-0.002755,45
+day7,hallmark,HALLMARK_MYC_TARGETS_V1,0.02849,18
+day7,hallmark,HALLMARK_MYC_TARGETS_V2,0.03124,14
+day7,hallmark,HALLMARK_MYOGENESIS,-0.01547,31
+day7,hallmark,HALLMARK_NOTCH_SIGNALING,-0.0355,9
+day7,hallmark,HALLMARK_OXIDATIVE_PHOSPHORYLATION,0.003145,44
+day7,hallmark,HALLMARK_P53_PATHWAY,0.008514,38
+day7,hallmark,HALLMARK_PANCREAS_BETA_CELLS,0.03322,12
+day7,hallmark,HALLMARK_PEROXISOME,-0.04043,6
+day7,hallmark,HALLMARK_PI3K_AKT_MTOR_SIGNALING,0.01169,33
+day7,hallmark,HALLMARK_PROTEIN_SECRETION,-0.00866,37
+day7,hallmark,HALLMARK_REACTIVE_OXYGEN_SPECIES_PATHWAY,-0.00776,39
+day7,hallmark,HALLMARK_SPERMATOGENESIS,0.02479,22
+day7,hallmark,HALLMARK_TGF_BETA_SIGNALING,0.04444,4
+day7,hallmark,HALLMARK_TNFA_SIGNALING_VIA_NFKB,0.009402,36
+day7,hallmark,HALLMARK_UNFOLDED_PROTEIN_RESPONSE,0.01968,25
+day7,hallmark,HALLMARK_UV_RESPONSE_DN,0.0379,7
+day7,hallmark,HALLMARK_UV_RESPONSE_UP,0.01006,34
+day7,hallmark,HALLMARK_WNT_BETA_CATENIN_SIGNALING,-0.002356,47
+day7,hallmark,HALLMARK_XENOBIOTIC_METABOLISM,-0.03497,11

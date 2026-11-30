@@ -1,0 +1,8 @@
+cohort,platform,probes,probes_on_one_gene,genes,log2_taken
+flu_chi_2009,GPL6244,33297,19860,18827,False
+flu_emory_2008,GPL13158,54715,42348,20377,False
+flu_emory_2007,GPL570,54675,42323,20327,False
+flu_yale_2010,GPL10558,47231,31202,20679,False
+flu_yale_2011,GPL10558,44891,29060,19294,False
+yf_emory,GPL7567,20077,14315,14191,False
+mrna_bnt162b2,GPL15520,23640,23615,23614,True
