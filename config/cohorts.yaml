@@ -1,0 +1,198 @@
+# cohorts of the benchmark and the candidates that were left out
+# every accession was checked against GEO on 30 November 2026
+# scripts/02_prepare_cohorts.py counts the samples and subjects again and stops if GEO has changed
+#
+# the response label is the same idea in every cohort
+# a subject is a high responder (1) when the response value is strictly above the median of the cohort
+# subjects at the median or below are low responders (0)
+# titers reported as "<x" are set to half of x before any fold change is taken
+
+cohorts:
+
+  ################## influenza ##################
+  flu_chi_2009:
+    display: Influenza CHI 2009
+    vaccine_group: influenza
+    vaccine: 2009 pandemic H1N1 monovalent and 2009-2010 seasonal TIV, both inactivated, given together
+    geo: GSE47353
+    pubmed: 24725414
+    matrix: GSE47353_series_matrix.txt.gz
+    platform: GPL6244
+    platform_name: Affymetrix Human Gene 1.0 ST
+    tissue: PBMC
+    parser: chi
+    days_in_geo: [-7, 0, 1, 7, 70]
+    expected_samples: 292
+    expected_subjects: 63
+    expected_labelled: 54
+    outcome: >-
+      microneutralization titers on day 0 and day 70 against A/California/07/2009, A/Brisbane/59/2007,
+      A/Uruguay/716/2007 and the B strain the GEO field calls b_brisbane_60_2001,
+      response value is the largest log2 fold change over the four strains
+    titer_fields: [mn_a_ca_07_swine, mn_a_brisbane_59_2007, mn_a_uruguay_716_2007, mn_b_brisbane_60_2001]
+    titer_days: [0, 70]
+    clinical: [age, sex, baseline_titer]
+
+  flu_emory_2008:
+    display: Influenza Emory 2008
+    vaccine_group: influenza
+    vaccine: 2008-2009 seasonal TIV (Fluarix), inactivated
+    geo: GSE29619
+    pubmed: 21743478
+    matrix: GSE29619-GPL13158_series_matrix.txt.gz
+    title_prefix: 2008 TIV
+    platform: GPL13158
+    platform_name: Affymetrix HT HG-U133+ PM
+    tissue: PBMC
+    parser: emory
+    days_in_geo: [0, 3, 7]
+    expected_samples: 80
+    expected_subjects: 28
+    expected_labelled: 28
+    outcome: >-
+      hemagglutination inhibition titers on day 0 and day 28 against the three vaccine strains,
+      response value is the largest log2 fold change over the three strains
+    clinical: [baseline_titer]
+
+  flu_emory_2007:
+    display: Influenza Emory 2007
+    vaccine_group: influenza
+    vaccine: 2007-2008 seasonal TIV (Fluarix), inactivated
+    geo: GSE29619
+    pubmed: 21743478
+    matrix: GSE29619-GPL570_series_matrix.txt.gz
+    title_prefix: 2007 TIV
+    platform: GPL570
+    platform_name: Affymetrix HG-U133 Plus 2.0
+    tissue: PBMC
+    parser: emory
+    days_in_geo: [0, 3, 7]
+    expected_samples: 27
+    expected_subjects: 9
+    expected_labelled: 9
+    outcome: >-
+      hemagglutination inhibition titers on day 0 and day 28 against the three vaccine strains,
+      response value is the largest log2 fold change over the three strains
+    clinical: [baseline_titer]
+
+  flu_yale_2010:
+    display: Influenza Yale 2010
+    vaccine_group: influenza
+    vaccine: 2010-2011 seasonal TIV, inactivated
+    geo: GSE59635
+    pubmed: 25596819
+    matrix: GSE59635_series_matrix.txt.gz
+    platform: GPL10558
+    platform_name: Illumina HumanHT-12 V4
+    tissue: PBMC
+    parser: yale
+    days_in_geo: [0, 4, 7, 28]
+    expected_samples: 72
+    expected_subjects: 19
+    expected_labelled: 19
+    outcome: >-
+      responder group given in GEO, the authors chose strong responders (fourfold or larger HAI rise from day 0
+      to day 28 for at least two of three strains, label 1) and non-responders (below fourfold for all three, label 0),
+      so the label is fixed by the authors and not by a median split, no titers are in GEO
+    clinical: [older_age_group]
+
+  flu_yale_2011:
+    display: Influenza Yale 2011
+    vaccine_group: influenza
+    vaccine: 2011-2012 seasonal TIV, inactivated
+    geo: GSE59654
+    pubmed: 25596819
+    matrix: GSE59654_series_matrix.txt.gz
+    platform: GPL10558
+    platform_name: Illumina HumanHT-12 V4
+    tissue: PBMC
+    parser: yale
+    days_in_geo: [0, 2, 4, 7, 24, 28, 32]
+    expected_samples: 156
+    expected_subjects: 39
+    expected_labelled: 38
+    outcome: >-
+      responder group given in GEO with the same definition as the 2010 cohort,
+      the one subject marked BadR has no definition in the paper and is left out
+    clinical: [older_age_group]
+
+  ################## yellow fever ##################
+  yf_emory:
+    display: Yellow fever YF-17D
+    vaccine_group: yellow_fever
+    vaccine: YF-17D, live attenuated
+    geo: GSE13485
+    pubmed: 19029902
+    matrix: GSE13485_series_matrix.txt.gz
+    platform: GPL7567
+    platform_name: Affymetrix HG-U133 Plus 2.0 with a custom UniGene CDF (version 9)
+    tissue: PBMC
+    parser: yf
+    days_in_geo: [0, 1, 3, 7, 21]
+    expected_samples: 87
+    expected_subjects: 25
+    expected_labelled: 25
+    outcome: >-
+      neutralizing antibody titer on day 60, one value per subject in GEO,
+      the titers of the two trials sit on different ranges (trial 1 from 20 to 320, 15 subjects,
+      trial 2 from 160 to 1280, 10 subjects), so the median split is made inside each trial
+    clinical: []
+
+  ################## SARS-CoV-2 mRNA ##################
+  mrna_bnt162b2:
+    display: SARS-CoV-2 BNT162b2
+    vaccine_group: mrna
+    vaccine: BNT162b2 mRNA, two doses 21 days apart
+    geo: GSE169159
+    pubmed: 34252919
+    matrix: GSE169159_series_matrix.txt.gz
+    counts: GSE169159_raw_counts_with_genenames_update.csv.gz
+    titers: arunachalam_2021_source_data_fig1.xlsx
+    titer_sheet: Fig. 1b
+    platform: GPL15520
+    platform_name: Illumina RNA-seq, kallisto counts with gene names
+    tissue: whole blood
+    parser: mrna
+    days_in_geo: [0, 1, 2, 7, 21, 22, 23, 28]
+    expected_samples: 185
+    expected_subjects: 32
+    expected_labelled: 31
+    outcome: >-
+      live virus neutralizing antibody titer (FRNT, IC50) on day 42, that is 21 days after the second dose,
+      from the Source Data of Fig. 1b of the paper, every participant was at the detection limit (10) on day 0
+    clinical: [age, sex, baseline_titer]
+
+################## candidates that were checked and left out ##################
+excluded:
+  - geo: GSE74817
+    samples: 621
+    subjects: 155
+    reason: influenza TIV 2009 to 2011, no antibody titers or responder labels in the GEO sample records
+  - geo: GSE13699
+    samples: 142
+    subjects: 15
+    reason: yellow fever whole blood (126 samples) and an in vitro model (16 samples), no neutralizing titers in GEO
+  - geo: GSE190001
+    samples: 439
+    subjects: 23
+    reason: >-
+      SARS-CoV-2 mRNA, antibody data are in the paper's supplementary file S1 under participant codes
+      (PZB, MDA) that do not match the GEO codes (CVX) and no key between them is published
+  - geo: GSE201533
+    samples: 161
+    subjects: NA
+    reason: >-
+      ChAdOx1 prime with ChAdOx1 or BNT162b2 second dose, no per participant antibody values in GEO
+      or in the supplementary tables of the paper
+  - geo: GSE29619 (GPL13158, 2008 LAIV)
+    samples: 83
+    subjects: 28
+    reason: live attenuated intranasal influenza vaccine, a different platform from the inactivated vaccines, 4 of 28 seroconverted
+  - geo: GSE29619 (GPL3921)
+    samples: 84
+    subjects: 12
+    reason: sorted B cells, monocytes and dendritic cells, not PBMC or whole blood
+  - geo: GSE13486 (GPL7566)
+    samples: 10
+    subjects: 2
+    reason: in vitro stimulation of PBMC with YF-17D, not vaccinees

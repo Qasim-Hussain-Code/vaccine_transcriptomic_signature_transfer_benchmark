@@ -1,0 +1,65 @@
+# settings of the analysis, read by every stage
+# the seed below drives every random step (cross validation folds, bootstrap, permutations, random modules)
+# each step makes its own seed from this one and the name of the step, so the steps do not share random numbers
+
+seed: 20261130
+
+################## what we predict from ##################
+# day 0 uses the expression before vaccination
+# the other regimes use the change from day 0 to that day
+# the source is the influenza cohort the models are trained on
+# day 3 is only sampled in the Emory cohorts, so the 2008 Emory cohort is the source for that day
+regimes:
+  day0:
+    day: 0
+    source: flu_chi_2009
+  day1:
+    day: 1
+    source: flu_chi_2009
+  day3:
+    day: 3
+    source: flu_emory_2008
+  day7:
+    day: 7
+    source: flu_chi_2009
+
+# a cohort is only scored when it has at least this many high and this many low responders
+min_per_class: 5
+
+################## gene sets ##################
+# a module needs at least this many genes that are measured in every cohort
+module_min_genes: 5
+
+################## models ##################
+# all models are logistic regressions trained on the source only
+# module scores use a ridge penalty, the gene level model an elastic net on the most variable genes of the source
+# C is picked by repeated stratified cross validation on the source, on the area under the ROC curve
+cv_folds: 5
+cv_repeats: 2
+module_model:
+  penalty: l2
+  C_grid: [0.001, 0.003, 0.01, 0.03, 0.1, 0.3, 1.0]
+gene_model:
+  penalty: elasticnet
+  l1_ratio: 0.5
+  n_top_variance: 2000
+  C_grid: [0.03, 0.1, 0.3, 1.0]
+  max_iter: 5000
+
+# the clinical comparison is a ridge logistic regression on the covariates of the target itself
+# it is scored by leave one out cross validation, so it sees the target labels and the signatures do not
+clinical_C: 1.0
+
+################## controls ##################
+bootstrap: 2000
+permutations: 1000
+random_module_draws: 100
+
+################## sample quality control ##################
+# a sample is dropped when its correlation with the median profile of its cohort is more than
+# five standard deviations below the median correlation of that cohort
+# the standard deviation here is 1.4826 times the median absolute deviation, so one odd sample cannot hide another
+# in a very uniform cohort that deviation is tiny, so we never let it go below 0.01
+# with that floor a sample has to sit about 0.074 below the median correlation before it is dropped
+qc_robust_z_min: -5.0
+qc_mad_floor: 0.01
