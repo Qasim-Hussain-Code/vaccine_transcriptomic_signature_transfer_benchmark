@@ -390,6 +390,8 @@ class SourceModel:
     def choose_C(self, xs, y):
         # mean AUROC over repeated stratified folds of the source
         # when two values of C score the same, argmax keeps the first, which is the stronger penalty
+        # the scaling and the gene filter were fitted on the whole source before the folds, which needs no labels
+        # but makes cv_auroc_at_C a little optimistic, the nested cross validation below redoes both in every fold
         grid = [float(c) for c in self.spec["C_grid"]]
         cv = RepeatedStratifiedKFold(n_splits=self.folds, n_repeats=self.repeats, random_state=self.seed)
         splits = list(cv.split(xs, y))
@@ -424,20 +426,29 @@ def nested_cv_auc(X, y, kind, seed):
     return float(np.mean(aucs))
 
 
-def loocv_logistic(X, y, C):
-    # leave one out predictions of a ridge logistic regression
+def cv_logistic(X, y, C, seed):
+    # cross validated predictions of a ridge logistic regression, one per person
+    # every person is predicted once in each repeat of stratified folds, by a model that never saw them,
+    # and the predictions of the repeats are averaged
+    # leave one out is not used here: taking out one high responder lowers the share of high responders
+    # in the training data, so a weak model scores high responders lower and its AUROC drops below 0.5
+    # stratified folds keep that share and the drop is smaller, though not gone
     # the scaling is fitted on the training part of every fold
+    cfg = settings()
     X = np.asarray(X, dtype=float)
     y = np.asarray(y, dtype=int)
     p = np.zeros(len(y))
-    for i in range(len(y)):
-        tr = np.arange(len(y)) != i
+    seen = np.zeros(len(y))
+    cv = RepeatedStratifiedKFold(n_splits=int(cfg["clinical_cv_folds"]), n_repeats=int(cfg["clinical_cv_repeats"]),
+                                 random_state=seed)
+    for tr, te in cv.split(X, y):
         mu = X[tr].mean(axis=0)
         sd = X[tr].std(axis=0)
         sd[sd == 0] = 1.0
         m = LogisticRegression(C=C, penalty="l2", solver="lbfgs", max_iter=5000).fit((X[tr] - mu) / sd, y[tr])
-        p[i] = m.predict_proba(((X[i] - mu) / sd)[None, :])[0, 1]
-    return p
+        p[te] += m.predict_proba((X[te] - mu) / sd)[:, 1]
+        seen[te] += 1
+    return p / seen
 
 
 ################## metrics ##################
@@ -465,6 +476,14 @@ def permutation_aucs(y, p, n_perm, seed):
     n0 = len(y) - n1
     pick = np.argsort(rng.random((n_perm, len(y))), axis=1)[:, :n1]
     return (r[pick].sum(axis=1) - n1 * (n1 + 1) / 2.0) / (n1 * n0)
+
+
+def permutation_p(null, observed):
+    # one sided p value, the share of null draws at least as large as the observed value, counting the observed one
+    # an AUROC is a fraction, and two ways of working out the same fraction can differ in the last digit,
+    # so a draw within 1e-9 of the observed value counts as a tie
+    null = np.asarray(null, dtype=float)
+    return float((1 + np.sum(null >= observed - 1e-9)) / (1 + len(null)))
 
 
 def percentile_ci(values):

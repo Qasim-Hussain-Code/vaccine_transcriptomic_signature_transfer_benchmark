@@ -46,13 +46,15 @@ def run_block(task):
     targets = targets.loc[targets["regime"] == regime]
     out = {"perf": [], "clinical": [], "model": [], "weights": [], "pred": [], "null": [], "log": []}
 
-    ################## clinical model of the source and every target, by leave one out ##################
+    ################## clinical model of the source and every target, cross validated inside the cohort ##################
+    # the folds depend on the cohort and not on the regime, so the same people always get the same predictions
     clinical = {}
     for cohort in [source] + targets["cohort"].tolist():
         _, labels = lb.load_regime(cohort, regime, "btm")
         X, cols = clinical_matrix(cohort, labels)
         y = labels["label"].astype(int).to_numpy()
-        clinical[cohort] = (lb.loocv_logistic(X.to_numpy(), y, c_clin) if cols else None, cols, X)
+        p_clin = lb.cv_logistic(X.to_numpy(), y, c_clin, lb.seed_for("clinical_cv", cohort)) if cols else None
+        clinical[cohort] = (p_clin, cols, X)
 
     ################## train on the source ##################
     Xs, ls = lb.load_regime(source, regime, fs)
@@ -66,7 +68,7 @@ def run_block(task):
         "features_nonzero": int((w.abs() > 0).sum()), "C": model.C, "cv_auroc_at_C": model.cv_auc,
         "nested_cv_auroc": lb.nested_cv_auc(Xs, ys, fs, lb.seed_for("nested", regime, fs)),
         "clinical_covariates": " ".join(clinical[source][1]) or "none",
-        "clinical_loocv_auroc": lb.roc_auc_score(ys, p_clin_src) if p_clin_src is not None else np.nan})
+        "clinical_cv_auroc": lb.roc_auc_score(ys, p_clin_src) if p_clin_src is not None else np.nan})
     if fs != "genes":
         for module, value in w.items():
             out["weights"].append({"regime": regime, "feature_set": fs, "module": module, "weight": value})
@@ -79,7 +81,7 @@ def run_block(task):
         p = model.predict(Xt)
         sc = lb.score_predictions(yt, p, n_boot, lb.seed_for("bootstrap", regime, fs, t.cohort))
         null = lb.permutation_aucs(yt, p, n_perm, lb.seed_for("permutation", regime, fs, t.cohort))
-        perm_p = float((1 + np.sum(null >= sc["auroc"])) / (1 + n_perm))
+        perm_p = lb.permutation_p(null, sc["auroc"])
         out["perf"].append({
             "regime": regime, "day": int(spec["day"]), "feature_set": fs, "source": source, "target": t.cohort,
             "target_display": t.display, "role": t.role, "vaccine_group": t.vaccine_group, "order": t.order,
@@ -102,9 +104,9 @@ def run_block(task):
                         "clinical_auroc_hi": csc["auroc_hi"], "clinical_auprc": csc["auprc"],
                         "clinical_brier": csc["brier"]})
             row.update(lb.compare_predictions(yt, p, p_clin, n_boot, lb.seed_for("compare", regime, fs, t.cohort)))
-            # the frozen score added to the clinical covariates, again scored by leave one out
+            # the frozen score added to the clinical covariates, cross validated in the same way
             both = np.column_stack([Xc.to_numpy(dtype=float), logit(p)])
-            p_comb = lb.loocv_logistic(both, yt, c_clin)
+            p_comb = lb.cv_logistic(both, yt, c_clin, lb.seed_for("combined_cv", regime, fs, t.cohort))
             comb = lb.compare_predictions(yt, p_comb, p_clin, n_boot, lb.seed_for("combined", regime, fs, t.cohort))
             row.update({"combined_auroc": lb.roc_auc_score(yt, p_comb),
                         "combined_delta_auroc": comb["delta_auroc"], "combined_delta_auroc_lo": comb["delta_auroc_lo"],

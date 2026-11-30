@@ -47,8 +47,11 @@ gene_model:
   max_iter: 5000
 
 # the clinical comparison is a ridge logistic regression on the covariates of the target itself
-# it is scored by leave one out cross validation, so it sees the target labels and the signatures do not
+# it is scored by cross validation inside the target, so it sees the target labels and the signatures do not
+# every person gets the mean of their predictions over 20 repeats of stratified 5 fold cross validation
 clinical_C: 1.0
+clinical_cv_folds: 5
+clinical_cv_repeats: 20
 
 ################## controls ##################
 bootstrap: 2000

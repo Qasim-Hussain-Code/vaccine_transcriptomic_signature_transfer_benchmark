@@ -86,7 +86,9 @@ def run_pair(task):
         feats, batch = pooled_features(parts, day, arm, mats)
         for fs in lb.FEATURE_SETS:
             X = feats[fs]
-            model = lb.SourceModel(fs, lb.seed_for("leakage_model", regime, fs, target, arm)).fit(X[batch == "source"], ys)
+            # the seed of the frozen source model of stage 04, so both get the same folds when they pick C
+            # and the two scores differ only by how the features were normalized
+            model = lb.SourceModel(fs, lb.seed_for("source_model", regime, fs)).fit(X[batch == "source"], ys)
             p_pool = model.predict(X[batch == "target"])
             ref = strict.loc[(strict["regime"] == regime) & (strict["feature_set"] == fs) & (strict["target"] == target)]
             ref = ref.set_index("subject").loc[parts["target"][2]["subject"]]

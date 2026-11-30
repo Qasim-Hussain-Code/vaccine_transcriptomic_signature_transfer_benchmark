@@ -111,17 +111,22 @@ if __name__ == "__main__":
         lb.write_parquet(null, null_path)
 
     ################## curated sets against the random ones ##################
+    # the curated AUROC is worked out again from the predictions of stage 04,
+    # its table rounds to four digits, and a rounded value would split the random draws that tie with it
     perf = pd.read_csv(os.path.join(lb.RESULTS_DIR, "transfer_performance.csv"))
+    pred = pd.read_csv(os.path.join(lb.PREDICTIONS_DIR, "transfer_predictions.csv"), dtype={"subject": str})
     out = []
     for (coll, regime, target), grp in null.groupby(["collection", "regime", "target"], sort=False):
         cur = perf.loc[(perf["feature_set"] == coll) & (perf["regime"] == regime) & (perf["target"] == target)].iloc[0]
-        v = grp["auroc"].to_numpy()
+        p = pred.loc[(pred["feature_set"] == coll) & (pred["regime"] == regime) & (pred["target"] == target)]
+        auc = lb.roc_auc_score(p["label"].astype(int), p["p_signature"])
+        v = grp["auroc"].to_numpy(dtype=float)
         out.append({"regime": regime, "collection": coll, "target": target, "target_display": cur["target_display"],
-                    "role": cur["role"], "order": cur["order"], "n": cur["n"], "curated_auroc": cur["auroc"],
+                    "role": cur["role"], "order": cur["order"], "n": cur["n"], "curated_auroc": auc,
                     "random_mean": v.mean(), "random_sd": v.std(), "random_lo": np.percentile(v, 2.5),
                     "random_hi": np.percentile(v, 97.5), "draws": len(v),
-                    "curated_percentile": 100.0 * np.mean(v < cur["auroc"]),
-                    "empirical_p": (1 + np.sum(v >= cur["auroc"])) / (1 + len(v))})
+                    "curated_percentile": 100.0 * np.mean(v < auc - 1e-9),
+                    "empirical_p": lb.permutation_p(v, auc)})
     res = pd.DataFrame(out).sort_values(["regime", "collection", "order"])
     lb.write_csv(res, "random_module_null.csv")
     lb.say(STAGE, f"{draws} draws for {len(res)} regime, collection and target combinations in {time.time() - t0:.0f} s")
