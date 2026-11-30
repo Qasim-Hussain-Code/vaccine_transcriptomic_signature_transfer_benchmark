@@ -2,7 +2,7 @@
 # runs the whole benchmark one stage after the other, from the downloads to the figures
 # a finished stage is skipped on the next run, so you can stop it at any point and start it again
 # the time and peak memory of each stage go to logs/summary.tsv and the output of each stage to logs/<stage>.log
-# once the data were downloaded the whole run took 50 minutes on our laptop with --jobs 4
+# once the data were downloaded the whole run took 21 minutes on our laptop with --jobs 4
 set -euo pipefail
 
 usage() {
@@ -15,7 +15,7 @@ usage:
 
 options:
   --from STAGE      stage number to start from, for example 04 (default: 00)
-  --jobs N          worker processes for stages 04, 05 and 06 (default: 1)
+  --jobs N          worker processes for stages 04, 05, 06 and 08 (default: 1)
                     each worker needs about 300 MB of memory, the numbers do not change with N
   --data-dir PATH   folder for the downloads and the files in between (default: data/ in the repository)
   --python PATH     python to use (default: python3, or python when python3 does not run)
@@ -65,7 +65,7 @@ echo "[run_all] using $("$PY" --version 2>&1) from ${PY}"
 run_stage 00 00_check_environment
 
 ################## download the data ##################
-# 17 files, 174 MB in all, from GEO, NCBI, GitHub, MSigDB and the publisher of the BNT162b2 paper
+# 17 files, 182 MB in all, from GEO, NCBI, GitHub, MSigDB and the publisher of the BNT162b2 paper
 # NCBI was slow on our connection, single files took up to 15 minutes (logs/01_download_data.first_run.tsv)
 # please run it again if a download stops, the files that are already there are kept
 run_stage 01 01_download_data
@@ -77,22 +77,30 @@ run_stage 02 02_prepare_cohorts
 run_stage 03 03_build_features
 
 ################## transfer, permutation null and clinical comparison ##################
-# this and the leakage audit are the two long stages, this one took 21 minutes on our laptop with --jobs 4
+# stages 04, 06 and 08 take most of the time, this one took 6 minutes on our laptop with --jobs 4
 run_stage 04 04_transfer_benchmark --jobs "$JOBS"
 
 ################## random gene modules ##################
-# 100 draws, about 4 minutes with --jobs 4
+# 100 draws, about 1 minute with --jobs 4
 run_stage 05 05_random_module_null --jobs "$JOBS"
 
 ################## leakage audit ##################
-# 22 minutes with --jobs 4, the elastic net on the pooled genes takes most of it
+# 7 minutes with --jobs 4, the elastic net on the pooled genes takes most of it
 run_stage 06 06_leakage_audit --jobs "$JOBS"
 
 ################## module conservation ##################
 run_stage 07 07_module_conservation
 
+################## labels corrected for the baseline titer ##################
+# 5 minutes with --jobs 4
+run_stage 08 08_label_sensitivity --jobs "$JOBS"
+
+################## detectable effects and pooled targets ##################
+# about 1 minute, most of it in the simulation of cohorts of each target size
+run_stage 09 09_power_and_pooling
+
 ################## figures ##################
-run_stage 08 08_figures
+run_stage 10 10_figures
 
 echo
 echo "[run_all] finished, time and memory per stage:"
