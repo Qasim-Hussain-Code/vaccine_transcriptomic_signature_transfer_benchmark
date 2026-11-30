@@ -1,0 +1,25 @@
+regime,collection,module,source,source_effect,target,target_display,role,order,n,n_high,auroc,auroc_lo,auroc_hi,perm_p,perm_q
+day0,btm,enriched in antigen presentation (II) (M95.0),flu_chi_2009,0.5522,flu_emory_2008,Influenza Emory 2008,positive_control,1,28,14,0.4184,0.2092,0.6429,0.7712,0.999
+day0,btm,enriched in antigen presentation (II) (M95.0),flu_chi_2009,0.5522,flu_yale_2010,Influenza Yale 2010,positive_control,3,19,10,0.2556,0.05556,0.5111,0.97,0.999
+day0,btm,enriched in antigen presentation (II) (M95.0),flu_chi_2009,0.5522,flu_yale_2011,Influenza Yale 2011,positive_control,4,38,14,0.5744,0.3899,0.756,0.2438,0.999
+day0,btm,enriched in antigen presentation (II) (M95.0),flu_chi_2009,0.5522,yf_emory,Yellow fever YF-17D,heterologous,5,25,10,0.6533,0.42,0.8667,0.1079,0.999
+day0,btm,enriched in antigen presentation (II) (M95.0),flu_chi_2009,0.5522,mrna_bnt162b2,SARS-CoV-2 BNT162b2,heterologous,6,30,14,0.4375,0.2321,0.6519,0.7373,0.999
+day0,hallmark,HALLMARK_IL6_JAK_STAT3_SIGNALING,flu_chi_2009,0.4258,flu_emory_2008,Influenza Emory 2008,positive_control,1,28,14,0.5357,0.3163,0.75,0.3876,0.999
+day0,hallmark,HALLMARK_IL6_JAK_STAT3_SIGNALING,flu_chi_2009,0.4258,flu_yale_2010,Influenza Yale 2010,positive_control,3,19,10,0.08889,0,0.2444,0.999,0.999
+day0,hallmark,HALLMARK_IL6_JAK_STAT3_SIGNALING,flu_chi_2009,0.4258,flu_yale_2011,Influenza Yale 2011,positive_control,4,38,14,0.5536,0.3631,0.7381,0.2967,0.999
+day0,hallmark,HALLMARK_IL6_JAK_STAT3_SIGNALING,flu_chi_2009,0.4258,yf_emory,Yellow fever YF-17D,heterologous,5,25,10,0.5733,0.3467,0.7933,0.2897,0.999
+day0,hallmark,HALLMARK_IL6_JAK_STAT3_SIGNALING,flu_chi_2009,0.4258,mrna_bnt162b2,SARS-CoV-2 BNT162b2,heterologous,6,30,14,0.3393,0.1562,0.5536,0.9331,0.999
+day1,btm,TBA (M214),flu_chi_2009,-0.5659,mrna_bnt162b2,SARS-CoV-2 BNT162b2,heterologous,6,26,10,0.3562,0.1437,0.5875,0.8841,0.999
+day1,hallmark,HALLMARK_ANDROGEN_RESPONSE,flu_chi_2009,-0.5769,mrna_bnt162b2,SARS-CoV-2 BNT162b2,heterologous,6,26,10,0.3688,0.1437,0.5875,0.8671,0.999
+day3,btm,erythrocyte differentiation (M173),flu_emory_2008,-0.5714,yf_emory,Yellow fever YF-17D,heterologous,5,25,10,0.46,0.2267,0.7,0.6713,0.999
+day3,hallmark,HALLMARK_PEROXISOME,flu_emory_2008,0.75,yf_emory,Yellow fever YF-17D,heterologous,5,25,10,0.3733,0.1667,0.6133,0.8751,0.999
+day7,btm,"plasma cells & B cells, immunoglobulins (M156.0)",flu_chi_2009,0.6049,flu_emory_2008,Influenza Emory 2008,positive_control,1,26,12,0.6667,0.4107,0.869,0.06993,0.999
+day7,btm,"plasma cells & B cells, immunoglobulins (M156.0)",flu_chi_2009,0.6049,flu_yale_2010,Influenza Yale 2010,positive_control,3,17,10,0.2857,0.08571,0.5571,0.9311,0.999
+day7,btm,"plasma cells & B cells, immunoglobulins (M156.0)",flu_chi_2009,0.6049,flu_yale_2011,Influenza Yale 2011,positive_control,4,38,14,0.5268,0.3214,0.7262,0.3846,0.999
+day7,btm,"plasma cells & B cells, immunoglobulins (M156.0)",flu_chi_2009,0.6049,yf_emory,Yellow fever YF-17D,heterologous,5,25,10,0.2133,0.04,0.42,0.997,0.999
+day7,btm,"plasma cells & B cells, immunoglobulins (M156.0)",flu_chi_2009,0.6049,mrna_bnt162b2,SARS-CoV-2 BNT162b2,heterologous,6,28,14,0.3724,0.1633,0.6071,0.8751,0.999
+day7,hallmark,HALLMARK_ALLOGRAFT_REJECTION,flu_chi_2009,-0.3796,flu_emory_2008,Influenza Emory 2008,positive_control,1,26,12,0.4762,0.25,0.7143,0.6034,0.999
+day7,hallmark,HALLMARK_ALLOGRAFT_REJECTION,flu_chi_2009,-0.3796,flu_yale_2010,Influenza Yale 2010,positive_control,3,17,10,0.2571,0.04286,0.5286,0.957,0.999
+day7,hallmark,HALLMARK_ALLOGRAFT_REJECTION,flu_chi_2009,-0.3796,flu_yale_2011,Influenza Yale 2011,positive_control,4,38,14,0.4643,0.2708,0.6667,0.6833,0.999
+day7,hallmark,HALLMARK_ALLOGRAFT_REJECTION,flu_chi_2009,-0.3796,yf_emory,Yellow fever YF-17D,heterologous,5,25,10,0.5733,0.3133,0.7935,0.2867,0.999
+day7,hallmark,HALLMARK_ALLOGRAFT_REJECTION,flu_chi_2009,-0.3796,mrna_bnt162b2,SARS-CoV-2 BNT162b2,heterologous,6,28,14,0.5561,0.3265,0.7653,0.3187,0.999

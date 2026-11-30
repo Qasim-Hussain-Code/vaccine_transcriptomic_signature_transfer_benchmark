@@ -1,0 +1,13 @@
+regime,role,feature_set,targets,n_targets,subjects,mean_auroc,mean_auroc_lo,mean_auroc_hi,permutations,null_lo,null_hi,perm_p_greater,perm_p_less,perm_p_two_sided,perm_q_greater,perm_q_two_sided
+day0,positive_control,btm,flu_emory_2008 flu_yale_2010 flu_yale_2011,3,85,0.3453,0.2284,0.4617,20000,0.3677,0.6321,0.9895,0.01055,0.0211,0.9895,0.1816
+day0,heterologous,btm,yf_emory mrna_bnt162b2,2,55,0.5507,0.4094,0.6857,20000,0.3453,0.6561,0.2668,0.7332,0.5337,0.8005,0.8005
+day0,positive_control,hallmark,flu_emory_2008 flu_yale_2010 flu_yale_2011,3,85,0.4839,0.3554,0.6122,20000,0.3665,0.6286,0.5903,0.4098,0.8196,0.8854,0.9679
+day0,heterologous,hallmark,yf_emory mrna_bnt162b2,2,55,0.5621,0.4127,0.7055,20000,0.342,0.6548,0.2256,0.7745,0.4513,0.8005,0.774
+day0,positive_control,genes,flu_emory_2008 flu_yale_2010 flu_yale_2011,3,85,0.3659,0.2459,0.4861,20000,0.3693,0.629,0.9779,0.02215,0.0443,0.9895,0.1816
+day0,heterologous,genes,yf_emory mrna_bnt162b2,2,55,0.501,0.3482,0.6568,20000,0.3452,0.6582,0.5009,0.4995,0.999,0.8854,0.999
+day7,positive_control,btm,flu_emory_2008 flu_yale_2010 flu_yale_2011,3,81,0.3762,0.2434,0.501,20000,0.3603,0.6363,0.9595,0.0409,0.0818,0.9895,0.1963
+day7,heterologous,btm,yf_emory mrna_bnt162b2,2,53,0.6495,0.4953,0.7989,20000,0.3403,0.6609,0.0345,0.9656,0.069,0.414,0.1963
+day7,positive_control,hallmark,flu_emory_2008 flu_yale_2010 flu_yale_2011,3,81,0.3589,0.2415,0.4962,20000,0.3621,0.6385,0.9774,0.0227,0.0454,0.9895,0.1816
+day7,heterologous,hallmark,yf_emory mrna_bnt162b2,2,53,0.5633,0.3965,0.7165,20000,0.3421,0.6617,0.2257,0.7746,0.4515,0.8005,0.774
+day7,positive_control,genes,flu_emory_2008 flu_yale_2010 flu_yale_2011,3,81,0.4887,0.3603,0.619,20000,0.3627,0.6371,0.5691,0.4316,0.8633,0.8854,0.9679
+day7,heterologous,genes,yf_emory mrna_bnt162b2,2,53,0.4877,0.3231,0.6574,20000,0.3387,0.6585,0.5571,0.4436,0.8873,0.8854,0.9679

@@ -1,0 +1,37 @@
+regime,feature_set,source,target,target_display,role,order,n,n_high,labels_changed,auroc,auroc_lo,auroc_hi,perm_p,auroc_stage04,perm_q
+day0,btm,flu_chi_2009,flu_emory_2008,Influenza Emory 2008,positive_control,1,28,14,2,0.4643,0.2551,0.6837,0.6474,0.4592,1
+day0,btm,flu_chi_2009,flu_yale_2010,Influenza Yale 2010,positive_control,3,19,10,0,0.2111,0.02222,0.4556,0.986,0.1333,1
+day0,btm,flu_chi_2009,flu_yale_2011,Influenza Yale 2011,positive_control,4,38,14,0,0.4107,0.2113,0.6071,0.8172,0.4435,1
+day0,btm,flu_chi_2009,yf_emory,Yellow fever YF-17D,heterologous,5,25,10,0,0.62,0.3733,0.8467,0.1778,0.78,1
+day0,btm,flu_chi_2009,mrna_bnt162b2,SARS-CoV-2 BNT162b2,heterologous,6,30,14,0,0.2946,0.1161,0.4955,0.97,0.3214,1
+day0,hallmark,flu_chi_2009,flu_emory_2008,Influenza Emory 2008,positive_control,1,28,14,2,0.4694,0.2398,0.6786,0.6314,0.5408,1
+day0,hallmark,flu_chi_2009,flu_yale_2010,Influenza Yale 2010,positive_control,3,19,10,0,0.3667,0.1222,0.6444,0.8442,0.4556,1
+day0,hallmark,flu_chi_2009,flu_yale_2011,Influenza Yale 2011,positive_control,4,38,14,0,0.3125,0.1637,0.494,0.971,0.4554,1
+day0,hallmark,flu_chi_2009,yf_emory,Yellow fever YF-17D,heterologous,5,25,10,0,0.78,0.56,0.96,0.01499,0.6867,0.5395
+day0,hallmark,flu_chi_2009,mrna_bnt162b2,SARS-CoV-2 BNT162b2,heterologous,6,30,14,0,0.2991,0.1205,0.4956,0.976,0.4375,1
+day0,genes,flu_chi_2009,flu_emory_2008,Influenza Emory 2008,positive_control,1,28,14,2,0.3827,0.1786,0.5969,0.8601,0.3776,1
+day0,genes,flu_chi_2009,flu_yale_2010,Influenza Yale 2010,positive_control,3,19,10,0,0.3111,0.08889,0.5667,0.9051,0.2111,1
+day0,genes,flu_chi_2009,flu_yale_2011,Influenza Yale 2011,positive_control,4,38,14,0,0.2976,0.128,0.4822,0.988,0.5089,1
+day0,genes,flu_chi_2009,yf_emory,Yellow fever YF-17D,heterologous,5,25,10,0,0.5467,0.32,0.7733,0.3506,0.5733,1
+day0,genes,flu_chi_2009,mrna_bnt162b2,SARS-CoV-2 BNT162b2,heterologous,6,30,14,0,0.4821,0.2723,0.6875,0.5834,0.4286,1
+day1,btm,flu_chi_2009,mrna_bnt162b2,SARS-CoV-2 BNT162b2,heterologous,6,26,10,0,0.3562,0.1375,0.5813,0.8891,0.3688,1
+day1,hallmark,flu_chi_2009,mrna_bnt162b2,SARS-CoV-2 BNT162b2,heterologous,6,26,10,0,0.3875,0.175,0.6188,0.8492,0.3875,1
+day1,genes,flu_chi_2009,mrna_bnt162b2,SARS-CoV-2 BNT162b2,heterologous,6,26,10,0,0.5062,0.2625,0.7625,0.5035,0.5,1
+day3,btm,flu_emory_2008,yf_emory,Yellow fever YF-17D,heterologous,5,25,10,0,0.3133,0.1,0.5468,0.9481,0.3333,1
+day3,hallmark,flu_emory_2008,yf_emory,Yellow fever YF-17D,heterologous,5,25,10,0,0.3933,0.1667,0.6333,0.8402,0.36,1
+day3,genes,flu_emory_2008,yf_emory,Yellow fever YF-17D,heterologous,5,25,10,0,0.48,0.22,0.7267,0.5754,0.3667,1
+day7,btm,flu_chi_2009,flu_emory_2008,Influenza Emory 2008,positive_control,1,26,12,2,0.375,0.1606,0.6071,0.8382,0.2976,1
+day7,btm,flu_chi_2009,flu_yale_2010,Influenza Yale 2010,positive_control,3,17,10,0,0.5,0.2,0.7857,0.5095,0.4143,1
+day7,btm,flu_chi_2009,flu_yale_2011,Influenza Yale 2011,positive_control,4,38,14,0,0.4464,0.2618,0.6489,0.6973,0.4167,1
+day7,btm,flu_chi_2009,yf_emory,Yellow fever YF-17D,heterologous,5,25,10,0,0.3467,0.1333,0.6,0.9001,0.6867,1
+day7,btm,flu_chi_2009,mrna_bnt162b2,SARS-CoV-2 BNT162b2,heterologous,6,28,14,0,0.5153,0.2908,0.7449,0.4386,0.6122,1
+day7,hallmark,flu_chi_2009,flu_emory_2008,Influenza Emory 2008,positive_control,1,26,12,2,0.3095,0.1131,0.524,0.954,0.2976,1
+day7,hallmark,flu_chi_2009,flu_yale_2010,Influenza Yale 2010,positive_control,3,17,10,0,0.2714,0,0.5575,0.961,0.2286,1
+day7,hallmark,flu_chi_2009,flu_yale_2011,Influenza Yale 2011,positive_control,4,38,14,0,0.3065,0.1429,0.4821,0.981,0.5506,1
+day7,hallmark,flu_chi_2009,yf_emory,Yellow fever YF-17D,heterologous,5,25,10,0,0.6333,0.3998,0.84,0.1508,0.6267,1
+day7,hallmark,flu_chi_2009,mrna_bnt162b2,SARS-CoV-2 BNT162b2,heterologous,6,28,14,0,0.5714,0.3469,0.7857,0.2787,0.5,1
+day7,genes,flu_chi_2009,flu_emory_2008,Influenza Emory 2008,positive_control,1,26,12,2,0.5,0.5,0.5,1,0.6012,1
+day7,genes,flu_chi_2009,flu_yale_2010,Influenza Yale 2010,positive_control,3,17,10,0,0.5,0.5,0.5,1,0.3143,1
+day7,genes,flu_chi_2009,flu_yale_2011,Influenza Yale 2011,positive_control,4,38,14,0,0.5,0.5,0.5,1,0.5506,1
+day7,genes,flu_chi_2009,yf_emory,Yellow fever YF-17D,heterologous,5,25,10,0,0.5,0.5,0.5,1,0.46,1
+day7,genes,flu_chi_2009,mrna_bnt162b2,SARS-CoV-2 BNT162b2,heterologous,6,28,14,0,0.5,0.5,0.5,1,0.5153,1

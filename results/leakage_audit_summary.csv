@@ -1,7 +1,7 @@
 arm,feature_set,pairs,mean_strict,mean_pooled,mean_inflation,min_inflation,max_inflation
-pooled_batch_only,btm,12,0.4389,0.412,-0.02696,-0.2571,0.0625
-pooled_batch_only,genes,12,0.4506,0.4485,-0.002173,-0.1458,0.3111
-pooled_batch_only,hallmark,12,0.4606,0.4379,-0.02268,-0.1111,0.02
-pooled_with_label,btm,12,0.4389,0.2171,-0.2218,-0.3776,-0.02667
-pooled_with_label,genes,12,0.4506,0.4086,-0.04199,-0.3667,0.1173
-pooled_with_label,hallmark,12,0.4606,0.3383,-0.1222,-0.3155,0.006667
+pooled_batch_only,btm,12,0.4389,0.4128,-0.02612,-0.2286,0.0625
+pooled_batch_only,genes,12,0.4506,0.4566,0.006002,-0.1458,0.3111
+pooled_batch_only,hallmark,12,0.4606,0.4381,-0.02243,-0.1111,0.02041
+pooled_with_label,btm,12,0.4389,0.2332,-0.2058,-0.3776,-0.04
+pooled_with_label,genes,12,0.4506,0.4211,-0.02949,-0.3667,0.3333
+pooled_with_label,hallmark,12,0.4606,0.3135,-0.1471,-0.3444,-0.006667

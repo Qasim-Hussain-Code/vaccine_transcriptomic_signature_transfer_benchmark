@@ -1,0 +1,8 @@
+cohort,labelled,corrected,slope,corr_label_baseline_before,corr_label_baseline_after,labels_changed,n_high_before,n_high_after
+flu_chi_2009,54,True,-0.6251,-0.4308,-0.05703,7,26,27
+flu_emory_2008,28,True,-0.3032,-0.2359,-0.09713,2,14,14
+flu_emory_2007,9,True,-1.268,-0.5779,0.289,4,4,4
+flu_yale_2010,19,False,,,,0,10,10
+flu_yale_2011,38,False,,,,0,14,14
+yf_emory,25,False,,,,0,10,10
+mrna_bnt162b2,31,False,,,,0,15,15

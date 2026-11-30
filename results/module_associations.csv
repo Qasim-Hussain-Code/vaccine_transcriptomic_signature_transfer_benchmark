@@ -1305,7 +1305,7 @@ day0,btm,flu_yale_2011,positive_control,cell cell adhesion (M133.1),38,-0.369
 day0,btm,flu_yale_2011,positive_control,signaling in T cells (II) (M35.1),38,0.04762
 day0,btm,flu_yale_2011,positive_control,enriched in extracellular matrix & associated proteins (M202),38,0.1488
 day0,btm,flu_yale_2011,positive_control,translation initiation factor 3 complex (M245),38,0.02976
-day0,btm,flu_yale_2011,positive_control,TBA (M174),38,-1.11e-16
+day0,btm,flu_yale_2011,positive_control,TBA (M174),38,0
 day0,btm,flu_yale_2011,positive_control,amino acid metabolishm and transport (M154.0),38,-0.1429
 day0,btm,flu_yale_2011,positive_control,TBA (M41.1),38,0.1071
 day0,btm,flu_yale_2011,positive_control,enriched in NK cells (I) (M7.2),38,0.02381
@@ -1473,7 +1473,7 @@ day0,btm,yf_emory,heterologous,B cell surface signature (S2),25,0.1733
 day0,btm,yf_emory,heterologous,TBA (M141),25,0.2267
 day0,btm,yf_emory,heterologous,transmembrane and ion transporters (I) (M142),25,0.02667
 day0,btm,yf_emory,heterologous,cell division (M37.3),25,0.12
-day0,btm,yf_emory,heterologous,T cell activation (IV) (M52),25,-1.11e-16
+day0,btm,yf_emory,heterologous,T cell activation (IV) (M52),25,0
 day0,btm,yf_emory,heterologous,phosphatidylinositol signaling system (M101),25,0.48
 day0,btm,yf_emory,heterologous,chemokine cluster (I) (M27.0),25,-0.01333
 day0,btm,yf_emory,heterologous,TBA (M218),25,0.4133
@@ -2184,7 +2184,7 @@ day0,hallmark,flu_yale_2011,positive_control,HALLMARK_UNFOLDED_PROTEIN_RESPONSE,
 day0,hallmark,flu_yale_2011,positive_control,HALLMARK_UV_RESPONSE_DN,38,0.2143
 day0,hallmark,flu_yale_2011,positive_control,HALLMARK_UV_RESPONSE_UP,38,0.2381
 day0,hallmark,flu_yale_2011,positive_control,HALLMARK_WNT_BETA_CATENIN_SIGNALING,38,0.1726
-day0,hallmark,flu_yale_2011,positive_control,HALLMARK_XENOBIOTIC_METABOLISM,38,-1.11e-16
+day0,hallmark,flu_yale_2011,positive_control,HALLMARK_XENOBIOTIC_METABOLISM,38,0
 day0,hallmark,yf_emory,heterologous,HALLMARK_ADIPOGENESIS,25,0.1867
 day0,hallmark,yf_emory,heterologous,HALLMARK_ALLOGRAFT_REJECTION,25,0.1867
 day0,hallmark,yf_emory,heterologous,HALLMARK_ANDROGEN_RESPONSE,25,0.2667
@@ -3622,7 +3622,7 @@ day3,btm,yf_emory,heterologous,Ran mediated mitosis (M15),25,-0.04
 day3,btm,yf_emory,heterologous,mitotic cell cycle in stimulated CD4 T cells (M4.11),25,-0.28
 day3,btm,yf_emory,heterologous,"myeloid, dendritic cell activation via NFkB (II) (M43.1)",25,0.2
 day3,btm,yf_emory,heterologous,cell adhesion (lymphocyte homing) (M21),25,-0.2533
-day3,btm,yf_emory,heterologous,integrin cell surface interactions (I) (M1.0),25,-1.11e-16
+day3,btm,yf_emory,heterologous,integrin cell surface interactions (I) (M1.0),25,0
 day3,btm,yf_emory,heterologous,enriched for TF motif PAX3 (M179),25,-0.2533
 day3,btm,yf_emory,heterologous,TBA (M26.2),25,0.1467
 day3,btm,yf_emory,heterologous,Hox cluster IV (M17.3),25,0.4933
@@ -3740,7 +3740,7 @@ day3,hallmark,flu_emory_2008,source,HALLMARK_KRAS_SIGNALING_DN,26,0.04762
 day3,hallmark,flu_emory_2008,source,HALLMARK_KRAS_SIGNALING_UP,26,0.08333
 day3,hallmark,flu_emory_2008,source,HALLMARK_MITOTIC_SPINDLE,26,0.04762
 day3,hallmark,flu_emory_2008,source,HALLMARK_MTORC1_SIGNALING,26,0.131
-day3,hallmark,flu_emory_2008,source,HALLMARK_MYC_TARGETS_V1,26,-1.11e-16
+day3,hallmark,flu_emory_2008,source,HALLMARK_MYC_TARGETS_V1,26,0
 day3,hallmark,flu_emory_2008,source,HALLMARK_MYC_TARGETS_V2,26,-0.1667
 day3,hallmark,flu_emory_2008,source,HALLMARK_MYOGENESIS,26,-0.09524
 day3,hallmark,flu_emory_2008,source,HALLMARK_NOTCH_SIGNALING,26,0.1667
@@ -4216,7 +4216,7 @@ day7,btm,flu_emory_2008,positive_control,platelet activation & blood coagulation
 day7,btm,flu_emory_2008,positive_control,spliceosome (M250),26,-0.02381
 day7,btm,flu_emory_2008,positive_control,TBA (M177.1),26,0.1667
 day7,btm,flu_emory_2008,positive_control,"signal transduction, plasma membrane (M82)",26,-0.1667
-day7,btm,flu_emory_2008,positive_control,TBA (M90),26,-1.11e-16
+day7,btm,flu_emory_2008,positive_control,TBA (M90),26,0
 day7,btm,flu_emory_2008,positive_control,TBA (M108),26,-0.4286
 day7,btm,flu_emory_2008,positive_control,respiratory electron transport chain (mitochondrion) (M216),26,-0.0119
 day7,btm,flu_emory_2008,positive_control,TBA (M41.0),26,0.1429
@@ -4434,7 +4434,7 @@ day7,btm,flu_emory_2008,positive_control,leukocyte differentiation (M160),26,-0.
 day7,btm,flu_emory_2008,positive_control,innate antiviral response (M150),26,0.2619
 day7,btm,flu_emory_2008,positive_control,"IL2, IL7, TCR network (M65)",26,-0.05952
 day7,btm,flu_emory_2008,positive_control,enriched in NK cells (III) (M157),26,0.3333
-day7,btm,flu_emory_2008,positive_control,mitotic cell cycle - DNA replication (M4.4),26,-1.11e-16
+day7,btm,flu_emory_2008,positive_control,mitotic cell cycle - DNA replication (M4.4),26,0
 day7,btm,flu_emory_2008,positive_control,enriched in hepatocyte nuclear factors (II) (M88.2),26,0.2619
 day7,btm,flu_emory_2008,positive_control,interferon alpha response (II) (M158.1),26,-0.2262
 day7,btm,flu_emory_2008,positive_control,enriched in T cells (I) (M7.0),26,0.03571
@@ -4467,7 +4467,7 @@ day7,btm,flu_emory_2008,positive_control,TBA (M148),26,-0.1429
 day7,btm,flu_emory_2008,positive_control,TBA (M248),26,-0.3214
 day7,btm,flu_emory_2008,positive_control,"metabolism in mitochondria, peroxisome (M187)",26,-0.03571
 day7,btm,flu_emory_2008,positive_control,enriched in B cells (I) (M47.0),26,-0.09524
-day7,btm,flu_emory_2008,positive_control,golgi membrane (II) (M237),26,-1.11e-16
+day7,btm,flu_emory_2008,positive_control,golgi membrane (II) (M237),26,0
 day7,btm,flu_emory_2008,positive_control,respiratory electron transport chain (mitochondrion) (M231),26,0.3571
 day7,btm,flu_emory_2008,positive_control,TLR8-BAFF network (M25),26,0.03571
 day7,btm,flu_emory_2008,positive_control,"nuclear pore, transport; mRNA splicing, processing (M143)",26,-0.1667
@@ -4825,7 +4825,7 @@ day7,btm,flu_yale_2011,positive_control,TBA (M193),38,0.3393
 day7,btm,flu_yale_2011,positive_control,"cell cycle, mitotic phase (M230)",38,-0.04762
 day7,btm,flu_yale_2011,positive_control,T cell surface signature (S0),38,-0.02976
 day7,btm,flu_yale_2011,positive_control,"proinflammatory dendritic cell, myeloid cell response (M86.1)",38,0.4226
-day7,btm,flu_yale_2011,positive_control,TBA (M70.0),38,-1.11e-16
+day7,btm,flu_yale_2011,positive_control,TBA (M70.0),38,0
 day7,btm,flu_yale_2011,positive_control,"cell cycle, ATP binding (M144)",38,-0.02381
 day7,btm,flu_yale_2011,positive_control,T cell activation (I) (M7.1),38,-0.2619
 day7,btm,flu_yale_2011,positive_control,TBA (M105),38,0.3036
@@ -5680,7 +5680,7 @@ day7,btm,mrna_bnt162b2,heterologous,"cell adhesion, membrane (M133.0)",28,-0.255
 day7,btm,mrna_bnt162b2,heterologous,enriched in B cells (IV) (M47.3),28,-0.03061
 day7,btm,mrna_bnt162b2,heterologous,TBA (M220),28,-0.5102
 day7,btm,mrna_bnt162b2,heterologous,inositol phosphate metabolism (M129),28,0.4286
-day7,btm,mrna_bnt162b2,heterologous,xenobiotic metabolism (M164),28,-1.11e-16
+day7,btm,mrna_bnt162b2,heterologous,xenobiotic metabolism (M164),28,0
 day7,btm,mrna_bnt162b2,heterologous,TBA (source: naive B cells) (M152.1),28,0.2959
 day7,btm,mrna_bnt162b2,heterologous,extracellular region cluster (GO) (M189),28,0.02041
 day7,btm,mrna_bnt162b2,heterologous,TBA (M41.2),28,0.2653

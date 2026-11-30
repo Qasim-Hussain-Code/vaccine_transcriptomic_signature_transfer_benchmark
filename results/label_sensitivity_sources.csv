@@ -1,0 +1,13 @@
+regime,feature_set,source,n,n_high,labels_changed,features_nonzero,C,cv_auroc_at_C,nested_cv_auroc,nested_cv_auroc_stage04
+day0,btm,flu_chi_2009,54,27,7,331,0.03,0.5067,0.452,0.6128
+day0,hallmark,flu_chi_2009,54,27,7,50,0.1,0.5,0.4173,0.5685
+day0,genes,flu_chi_2009,54,27,7,32,0.1,0.5467,0.5283,0.5851
+day1,btm,flu_chi_2009,54,27,7,331,0.003,0.6753,0.6421,0.64
+day1,hallmark,flu_chi_2009,54,27,7,50,0.03,0.65,0.5731,0.7021
+day1,genes,flu_chi_2009,54,27,7,37,0.1,0.5853,0.5237,0.4491
+day3,btm,flu_emory_2008,26,13,1,331,0.001,0.6389,0.5533,0.4422
+day3,hallmark,flu_emory_2008,26,13,1,50,0.003,0.6611,0.5756,0.4689
+day3,genes,flu_emory_2008,26,13,1,12,0.1,0.7222,0.4244,0.3844
+day7,btm,flu_chi_2009,51,25,7,331,1,0.5173,0.5203,0.6049
+day7,hallmark,flu_chi_2009,51,25,7,50,0.03,0.4613,0.3872,0.5563
+day7,genes,flu_chi_2009,51,25,7,0,0.03,0.5,0.4904,0.5043
