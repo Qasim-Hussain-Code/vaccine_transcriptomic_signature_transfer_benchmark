@@ -2,7 +2,8 @@
 # runs the whole benchmark one stage after the other, from the downloads to the figures
 # a finished stage is skipped on the next run, so you can stop it at any point and start it again
 # the time and peak memory of each stage go to logs/summary.tsv and the output of each stage to logs/<stage>.log
-# once the data were downloaded the whole run took 79 minutes on our laptop with --jobs 4
+# once the data were downloaded the stages took 79 minutes in all on our laptop with --jobs 4
+# and 3 hours 9 minutes with one worker, the default
 set -euo pipefail
 
 usage() {

@@ -1,0 +1,11 @@
+stage	elapsed_s	peak_rss_mb	exit_code	finished_at
+02_prepare_cohorts	15	629	0	2026-12-01T02:32:35
+03_build_features	19	375	0	2026-12-01T02:32:54
+04_transfer_benchmark	3300	292	0	2026-12-01T03:27:54
+05_random_module_null	142	227	0	2026-12-01T03:30:17
+06_leakage_audit	985	349	0	2026-12-01T03:46:42
+07_module_conservation	4	222	0	2026-12-01T03:46:47
+08_label_sensitivity	2492	259	0	2026-12-01T04:28:19
+09_power_and_pooling	55	201	0	2026-12-01T04:29:14
+10_source_swap	4349	290	0	2026-12-01T06:52:55
+11_figures	5	277	0	2026-12-01T06:53:01

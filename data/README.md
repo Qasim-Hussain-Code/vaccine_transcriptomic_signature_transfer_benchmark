@@ -20,7 +20,7 @@ bash run_all.sh --data-dir /path/to/vtsb_data
 
 ## how big it gets
 
-At the end of my run the folder held 376 MB: 174 MB of downloads, 52 MB in `processed/`, 148 MB in `features/` and less than 1 MB each in `predictions/` and `nulls/`. Nothing is deleted on the way, so this is also the largest it gets.
+At the end of my run the folder held 391 MB: 182 MB of downloads, 54 MB in `processed/`, 155 MB in `features/` and less than 1 MB each in `predictions/` and `nulls/`. Nothing is deleted on the way, so this is also the largest it gets.
 
 ## what is not in it
 
