@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# how large a transfer each target could have shown, and the targets of one kind taken together
+# work out how large a transfer each target could have shown, and take the targets of one kind together
 # the first table gives, for the number of high and low responders of every target, the AUROC a frozen score needs
 # for a one sided p of 0.05, and the true AUROC that reaches the p values of stage 04 in 80% of cohorts of that size
 # the second table averages the AUROC over the influenza targets of a regime and over its heterologous targets,
@@ -30,8 +30,9 @@ N_POOLED_PERM = 20000
 
 def u_tail(n1, n0):
     # exact chance under shuffled labels that the Mann Whitney U is at least u, for every u, without ties
-    # the counts are built up one person at a time: the person with the largest score is either a high responder,
-    # who then beats every low responder, or a low responder, who adds nothing
+    # the counts are built up one person at a time
+    # the person with the largest score is either a high responder, who then beats every low responder,
+    # or a low responder, who adds nothing
     f = np.zeros((n1 + 1, n0 + 1, n1 * n0 + 1))
     f[0, :, 0] = 1.0
     f[:, 0, 0] = 1.0

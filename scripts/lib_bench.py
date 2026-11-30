@@ -432,8 +432,9 @@ def cv_logistic(X, y, C, seed):
     # cross validated predictions of a ridge logistic regression, one per person
     # every person is predicted once in each repeat of stratified folds, by a model that never saw them,
     # and the predictions of the repeats are averaged
-    # leave one out is not used here: taking out one high responder lowers the share of high responders
-    # in the training data, so a weak model scores high responders lower and its AUROC drops below 0.5
+    # we do not use leave one out here
+    # taking out one high responder lowers the share of high responders in the training data,
+    # so a weak model scores high responders lower and its AUROC drops below 0.5
     # stratified folds keep that share and the drop is smaller, though not gone
     # the scaling is fitted on the training part of every fold
     cfg = settings()

@@ -47,7 +47,7 @@ machine = [("system", f"{platform.system()} {platform.release()}"),
            ("ram_gb", f"{ram_gb:.1f}"),
            ("free_disk_gb_at_start", f"{free_gb:.1f}")]
 
-# the data folder held 376 MB at the end of our run, we ask for 2 GB to be safe
+# the data folder held 391 MB at the end of our run, we ask for 2 GB to be safe
 if free_gb < 2:
     lb.say(STAGE, f"only {free_gb:.1f} GB free where the data go, please free some space or use --data-dir")
     sys.exit(1)
