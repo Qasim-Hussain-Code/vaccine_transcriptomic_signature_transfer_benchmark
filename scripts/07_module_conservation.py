@@ -88,7 +88,7 @@ for regime, spec in CFG["regimes"].items():
             y = lab["label"].astype(int).to_numpy()
             e = effects(X.to_numpy(dtype=float), y)
             null = shuffled_effects(X.to_numpy(dtype=float), y, lb.seed_for("module_signal", regime, coll, cohort))
-            shuffles[(regime, coll, cohort)] = null
+            shuffles[(regime, coll, cohort)] = pd.DataFrame(null, columns=X.columns)
             ms, ms_null = float(np.mean(e ** 2)), np.mean(null ** 2, axis=1)
             mx, mx_null = float(np.max(np.abs(e))), np.max(np.abs(null), axis=1)
             signal.append({"regime": regime, "collection": coll, "cohort": cohort, "role": role, "n": len(y),
@@ -110,7 +110,8 @@ for (regime, coll), grp in assoc.groupby(["regime", "collection"], sort=False):
     for cohort, g in grp.loc[grp["role"] != "source"].groupby("cohort", sort=False):
         tgt = g.set_index("module")["effect"].loc[src.index]
         rho, _ = stats.spearmanr(src, tgt)
-        null = spearman_rows(src.to_numpy(), shuffles[(regime, coll, cohort)])
+        # the shuffled effects in the module order of the source, like the observed ones
+        null = spearman_rows(src.to_numpy(), shuffles[(regime, coll, cohort)][src.index].to_numpy())
         conc.append({"regime": regime, "collection": coll, "target": cohort, "role": g["role"].iloc[0],
                      "modules": len(src), "spearman_rho": rho, "same_sign_fraction": float(np.mean(np.sign(src) == np.sign(tgt))),
                      "rho_null_sd": float(np.std(null)), "rho_null_lo": float(np.percentile(null, 2.5)),

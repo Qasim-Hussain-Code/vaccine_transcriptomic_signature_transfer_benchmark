@@ -1,6 +1,8 @@
 # settings of the analysis, read by every stage
 # the seed below drives every random step (cross validation folds, bootstrap, permutations, random modules)
 # each step makes its own seed from this one and the name of the step, so the steps do not share random numbers
+# a step that repeats an earlier one with one thing changed (the pooled models of stage 06, the new labels of stage 08)
+# takes the seed of that earlier step, so the two differ only in that one thing
 
 seed: 20261130
 
@@ -36,6 +38,8 @@ module_min_genes: 5
 # C is picked by repeated stratified cross validation on the source, on the area under the ROC curve
 cv_folds: 5
 cv_repeats: 2
+# the nested cross validation of the source models, which repeats all of the above inside every training fold
+nested_cv_repeats: 5
 module_model:
   penalty: l2
   C_grid: [0.001, 0.003, 0.01, 0.03, 0.1, 0.3, 1.0]

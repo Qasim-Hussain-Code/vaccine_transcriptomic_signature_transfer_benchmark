@@ -47,7 +47,8 @@ def run_block(task):
     out = {"perf": [], "clinical": [], "model": [], "weights": [], "pred": [], "null": [], "log": []}
 
     ################## clinical model of the source and every target, cross validated inside the cohort ##################
-    # the folds depend on the cohort and not on the regime, so the same people always get the same predictions
+    # the folds depend on the cohort and not on the regime,
+    # so a cohort with the same people in two regimes gets the same predictions in both
     clinical = {}
     for cohort in [source] + targets["cohort"].tolist():
         _, labels = lb.load_regime(cohort, regime, "btm")
@@ -104,9 +105,10 @@ def run_block(task):
                         "clinical_auroc_hi": csc["auroc_hi"], "clinical_auprc": csc["auprc"],
                         "clinical_brier": csc["brier"]})
             row.update(lb.compare_predictions(yt, p, p_clin, n_boot, lb.seed_for("compare", regime, fs, t.cohort)))
-            # the frozen score added to the clinical covariates, cross validated in the same way
+            # the frozen score added to the clinical covariates, cross validated on the same folds as the clinical model,
+            # so the two differ only by the frozen score
             both = np.column_stack([Xc.to_numpy(dtype=float), logit(p)])
-            p_comb = lb.cv_logistic(both, yt, c_clin, lb.seed_for("combined_cv", regime, fs, t.cohort))
+            p_comb = lb.cv_logistic(both, yt, c_clin, lb.seed_for("clinical_cv", t.cohort))
             comb = lb.compare_predictions(yt, p_comb, p_clin, n_boot, lb.seed_for("combined", regime, fs, t.cohort))
             row.update({"combined_auroc": lb.roc_auc_score(yt, p_comb),
                         "combined_delta_auroc": comb["delta_auroc"], "combined_delta_auroc_lo": comb["delta_auroc_lo"],

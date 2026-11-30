@@ -416,9 +416,11 @@ class SourceModel:
 
 def nested_cv_auc(X, y, kind, seed):
     # how well the model does inside the source, with C picked again inside every training fold
+    # one split into folds moves this number by up to 0.2 in cohorts this small, so the split is repeated
+    # and the AUROC of all folds of all repeats is averaged
     cfg = settings()
     y = np.asarray(y, dtype=int)
-    cv = RepeatedStratifiedKFold(n_splits=int(cfg["cv_folds"]), n_repeats=1, random_state=seed)
+    cv = RepeatedStratifiedKFold(n_splits=int(cfg["cv_folds"]), n_repeats=int(cfg["nested_cv_repeats"]), random_state=seed)
     aucs = []
     for tr, te in cv.split(X, y):
         m = SourceModel(kind, seed).fit(X.iloc[tr], y[tr])
@@ -482,6 +484,9 @@ def permutation_p(null, observed):
     # one sided p value, the share of null draws at least as large as the observed value, counting the observed one
     # an AUROC is a fraction, and two ways of working out the same fraction can differ in the last digit,
     # so a draw within 1e-9 of the observed value counts as a tie
+    # a missing observed value, for example a correlation of constant effects, gives a missing p
+    if not np.isfinite(observed):
+        return np.nan
     null = np.asarray(null, dtype=float)
     return float((1 + np.sum(null >= observed - 1e-9)) / (1 + len(null)))
 

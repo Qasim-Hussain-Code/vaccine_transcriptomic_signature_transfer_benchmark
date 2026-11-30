@@ -125,7 +125,8 @@ if __name__ == "__main__":
             lb.say(STAGE, f"{task[0]} {task[1]}: done, {time.time() - t0:.0f} s so far")
 
     res = pd.DataFrame(rows)
-    res["delong_q"] = lb.bh_adjust(res["delong_p"])
+    # each pooled arm asks its own question, so the correction runs over the 36 scores of one arm
+    res["delong_q"] = res.groupby("arm")["delong_p"].transform(lambda s: lb.bh_adjust(s.to_numpy()))
     lb.write_csv(res, "leakage_audit.csv")
     summary = res.groupby(["arm", "feature_set"]).agg(
         pairs=("inflation", "size"), mean_strict=("strict_auroc", "mean"), mean_pooled=("pooled_auroc", "mean"),

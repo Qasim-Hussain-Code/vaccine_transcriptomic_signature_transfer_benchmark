@@ -2,7 +2,7 @@
 # runs the whole benchmark one stage after the other, from the downloads to the figures
 # a finished stage is skipped on the next run, so you can stop it at any point and start it again
 # the time and peak memory of each stage go to logs/summary.tsv and the output of each stage to logs/<stage>.log
-# once the data were downloaded the whole run took 21 minutes on our laptop with --jobs 4
+# once the data were downloaded the whole run took 49 minutes on our laptop with --jobs 4
 set -euo pipefail
 
 usage() {
@@ -77,7 +77,8 @@ run_stage 02 02_prepare_cohorts
 run_stage 03 03_build_features
 
 ################## transfer, permutation null and clinical comparison ##################
-# stages 04, 06 and 08 take most of the time, this one took 6 minutes on our laptop with --jobs 4
+# stages 04 and 08 take most of the time, this one took 20 minutes on our laptop with --jobs 4
+# most of it is the nested cross validation of the gene level models
 run_stage 04 04_transfer_benchmark --jobs "$JOBS"
 
 ################## random gene modules ##################
@@ -92,7 +93,7 @@ run_stage 06 06_leakage_audit --jobs "$JOBS"
 run_stage 07 07_module_conservation
 
 ################## labels corrected for the baseline titer ##################
-# 5 minutes with --jobs 4
+# 19 minutes with --jobs 4, again mostly the nested cross validation of the gene level models
 run_stage 08 08_label_sensitivity --jobs "$JOBS"
 
 ################## detectable effects and pooled targets ##################

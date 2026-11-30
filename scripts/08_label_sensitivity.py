@@ -5,6 +5,7 @@
 # here the response value is first corrected for the baseline titer with a straight line fitted inside each cohort,
 # and the high responders are the people above the median of what is left
 # only cohorts whose baseline titer varies get new labels (CHI 2009 and the Emory cohorts), the others keep theirs
+# every random step uses the seed of the same step in stage 04, so the two runs differ only in the labels
 #
 # usage:
 #   python scripts/08_label_sensitivity.py
@@ -60,12 +61,12 @@ def run_block(task):
     ################## train on the source with the new labels ##################
     Xs, ls = lb.load_regime(source, regime, fs)
     ys = labels[source].loc[ls.index, "adjusted"].to_numpy()
-    model = lb.SourceModel(fs, lb.seed_for("adjusted_source_model", regime, fs)).fit(Xs, ys)
+    model = lb.SourceModel(fs, lb.seed_for("source_model", regime, fs)).fit(Xs, ys)
     w = model.weights()
     src = {"regime": regime, "feature_set": fs, "source": source, "n": len(ys), "n_high": int(ys.sum()),
            "labels_changed": int((labels[source].loc[ls.index, "label"] != labels[source].loc[ls.index, "adjusted"]).sum()),
            "features_nonzero": int((w.abs() > 0).sum()), "C": model.C, "cv_auroc_at_C": model.cv_auc,
-           "nested_cv_auroc": lb.nested_cv_auc(Xs, ys, fs, lb.seed_for("adjusted_nested", regime, fs))}
+           "nested_cv_auroc": lb.nested_cv_auc(Xs, ys, fs, lb.seed_for("nested", regime, fs))}
 
     ################## score the frozen model on each target ##################
     rows = []
@@ -74,9 +75,9 @@ def run_block(task):
         yt = labels[t.cohort].loc[lt.index, "adjusted"].to_numpy()
         p = model.predict(Xt)
         auc = lb.roc_auc_score(yt, p)
-        idx, n_pos = lb.boot_matrix(yt, n_boot, lb.seed_for("adjusted_bootstrap", regime, fs, t.cohort))
+        idx, n_pos = lb.boot_matrix(yt, n_boot, lb.seed_for("bootstrap", regime, fs, t.cohort))
         lo, hi = lb.percentile_ci(lb.auc_rows(p[idx], n_pos))
-        null = lb.permutation_aucs(yt, p, n_perm, lb.seed_for("adjusted_permutation", regime, fs, t.cohort))
+        null = lb.permutation_aucs(yt, p, n_perm, lb.seed_for("permutation", regime, fs, t.cohort))
         rows.append({"regime": regime, "feature_set": fs, "source": source, "target": t.cohort,
                      "target_display": t.display, "role": t.role, "order": t.order, "n": len(yt), "n_high": int(yt.sum()),
                      "labels_changed": int((labels[t.cohort].loc[lt.index, "label"] != labels[t.cohort].loc[lt.index, "adjusted"]).sum()),
