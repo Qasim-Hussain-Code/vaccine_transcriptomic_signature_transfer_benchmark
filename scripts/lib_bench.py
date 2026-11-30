@@ -454,6 +454,18 @@ def cv_logistic(X, y, C, seed):
     return p / seen
 
 
+def fitted_logistic(X, y, C):
+    # predictions of the same ridge logistic regression fitted on everybody, without cross validation
+    # with one to three covariates this flatters the model a little, while the cross validation above understates it
+    X = np.asarray(X, dtype=float)
+    y = np.asarray(y, dtype=int)
+    mu = X.mean(axis=0)
+    sd = X.std(axis=0)
+    sd[sd == 0] = 1.0
+    m = LogisticRegression(C=C, penalty="l2", solver="lbfgs", max_iter=5000).fit((X - mu) / sd, y)
+    return m.predict_proba((X - mu) / sd)[:, 1]
+
+
 ################## metrics ##################
 def boot_matrix(y, n_boot, seed):
     # stratified bootstrap, every resample keeps the number of high and low responders

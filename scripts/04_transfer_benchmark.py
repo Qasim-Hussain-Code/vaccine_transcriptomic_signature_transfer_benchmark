@@ -55,21 +55,24 @@ def run_block(task):
         X, cols = clinical_matrix(cohort, labels)
         y = labels["label"].astype(int).to_numpy()
         p_clin = lb.cv_logistic(X.to_numpy(), y, c_clin, lb.seed_for("clinical_cv", cohort)) if cols else None
-        clinical[cohort] = (p_clin, cols, X)
+        # the same model fitted on everybody, as the other bound next to the cross validated one
+        p_fit = lb.fitted_logistic(X.to_numpy(), y, c_clin) if cols else None
+        clinical[cohort] = (p_clin, cols, X, p_fit)
 
     ################## train on the source ##################
     Xs, ls = lb.load_regime(source, regime, fs)
     ys = ls["label"].astype(int).to_numpy()
     model = lb.SourceModel(fs, lb.seed_for("source_model", regime, fs)).fit(Xs, ys)
     w = model.weights()
-    p_clin_src = clinical[source][0]
+    p_clin_src, p_fit_src = clinical[source][0], clinical[source][3]
     out["model"].append({
         "regime": regime, "feature_set": fs, "source": source, "n": len(ys), "n_high": int(ys.sum()),
         "n_low": int(len(ys) - ys.sum()), "features_offered": Xs.shape[1], "features_in_model": len(w),
         "features_nonzero": int((w.abs() > 0).sum()), "C": model.C, "cv_auroc_at_C": model.cv_auc,
         "nested_cv_auroc": lb.nested_cv_auc(Xs, ys, fs, lb.seed_for("nested", regime, fs)),
         "clinical_covariates": " ".join(clinical[source][1]) or "none",
-        "clinical_cv_auroc": lb.roc_auc_score(ys, p_clin_src) if p_clin_src is not None else np.nan})
+        "clinical_cv_auroc": lb.roc_auc_score(ys, p_clin_src) if p_clin_src is not None else np.nan,
+        "clinical_fitted_auroc": lb.roc_auc_score(ys, p_fit_src) if p_fit_src is not None else np.nan})
     if fs != "genes":
         for module, value in w.items():
             out["weights"].append({"regime": regime, "feature_set": fs, "module": module, "weight": value})
@@ -94,7 +97,7 @@ def run_block(task):
                                          "auroc": null.astype("float32")}))
 
         # against the clinical model of the same people
-        p_clin, cols, Xc = clinical[t.cohort]
+        p_clin, cols, Xc, p_fit = clinical[t.cohort]
         row = {"regime": regime, "feature_set": fs, "target": t.cohort, "target_display": t.display, "role": t.role,
                "order": t.order, "n": len(yt), "clinical_covariates": " ".join(cols) or "none",
                "signature_auroc": sc["auroc"], "signature_brier": sc["brier"]}
@@ -103,7 +106,7 @@ def run_block(task):
             csc = lb.score_predictions(yt, p_clin, n_boot, lb.seed_for("bootstrap_clinical", regime, t.cohort))
             row.update({"clinical_auroc": csc["auroc"], "clinical_auroc_lo": csc["auroc_lo"],
                         "clinical_auroc_hi": csc["auroc_hi"], "clinical_auprc": csc["auprc"],
-                        "clinical_brier": csc["brier"]})
+                        "clinical_brier": csc["brier"], "clinical_fitted_auroc": lb.roc_auc_score(yt, p_fit)})
             row.update(lb.compare_predictions(yt, p, p_clin, n_boot, lb.seed_for("compare", regime, fs, t.cohort)))
             # the frozen score added to the clinical covariates, cross validated on the same folds as the clinical model,
             # so the two differ only by the frozen score

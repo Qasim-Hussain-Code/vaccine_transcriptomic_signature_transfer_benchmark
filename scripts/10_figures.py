@@ -90,6 +90,9 @@ for i, regime in enumerate(regimes):
             ax.errorbar(c["clinical_auroc"], y + offsets["clinical"],
                         xerr=[[c["clinical_auroc"] - c["clinical_auroc_lo"]], [c["clinical_auroc_hi"] - c["clinical_auroc"]]],
                         fmt="D", color=INK2, ms=4, mec="white", mew=0.8, elinewidth=1.2, capsize=0, zorder=3)
+            # the same clinical model fitted on everybody, an open diamond on the same line
+            ax.plot(c["clinical_fitted_auroc"], y + offsets["clinical"], marker="D", ls="", ms=4.2,
+                    mfc="white", mec=INK2, mew=1.0, zorder=4)
         else:
             ax.text(0.015, y + offsets["clinical"], "no clinical covariates", fontsize=6.5, color=INK2, va="center")
         needed = detect.loc[(regime, t.target), "auroc_needed"]
@@ -109,6 +112,8 @@ for i, regime in enumerate(regimes):
         ax.set_xticklabels([])
 handles = [Line2D([], [], marker=MARKER[fs], color=COLOR[fs], ls="", ms=5, label=lb.SET_NAMES[fs]) for fs in lb.FEATURE_SETS]
 handles.append(Line2D([], [], marker="D", color=INK2, ls="", ms=4.5, label="clinical model, cross validated in the target"))
+handles.append(Line2D([], [], marker="D", ls="", ms=4.5, mfc="white", mec=INK2, mew=1.0,
+                      label="clinical model fitted on everybody of the target"))
 handles.append(Line2D([], [], label="AUROC needed in that target for permutation p 0.05", **{k: v for k, v in NEEDED.items() if k != "zorder"}))
 fig.legend(handles=handles, loc="upper left", bbox_to_anchor=(0.25, 0.99), ncol=2, frameon=False, handletextpad=0.3,
            columnspacing=1.5)
