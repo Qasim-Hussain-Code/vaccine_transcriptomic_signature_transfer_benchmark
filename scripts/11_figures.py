@@ -3,7 +3,7 @@
 # every figure is a 300 dpi PNG in figures/
 #
 # usage:
-#   python scripts/10_figures.py
+#   python scripts/11_figures.py
 import os
 import sys
 
@@ -21,7 +21,7 @@ from matplotlib.patches import Patch
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lib_bench as lb
 
-STAGE = "10_figures"
+STAGE = "11_figures"
 CFG = lb.settings()
 COHORTS = lb.cohort_table()
 

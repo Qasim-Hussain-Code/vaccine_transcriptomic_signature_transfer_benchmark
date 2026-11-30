@@ -1,8 +1,9 @@
 # settings of the analysis, read by every stage
 # the seed below drives every random step (cross validation folds, bootstrap, permutations, random modules)
 # each step makes its own seed from this one and the name of the step, so the steps do not share random numbers
-# a step that repeats an earlier one with one thing changed (the pooled models of stage 06, the new labels of stage 08)
-# takes the seed of that earlier step, so the two differ only in that one thing
+# a step that repeats an earlier one with one thing changed takes the seed of that earlier step,
+# so the two differ only in that one thing
+# this holds for the pooled models of stage 06, the new labels of stage 08 and the other sources of stage 10
 
 seed: 20261130
 
@@ -11,6 +12,7 @@ seed: 20261130
 # the other regimes use the change from day 0 to that day
 # the source is the influenza cohort the models are trained on
 # day 3 is only sampled in the Emory cohorts, so the 2008 Emory cohort is the source for that day
+# stage 10 trains on each of the other influenza cohorts with enough people as well, at day 0 and day 7
 regimes:
   day0:
     day: 0
