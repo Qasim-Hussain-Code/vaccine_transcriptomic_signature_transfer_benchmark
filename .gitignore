@@ -1,0 +1,38 @@
+# everything under data/ is downloaded by stage 01 or written by a later stage
+# only the README in there is tracked
+data/*
+!data/README.md
+
+# raw downloads, in case one ends up outside data/
+*.part
+*_series_matrix.txt.gz
+*.annot.gz
+*.gene_info.gz
+*.CEL
+*.CEL.gz
+*.tar
+GSE*/
+
+# matrices and tables in between stages
+*.parquet
+*.npy
+*.npz
+
+# stage output and stamps
+# the time and memory tables and the package versions are tracked because the README quotes them
+logs/*.log
+logs/*.done
+logs/*.tmp
+
+# python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# editor and operating system files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/

@@ -1,0 +1,20 @@
+# the scripts run under bash on Linux and under Git Bash on Windows
+# bash refuses a script with CRLF line endings, so scripts, tables and text stay LF
+*                 text=auto
+*.sh              text eol=lf
+*.py              text eol=lf
+*.md              text eol=lf
+*.yaml            text eol=lf
+*.yml             text eol=lf
+*.tsv             text eol=lf
+*.csv             text eol=lf
+*.txt             text eol=lf
+.gitattributes    text eol=lf
+.gitignore        text eol=lf
+LICENSE           text eol=lf
+*.png             binary
+
+# results, logs and figures are written by the pipeline, keep them out of the language statistics
+results/**        linguist-generated=true
+logs/**           linguist-generated=true
+figures/**        linguist-generated=true
