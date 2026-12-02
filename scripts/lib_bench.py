@@ -25,7 +25,8 @@ RESULTS_DIR = os.path.join(REPO_DIR, "results")
 FIGURES_DIR = os.path.join(REPO_DIR, "figures")
 LOG_DIR = os.path.join(REPO_DIR, "logs")
 
-# the data folder can sit outside the repository, run_all.sh --data-dir sets VTSB_DATA_DIR for that
+# the data folder can also sit outside the repository
+# run_all.sh --data-dir sets VTSB_DATA_DIR for that
 DATA_DIR = os.environ.get("VTSB_DATA_DIR") or os.path.join(REPO_DIR, "data")
 DOWNLOAD_DIR = os.path.join(DATA_DIR, "download")
 PROCESSED_DIR = os.path.join(DATA_DIR, "processed")
@@ -65,7 +66,8 @@ def say(stage, text):
 
 
 def seed_for(*parts):
-    # every random step gets its own seed, made from the seed in config/analysis.yaml and the name of the step
+    # every random step gets its own seed
+    # we make it from the seed in config/analysis.yaml and the name of the step
     key = "|".join(str(p) for p in parts)
     return (int(settings()["seed"]) + zlib.crc32(key.encode("utf-8"))) % (2 ** 31 - 1)
 
@@ -105,7 +107,8 @@ def read_json(path):
 
 ################## GEO files ##################
 def sample_records(lines):
-    # one row per sample, each characteristic becomes a column named after the text before its colon
+    # one row per sample
+    # each characteristic becomes a column, named after the text before its colon
     rows = {}
     n_char = 0
     for line in lines:
@@ -130,7 +133,8 @@ def sample_records(lines):
 
 
 def read_series_matrix(path):
-    # the sample records come first, then the expression table between two marker lines
+    # the sample records come first
+    # the expression table follows, between two marker lines
     head = []
     table_line = None
     with gzip.open(path, "rt", encoding="utf-8", errors="replace") as fh:
@@ -171,8 +175,8 @@ class GeneMap:
         self.id2sym = dict(zip(gi["GeneID"], gi["Symbol"]))
         n_sym = gi["Symbol"].value_counts()
         self.sym2id = {s: g for g, s in zip(gi["GeneID"], gi["Symbol"]) if n_sym[s] == 1}
-        # a few symbols, HBD for one, belong to a protein coding gene and to a placeholder entry
-        # there we take the protein coding gene when it is the only one
+        # HBD and a few other symbols belong to a protein coding gene and to a placeholder entry
+        # for those we take the protein coding gene, when there is only one
         coding = gi.loc[gi["Symbol"].map(n_sym) > 1]
         coding = coding.loc[coding["type_of_gene"] == "protein-coding"]
         for s, grp in coding.groupby("Symbol"):
@@ -192,6 +196,7 @@ class GeneMap:
         return self.syn2id.get(sym)
 
     def resolve(self, gene_id=None, symbol=None):
+        # the gene id when it is still current, the symbol otherwise
         if gene_id and gene_id in self.id2sym:
             return gene_id
         if symbol:
@@ -213,7 +218,7 @@ def probes_to_genes(annot, genes):
 
 
 def unigene_to_genes(path, probe_ids, genes):
-    # the yellow fever platform names its probe sets after UniGene clusters (Hs.100043_at)
+    # the yellow fever platform names its probe sets after UniGene clusters, for example Hs.100043_at
     # NCBI keeps the last UniGene to gene table in its archive
     tab = pd.read_csv(path, sep="\t", dtype=str)
     tab.columns = ["GeneID", "UniGene"]
@@ -229,7 +234,8 @@ def unigene_to_genes(path, probe_ids, genes):
 
 
 def collapse_probes(expr, probe_map):
-    # a gene is the mean of its probes inside each sample, so no other sample is used
+    # a gene is the mean of its probes inside each sample
+    # no other sample is used
     keep = expr.index.intersection(probe_map.index)
     e = expr.loc[keep]
     return e.groupby(probe_map.loc[keep].values).mean()
@@ -237,7 +243,9 @@ def collapse_probes(expr, probe_map):
 
 ################## gene sets ##################
 def read_btm(path):
-    # the module file is python source, we read the literals in it with ast and never run it
+    # the module file is python source
+    # we read the literals in it with ast and never run it
+    # the modules are the largest dictionary in the file
     with open(path, encoding="utf-8") as fh:
         tree = ast.parse(fh.read())
     best = None
@@ -250,6 +258,7 @@ def read_btm(path):
 
 
 def read_gmt(path):
+    # one gene set per line, its name first, then a description, then the genes
     out = {}
     with open(path, encoding="utf-8") as fh:
         for line in fh:
@@ -260,6 +269,7 @@ def read_gmt(path):
 
 
 def sets_to_ids(sets, genes):
+    # gene symbols to current gene ids, the symbols we cannot place are dropped
     out = {}
     for name, members in sets.items():
         ids = {genes.from_symbol(s) for s in members}
@@ -269,8 +279,9 @@ def sets_to_ids(sets, genes):
 
 ################## scores inside one sample ##################
 def rank_normal(values):
-    # genes are ranked inside each sample (column) and the ranks turned into normal scores
-    # this uses nothing but the sample itself, so it is the same on any platform and in any cohort
+    # rank the genes inside each sample (column) and turn the ranks into normal scores
+    # nothing but the sample itself is used
+    # so the scores of a sample do not depend on the other samples or cohorts
     r = stats.rankdata(values, axis=0, method="average")
     return stats.norm.ppf((r - 0.5) / values.shape[0])
 
@@ -303,13 +314,15 @@ def quantile_normalize(values):
 
 def combat(values, batch, covariates=None, max_iter=1000, tol=1e-4):
     # parametric empirical Bayes ComBat (Johnson, Li and Rabinovic 2007), written out in numpy
-    # values are genes by samples and batch has one label per sample
-    # the effect of the covariates is kept, it is taken out before the batch effect is estimated and put back afterwards
+    # values are genes by samples, and batch has one label per sample
+    # the effect of the covariates is kept
+    # we take it out before the batch effect is estimated and put it back afterwards
     y = np.asarray(values, dtype=float)
     batch = np.asarray(batch)
     levels = list(dict.fromkeys(batch.tolist()))
     design_b = np.column_stack([(batch == b).astype(float) for b in levels])
     design = design_b if covariates is None else np.column_stack([design_b, np.asarray(covariates, dtype=float)])
+    # standardize every gene with its mean and pooled variance from a fit of batch and covariates
     n = y.shape[1]
     n_b = design_b.sum(axis=0)
     beta = np.linalg.lstsq(design, y.T, rcond=None)[0]
@@ -332,6 +345,7 @@ def combat(values, batch, covariates=None, max_iter=1000, tol=1e-4):
     a_prior = (2 * v + m ** 2) / v
     b_prior = (m * v + m ** 3) / v
 
+    # shrink the batch effects of every batch towards its priors, until the estimates stop changing
     out = s.copy()
     for i, b in enumerate(levels):
         cols = batch == b
@@ -347,6 +361,7 @@ def combat(values, batch, covariates=None, max_iter=1000, tol=1e-4):
             if change < tol:
                 break
         out[:, cols] = (sb - g_old[:, None]) / np.sqrt(d_old)[:, None]
+    # back to the scale of the data, genes without any variance stay as they were
     out = out * sd[:, None] + stand
     out[~ok] = y[~ok]
     return out
@@ -355,7 +370,8 @@ def combat(values, batch, covariates=None, max_iter=1000, tol=1e-4):
 ################## models ##################
 class SourceModel:
     # logistic regression trained on the source cohort only
-    # the scaling, the gene filter and C all come from the source, the target is never looked at
+    # the scaling, the gene filter and C all come from the source
+    # the target is never looked at
     def __init__(self, kind, seed):
         cfg = settings()
         self.kind = kind
@@ -365,6 +381,7 @@ class SourceModel:
         self.repeats = int(cfg["cv_repeats"])
 
     def make(self, C):
+        # the penalty comes from config/analysis.yaml, elastic net for the genes and ridge for the module scores
         if self.spec["penalty"] == "elasticnet":
             return LogisticRegression(C=C, penalty="elasticnet", l1_ratio=float(self.spec["l1_ratio"]),
                                       solver="saga", max_iter=int(self.spec["max_iter"]), random_state=self.seed)
@@ -388,10 +405,11 @@ class SourceModel:
         return self
 
     def choose_C(self, xs, y):
-        # mean AUROC over repeated stratified folds of the source
+        # pick C by the mean AUROC over repeated stratified folds of the source
         # when two values of C score the same, argmax keeps the first, which is the stronger penalty
-        # the scaling and the gene filter were fitted on the whole source before the folds, which needs no labels
-        # but makes cv_auroc_at_C a little optimistic, the nested cross validation below redoes both in every fold
+        # the scaling and the gene filter were fitted on the whole source before the folds
+        # they use no labels, but they still make cv_auroc_at_C a little optimistic
+        # the nested cross validation below fits both again inside every fold
         grid = [float(c) for c in self.spec["C_grid"]]
         cv = RepeatedStratifiedKFold(n_splits=self.folds, n_repeats=self.repeats, random_state=self.seed)
         splits = list(cv.split(xs, y))
@@ -406,6 +424,7 @@ class SourceModel:
         return grid[best], scores[best]
 
     def predict(self, X):
+        # the frozen model on new people, with the genes, means and spreads of the source
         x = X[self.columns].to_numpy(dtype=float)
         return self.model.predict_proba((x - self.mean) / self.sd)[:, 1]
 
@@ -416,8 +435,8 @@ class SourceModel:
 
 def nested_cv_auc(X, y, kind, seed):
     # how well the model does inside the source, with C picked again inside every training fold
-    # one split into folds moves this number by up to 0.2 in cohorts this small, so the split is repeated
-    # and the AUROC of all folds of all repeats is averaged
+    # in cohorts this small one split into folds gives a noisy number
+    # so we repeat the split and average the AUROC over all folds of all repeats
     cfg = settings()
     y = np.asarray(y, dtype=int)
     cv = RepeatedStratifiedKFold(n_splits=int(cfg["cv_folds"]), n_repeats=int(cfg["nested_cv_repeats"]), random_state=seed)
@@ -430,12 +449,12 @@ def nested_cv_auc(X, y, kind, seed):
 
 def cv_logistic(X, y, C, seed):
     # cross validated predictions of a ridge logistic regression, one per person
-    # every person is predicted once in each repeat of stratified folds, by a model that never saw them,
-    # and the predictions of the repeats are averaged
+    # in each repeat of stratified folds every person is predicted once, by a model that never saw them
+    # the predictions of the repeats are then averaged
     # we do not use leave one out here
-    # taking out one high responder lowers the share of high responders in the training data,
-    # so a weak model scores high responders lower and its AUROC drops below 0.5
-    # stratified folds keep that share and the drop is smaller, though not gone
+    # leaving out a high responder lowers the share of high responders in the training data
+    # a weak model then scores that person lower, and its AUROC drops below 0.5
+    # stratified folds keep that share, so the drop is smaller, though it is still there
     # the scaling is fitted on the training part of every fold
     cfg = settings()
     X = np.asarray(X, dtype=float)
@@ -456,7 +475,8 @@ def cv_logistic(X, y, C, seed):
 
 def fitted_logistic(X, y, C):
     # predictions of the same ridge logistic regression fitted on everybody, without cross validation
-    # with one to three covariates this flatters the model a little, while the cross validation above understates it
+    # with one to three covariates this flatters the model a little
+    # the cross validation above goes the other way and understates it
     X = np.asarray(X, dtype=float)
     y = np.asarray(y, dtype=int)
     mu = X.mean(axis=0)
@@ -469,7 +489,7 @@ def fitted_logistic(X, y, C):
 ################## metrics ##################
 def boot_matrix(y, n_boot, seed):
     # stratified bootstrap, every resample keeps the number of high and low responders
-    # high responders fill the first columns, which the AUROC below relies on
+    # the high responders fill the first columns, and auc_rows below relies on that
     rng = np.random.default_rng(seed)
     pos = np.flatnonzero(y == 1)
     neg = np.flatnonzero(y == 0)
@@ -477,7 +497,8 @@ def boot_matrix(y, n_boot, seed):
 
 
 def auc_rows(scores, n_pos):
-    # AUROC of every row at once, through the rank sum of the high responders in the first n_pos columns
+    # AUROC of every row at once
+    # it comes from the rank sum of the high responders, who sit in the first n_pos columns
     r = stats.rankdata(scores, axis=1)
     n_neg = scores.shape[1] - n_pos
     return (r[:, :n_pos].sum(axis=1) - n_pos * (n_pos + 1) / 2.0) / (n_pos * n_neg)
@@ -494,10 +515,12 @@ def permutation_aucs(y, p, n_perm, seed):
 
 
 def permutation_p(null, observed):
-    # one sided p value, the share of null draws at least as large as the observed value, counting the observed one
-    # an AUROC is a fraction, and two ways of working out the same fraction can differ in the last digit,
+    # one sided p value, the share of null draws at least as large as the observed value
+    # the observed value counts as one of the draws
+    # two ways of working out the same AUROC can differ in the last digit
     # so a draw within 1e-9 of the observed value counts as a tie
-    # a missing observed value, for example a correlation of constant effects, gives a missing p
+    # a missing observed value gives a missing p
+    # this happens, for example, with the correlation of effects that are all equal
     if not np.isfinite(observed):
         return np.nan
     null = np.asarray(null, dtype=float)
@@ -505,11 +528,13 @@ def permutation_p(null, observed):
 
 
 def percentile_ci(values):
+    # the 2.5 and 97.5 percentiles, a 95% interval
     lo, hi = np.percentile(values, [2.5, 97.5])
     return float(lo), float(hi)
 
 
 def score_predictions(y, p, n_boot, seed):
+    # AUROC, AUPRC and Brier score, each with a 95% interval from the stratified bootstrap
     y = np.asarray(y, dtype=int)
     p = np.asarray(p, dtype=float)
     idx, n_pos = boot_matrix(y, n_boot, seed)
@@ -543,6 +568,7 @@ def compare_predictions(y, p_a, p_b, n_boot, seed):
 
 
 def midrank(x):
+    # ranks from 1 up, tied values share the mean of their ranks
     order = np.argsort(x, kind="mergesort")
     xs = x[order]
     n = len(x)
@@ -560,7 +586,8 @@ def midrank(x):
 
 
 def delong(y, preds):
-    # fast DeLong (Sun and Xu 2014), AUROCs of several predictions on the same subjects and their covariance
+    # fast DeLong (Sun and Xu 2014)
+    # the AUROCs of several predictions on the same subjects, and their covariance
     y = np.asarray(y, dtype=int)
     pos = y == 1
     m = int(pos.sum())
@@ -583,8 +610,10 @@ def delong(y, preds):
 
 
 def delong_paired_p(y, p_a, p_b):
+    # two sided p value for the difference between two AUROCs on the same subjects
     aucs, cov = delong(y, [p_a, p_b])
     var = cov[0, 0] + cov[1, 1] - 2 * cov[0, 1]
+    # when the difference has no variance there is nothing to test
     if not np.isfinite(var) or var <= 1e-15:
         return np.nan
     z = (aucs[0] - aucs[1]) / np.sqrt(var)
@@ -614,6 +643,7 @@ def feature_path(cohort, name):
 
 
 def load_regime(cohort, regime, feature_set):
+    # features and labels of one cohort in one regime, with the subjects in the same order
     labels = pd.read_csv(feature_path(cohort, f"{regime}_labels.csv"), dtype={"subject": str}).set_index("subject")
     X = pd.read_parquet(feature_path(cohort, f"{regime}_{feature_set}.parquet"))
     X.index = X.index.astype(str)
@@ -621,8 +651,9 @@ def load_regime(cohort, regime, feature_set):
 
 
 def subject_features(scores, samples, subjects, day):
-    # scores are features by sample keys, the result has one row per subject
-    # day 0 gives the score before vaccination, a later day the change from day 0
+    # scores has one row per feature and one column per sample key
+    # the result has one row per subject
+    # day 0 gives the score before vaccination, a later day gives the change from day 0
     by_key = samples.set_index(["subject", "day"])["sample_key"]
     k0 = [by_key[(s, 0)] for s in subjects]
     base = scores[k0].to_numpy().T

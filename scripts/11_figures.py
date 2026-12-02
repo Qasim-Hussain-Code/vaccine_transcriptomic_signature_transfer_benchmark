@@ -26,8 +26,8 @@ CFG = lb.settings()
 COHORTS = lb.cohort_table()
 
 ################## style ##################
-# three categorical colours that pass the colour blindness checks as a set, each with its own marker shape
-# orange and aqua are light on white, so the shapes and the legend carry the identity as well
+# three colours that stay apart for colour blind readers, each with its own marker shape
+# orange and aqua are light on white, so the shapes and the legend tell the sets apart as well
 COLOR = {"btm": "#257de0", "hallmark": "#f47230", "genes": "#00b894"}
 MARKER = {"btm": "o", "hallmark": "s", "genes": "^"}
 INK, INK2, GRID, AXIS, NEUTRAL = "#191919", "#666666", "#e7e7e7", "#c2c2c2", "#9a9a9a"
@@ -56,6 +56,7 @@ def read(name):
     return pd.read_csv(os.path.join(lb.RESULTS_DIR, name))
 
 
+################## tables ##################
 perf = read("transfer_performance.csv")
 clin = read("clinical_comparison.csv")
 models = read("source_models.csv")
@@ -65,6 +66,7 @@ regimes = [r for r in CFG["regimes"] if r in set(perf["regime"])]
 NEEDED = dict(color=INK, lw=1.0, ls=(0, (2.2, 1.6)), zorder=2)
 
 ################## figure 1, transfer forest plot ##################
+# one row per target, a marker for each feature set and the clinical model at the bottom of the row
 offsets = {"btm": 0.27, "hallmark": 0.09, "genes": -0.09, "clinical": -0.27}
 rows_per = {r: perf.loc[perf["regime"] == r, "target"].nunique() for r in regimes}
 fig = plt.figure(figsize=(7.2, 1.5 + 0.5 * sum(rows_per.values()) + 0.35 * len(regimes)))
@@ -122,6 +124,7 @@ save(fig, "fig1_transfer_forest.png")
 ################## figure 2, positive and negative controls ##################
 perm = pd.read_parquet(os.path.join(lb.NULLS_DIR, "permutation_null.parquet"))
 rand = pd.read_parquet(os.path.join(lb.NULLS_DIR, "random_module_null.parquet"))
+# the observed scores of the two kinds of target, then the draws of the two nulls
 groups = [("Influenza\npositive controls", "observed", perf.loc[perf["role"] == "positive_control"]),
           ("Heterologous\ntargets", "observed", perf.loc[perf["role"] == "heterologous"]),
           ("Random gene\nmodules (null)", "null", rand),
@@ -165,7 +168,7 @@ handles += [Line2D([], [], color=INK, lw=1.6, label="median"),
 fig.legend(handles=handles, loc="upper left", bbox_to_anchor=(0.11, 0.995), ncol=3, frameon=False, handletextpad=0.3)
 
 # the mean over the influenza targets and over the heterologous targets of each regime
-# the gray bar behind each mean is the 2.5 to 97.5 percentile of the same mean under shuffled labels
+# the grey bar behind each mean is the 2.5 to 97.5 percentile of the same mean under shuffled labels
 pool = read("pooled_transfer.csv")
 groups = pool.drop_duplicates(["regime", "role"])[["regime", "role", "n_targets", "subjects"]].reset_index(drop=True)
 ROLE_NAME = {"positive_control": "Influenza targets", "heterologous": "Heterologous targets"}
@@ -239,6 +242,7 @@ save(fig, "fig3_leakage_audit.png")
 ################## figure 4, module effects across cohorts ##################
 mc = read("module_conservation.csv")
 show = [r for r in ["day0", "day7"] if r in set(mc["regime"])]
+# the 10 BTM modules and 5 Hallmark sets with the largest absolute weights in each regime
 n_top = {"btm": 10, "hallmark": 5}
 diverging = LinearSegmentedColormap.from_list("blue_gray_red", ["#0f4a96", "#6aabf1", "#efefef", "#f29a9a", "#b42d2e"])
 
@@ -247,7 +251,8 @@ TAG = {"btm": "BTM", "hallmark": "Hallmark"}
 
 
 def module_label(coll, name, width=44):
-    # Hallmark names lose their prefix and underscores, long BTM names keep their start and the module id
+    # Hallmark names lose their prefix and underscores
+    # long BTM names keep their start and the module id
     if coll == "hallmark":
         name = name.replace("HALLMARK_", "").replace("_", " ")
     if len(name) > width:

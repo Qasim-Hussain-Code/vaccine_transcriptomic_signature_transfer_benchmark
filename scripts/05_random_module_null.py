@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-# negative control B, random gene modules of the same sizes as the curated ones
-# each draw replaces every BTM module (or Hallmark pathway) by random genes of the universe, one draw per seed,
-# then trains and scores exactly like stage 04, so the curated sets can be set against what any gene sets give
+# swap the curated gene sets for random gene modules of the same sizes, as a null for the curated sets
+# each draw replaces every BTM module and every Hallmark pathway by the same number of random genes of the universe
+# then it trains and scores them like stage 04
+# this shows what any gene sets of these sizes give
 #
 # usage:
 #   python scripts/05_random_module_null.py
@@ -45,7 +46,8 @@ def load_data():
 
 
 def random_matrix(sizes, rng, n_genes):
-    # one random set of genes per curated module, of the same size, drawn without replacement inside the set
+    # one random gene set per curated module, of the same size
+    # a gene is drawn at most once inside a set
     rows, cols, vals = [], [], []
     for r, size in enumerate(sizes):
         hit = rng.choice(n_genes, size=size, replace=False)
@@ -56,11 +58,14 @@ def random_matrix(sizes, rng, n_genes):
 
 
 def run_draw(draw):
+    # one draw for both collections, scored in every regime and target
+    # with one process the data are read here, on the first draw
     if not DATA:
         load_data()
     cfg = lb.settings()
     rows = []
     for coll in COLLECTIONS:
+        # the seed comes from the collection and the draw, so a draw gives the same genes in any process
         rng = np.random.default_rng(lb.seed_for("random_modules", coll, draw))
         m = random_matrix([len(v) for v in DATA["modules"][coll].values()], rng, len(DATA["universe"]))
         names = [f"random_{i + 1}" for i in range(m.shape[0])]
@@ -111,7 +116,7 @@ if __name__ == "__main__":
         lb.write_parquet(null, null_path)
 
     ################## curated sets against the random ones ##################
-    # the curated AUROC is worked out again from the predictions of stage 04,
+    # we work out the curated AUROC again from the predictions of stage 04
     # its table rounds to four digits, and a rounded value would split the random draws that tie with it
     perf = pd.read_csv(os.path.join(lb.RESULTS_DIR, "transfer_performance.csv"))
     pred = pd.read_csv(os.path.join(lb.PREDICTIONS_DIR, "transfer_predictions.csv"), dtype={"subject": str})

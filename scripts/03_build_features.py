@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # build the features every model uses, one table per cohort, regime and feature set
-# the scores are made inside each sample (ranks turned into normal scores), so no cohort borrows anything from another
+# the scores are made inside each sample, from ranks turned into normal scores
+# so no cohort borrows anything from another
 # the change from day 0 is the score on the later day minus the score on day 0 of the same person
 #
 # usage:
@@ -23,6 +24,7 @@ CLINICAL_COLUMNS = {"age": "age", "sex": "sex", "baseline_titer": "baseline_tite
 
 
 def load_cohort(cohort):
+    # expression, samples and subjects of one cohort, as stage 02 wrote them
     folder = os.path.join(lb.PROCESSED_DIR, cohort)
     expr = pd.read_parquet(os.path.join(folder, "expression.parquet"))
     expr.index = expr.index.astype(str)
@@ -41,15 +43,18 @@ for regime, spec in CFG["regimes"].items():
         labelled = subjects.index[subjects["label"].notna()]
         on_day0 = set(samples.loc[samples["day"] == 0, "subject"])
         on_day = set(samples.loc[samples["day"] == day, "subject"])
+        # a person counts when they have a label and samples on day 0 and on the day of the regime
         keep = sorted(s for s in labelled if s in on_day0 and s in on_day)
         lab = subjects.loc[keep, "label"]
         n_high, n_low = int((lab == 1).sum()), int((lab == 0).sum())
+        # in each regime a cohort is the source, an influenza target or a target after another vaccine
         if cohort == spec["source"]:
             role = "source"
         elif cfg["vaccine_group"] == "influenza":
             role = "positive_control"
         else:
             role = "heterologous"
+        # a cohort is scored when it has samples on that day and at least min_per_class people in each class
         if not on_day:
             why = f"no samples on day {day}"
         elif min(n_high, n_low) < MIN_CLASS:
@@ -61,6 +66,7 @@ for regime, spec in CFG["regimes"].items():
                      "n": len(keep), "n_high": n_high, "n_low": n_low, "evaluable": why == "", "not_scored_because": why,
                      "subjects": " ".join(keep)})
 table = pd.DataFrame(rows)
+# every regime needs a source we can train on
 for regime, spec in CFG["regimes"].items():
     src = table.loc[(table["regime"] == regime) & (table["role"] == "source")].iloc[0]
     if not src["evaluable"]:
@@ -81,6 +87,7 @@ for cohort in COHORTS:
 universe = sorted(universe, key=int)
 lb.say(STAGE, f"{len(universe)} genes are measured in all {len(taking_part)} cohorts that take part")
 
+# the universe goes to data/features/universe.csv, with the gene symbols
 genes = lb.GeneMap(lb.download_file("Homo_sapiens.gene_info.gz"))
 os.makedirs(lb.FEATURES_DIR, exist_ok=True)
 pd.DataFrame({"gene_id": universe, "symbol": [genes.id2sym[g] for g in universe]}).to_csv(
@@ -94,6 +101,7 @@ raw_sets = {"btm": lb.read_btm(lb.download_file("btm2013.py.txt")),
 in_universe = set(universe)
 modules = {}
 coverage = []
+# a gene set is kept when at least module_min_genes of its genes are in the universe
 for name, sets in raw_sets.items():
     mapped = lb.sets_to_ids(sets, genes)
     kept = {}
@@ -110,6 +118,7 @@ for name, sets in raw_sets.items():
 
 ################## scores of every sample ##################
 mats = {name: lb.module_matrix(m, universe) for name, m in modules.items()}
+# rank normal scores of the universe genes in every sample, then the mean of every module
 for cohort in taking_part:
     expr, samples, subjects = data[cohort]
     keys = samples["sample_key"].tolist()

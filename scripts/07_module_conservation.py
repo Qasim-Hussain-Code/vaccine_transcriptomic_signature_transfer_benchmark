@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-# how each module relates to the response inside every cohort, and whether that direction is the same as in the source
-# the effect is the rank biserial correlation, 2 * AUROC - 1, so 0 is no relation and the sign gives the direction
-# this stage looks at the target labels on purpose, it describes the cohorts and is not part of the frozen transfer
-# the one exception is the last table, where the single strongest module of the source is scored in the targets
+# work out how each module relates to the response inside every cohort
+# and whether that direction is the same as in the source
+# the effect is the rank biserial correlation, 2 * AUROC - 1
+# 0 means no relation, and the sign gives the direction
+# this stage looks at the target labels on purpose
+# it describes the cohorts and is not part of the frozen transfer
+# the one exception is the last table, where the strongest single module of the source is scored, frozen, in the targets
 #
 # usage:
 #   python scripts/07_module_conservation.py
@@ -22,7 +25,7 @@ CFG = lb.settings()
 COLLECTIONS = ["btm", "hallmark"]
 N_PERM = int(CFG["permutations"])
 N_BOOT = int(CFG["bootstrap"])
-# the modules with the largest source weights that go into the conservation table
+# how many of the modules with the largest source weights go into the conservation table
 TOP = 15
 
 
@@ -58,6 +61,7 @@ def spearman_rows(a, B):
     return (rb * ra).mean(axis=1)
 
 
+# the scored pairs, and the module weights of the source models of stage 04
 pairs = lb.scored_pairs()
 weights = pd.read_csv(os.path.join(lb.RESULTS_DIR, "module_weights.csv"))
 
@@ -77,8 +81,9 @@ lb.write_csv(assoc, "module_associations.csv")
 
 ################## how much the modules relate to the label inside each cohort ##################
 # two summaries over all modules, each set against 1,000 shuffles of the labels of that cohort
-# the mean squared effect picks up many weak relations, the largest absolute effect one strong module
-# the shuffles are kept, so the agreement with the source below can use them as well
+# the mean squared effect picks up many weak relations
+# the largest absolute effect picks up one strong module
+# we keep the shuffles, so the agreement with the source below can use them as well
 signal, shuffles = [], {}
 for regime, spec in CFG["regimes"].items():
     here = [(spec["source"], "source")] + [(t.cohort, t.role) for t in pairs.loc[pairs["regime"] == regime].itertuples()]
@@ -103,7 +108,8 @@ signal["max_abs_q"] = lb.bh_adjust(signal["max_abs_p"])
 lb.write_csv(signal, "module_signal.csv")
 
 ################## agreement with the source over all modules ##################
-# the modules overlap and move together, so the correlation is set against the same shuffles of the target labels
+# the modules overlap and move together, so the usual test of a correlation would be too optimistic
+# we set it against the same shuffles of the target labels instead
 conc = []
 for (regime, coll), grp in assoc.groupby(["regime", "collection"], sort=False):
     src = grp.loc[grp["role"] == "source"].set_index("module")["effect"]
@@ -124,8 +130,8 @@ lb.write_csv(conc, "module_concordance.csv")
 ################## the top source modules, conserved or not ##################
 # the rows are the modules with the largest absolute weights in the source model
 # a module counts as conserved when its effect has the same sign as in the source in every scored target of the regime
-# the sign of the effect is used, not the sign of the weight, because next to other modules a weight can point
-# the other way from the module's own relation to the response in the source
+# we use the sign of the effect and not the sign of the weight
+# next to the other modules of the model, a weight can point the other way from the module's own effect in the source
 out = []
 for (regime, coll), w in weights.groupby(["regime", "feature_set"], sort=False):
     top = w.loc[w["abs_rank"] <= TOP].sort_values("abs_rank")
@@ -147,7 +153,8 @@ lb.write_csv(pd.DataFrame(out), "module_conservation.csv")
 
 ################## the simplest signature, one module ##################
 # the module with the largest absolute effect in the source, scored in each target with the sign it had in the source
-# nothing but the source picks the module and its sign, so this is a frozen transfer like the models of stage 04
+# only the source picks the module and its sign
+# so this is a frozen transfer, like the models of stage 04
 single = []
 for (regime, coll), grp in assoc.groupby(["regime", "collection"], sort=False):
     src = grp.loc[grp["role"] == "source"].set_index("module")["effect"]

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # check that python and the packages are there, then write their versions and this machine to logs/
-# this takes a second or two
+# this takes a few seconds
 #
 # usage:
 #   python scripts/00_check_environment.py
@@ -47,11 +47,13 @@ machine = [("system", f"{platform.system()} {platform.release()}"),
            ("ram_gb", f"{ram_gb:.1f}"),
            ("free_disk_gb_at_start", f"{free_gb:.1f}")]
 
-# the data folder held 391 MB at the end of our run, we ask for 2 GB to be safe
+# the data folder held 391 MB at the end of our run
+# we ask for 2 GB to be safe
 if free_gb < 2:
     lb.say(STAGE, f"only {free_gb:.1f} GB free where the data go, please free some space or use --data-dir")
     sys.exit(1)
 
+################## versions and this machine to logs/ ##################
 with open(os.path.join(lb.LOG_DIR, "versions.tsv"), "w", encoding="utf-8", newline="\n") as fh:
     fh.write("package\tversion\n")
     for name, version in rows:

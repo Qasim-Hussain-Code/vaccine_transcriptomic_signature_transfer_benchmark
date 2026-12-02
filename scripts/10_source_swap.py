@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 # train the signatures on each influenza cohort in turn and score them, frozen, on the other influenza cohorts
-# at day 0 and day 7 stage 04 trains on CHI 2009 only, a cohort that also got the pandemic H1N1 vaccine
-# and had its titers measured on day 70, so a failed positive control there could come from that one cohort
-# here every influenza cohort with enough people takes a turn as the source at those two days,
-# the only regimes where more than one influenza cohort has enough people
-# every random step uses the seed of the same step in stages 04 and 09,
-# so with CHI 2009 as the source we get their numbers back, and we check that we do
+# at day 0 and day 7 stage 04 trains on CHI 2009 only
+# that cohort also got the pandemic H1N1 vaccine and had its titers measured on day 70
+# so a failed positive control there could come from that one cohort
+# here every influenza cohort with enough people takes a turn as the source at day 0 and day 7
+# these are the only regimes where more than one influenza cohort has enough people
+# every random step uses the seed of the same step in stages 04 and 09
+# so with CHI 2009 as the source we should get their numbers back, and we check that we do
 #
 # usage:
 #   python scripts/10_source_swap.py
@@ -37,7 +38,8 @@ def influenza_cohorts(regime):
 
 
 def fits_at_limit(caught):
-    # python prints a warning only once for each place in the code that raises it, so we count them ourselves
+    # python prints a warning only once for each place in the code that raises it
+    # so we count the convergence warnings ourselves
     # any other warning is printed again, every time it comes up
     n = 0
     for w in caught:
@@ -58,10 +60,10 @@ def run_block(task):
     main = source == cfg["regimes"][regime]["source"]
 
     ################## train on this source ##################
-    # a fit that does not converge gives a warning, and we count those fits,
-    # once for the source model with its choice of C and once for the nested cross validation
-    # the elastic net only gives it when a fit reaches its iteration limit,
-    # the ridge models also when their line search fails
+    # a fit that does not converge gives a warning, and we count those fits
+    # once for the source model with its choice of C, and once for the nested cross validation
+    # the elastic net only warns when a fit reaches its iteration limit
+    # the ridge models also warn when their line search fails
     Xs, ls = lb.load_regime(source, regime, fs)
     ys = ls["label"].astype(int).to_numpy()
     with warnings.catch_warnings(record=True) as caught:
@@ -154,7 +156,8 @@ if __name__ == "__main__":
     mine_src = src.loc[src["main_source"]].merge(models, on=["regime", "feature_set"], suffixes=("", "_04"))
     mine_pool = src.loc[src["main_source"]].merge(pooled.loc[pooled["role"] == "positive_control"],
                                                   on=["regime", "feature_set"], suffixes=("", "_09"))
-    # there must be rows to compare, empty tables would pass every check below
+    # there must be rows to compare
+    # empty tables would pass every check below
     n_main, n_main_src = int(res["main_source"].sum()), int(src["main_source"].sum())
     checks = [n_main > 0, n_main_src > 0, len(mine) == n_main, len(mine_src) == len(mine_pool) == n_main_src]
     checks += [same_as_table(mine[c], mine[c + "_04"]) for c in ["auroc", "auroc_lo", "auroc_hi", "perm_p"]]

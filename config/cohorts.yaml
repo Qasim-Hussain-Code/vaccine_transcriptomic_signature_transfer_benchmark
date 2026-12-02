@@ -1,10 +1,12 @@
 # cohorts of the benchmark and the candidates that were left out
 # every accession was checked against GEO on 30 November 2026
-# scripts/02_prepare_cohorts.py counts the samples and subjects again and stops if GEO has changed
+# scripts/02_prepare_cohorts.py counts the samples and subjects again and stops if the numbers differ
 #
-# the response label is the same idea in every cohort
+# in most cohorts the response label comes from a median split
 # a subject is a high responder (1) when the response value is strictly above the median of the cohort
 # subjects at the median or below are low responders (0)
+# the Yale cohorts use the responder groups of the authors instead
+# and the yellow fever cohort splits at the median inside each of its two trials
 # titers reported as "<x" are set to half of x before any fold change is taken
 
 cohorts:

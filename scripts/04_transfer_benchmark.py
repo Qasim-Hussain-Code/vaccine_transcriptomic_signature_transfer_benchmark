@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-# train each signature on the influenza source of a regime and score it, frozen, on every other cohort
-# for each source and target pair we report AUROC, AUPRC and Brier score with bootstrap intervals,
-# the label permutation null of the target and the comparison with a clinical model of the target
+# train each signature on the influenza source of a regime
+# then score it, frozen, on every other cohort that can be scored in that regime
+# for each source and target pair we report AUROC, AUPRC and Brier score with bootstrap intervals
+# next to them go the label permutation null of the target and a comparison with a clinical model of the target
 #
 # usage:
 #   python scripts/04_transfer_benchmark.py
@@ -23,20 +24,23 @@ CLINICAL_COLUMNS = {"age": "age", "sex": "sex", "baseline_titer": "baseline_tite
 
 
 def clinical_matrix(cohort, labels):
-    # the covariates of this cohort that vary between people, a column with one value carries no information
+    # the covariates of this cohort that vary between people
+    # a column with only one value carries no information
     cols = [CLINICAL_COLUMNS[c] for c in lb.cohort_table()[cohort]["clinical"]]
     cols = [c for c in cols if c in labels.columns and labels[c].notna().all() and labels[c].nunique() > 1]
     return labels[cols], cols
 
 
 def logit(p):
+    # log odds, with p kept away from 0 and 1
     p = np.clip(np.asarray(p, dtype=float), 1e-6, 1 - 1e-6)
     return np.log(p / (1 - p))
 
 
 def run_block(task):
     # one regime and one feature set, the source model and every target of that regime
-    # every random step has its own seed, so the blocks give the same numbers in any order and on any worker
+    # every random step has its own seed
+    # so the blocks give the same numbers in any order and on any worker
     regime, fs = task
     cfg = lb.settings()
     spec = cfg["regimes"][regime]
@@ -46,8 +50,8 @@ def run_block(task):
     targets = targets.loc[targets["regime"] == regime]
     out = {"perf": [], "clinical": [], "model": [], "weights": [], "pred": [], "null": [], "log": []}
 
-    ################## clinical model of the source and every target, cross validated inside the cohort ##################
-    # the folds depend on the cohort and not on the regime,
+    ################## clinical model, cross validated inside each cohort ##################
+    # the seed of the folds comes from the cohort and not from the regime
     # so a cohort with the same people in two regimes gets the same predictions in both
     clinical = {}
     for cohort in [source] + targets["cohort"].tolist():
@@ -108,8 +112,8 @@ def run_block(task):
                         "clinical_auroc_hi": csc["auroc_hi"], "clinical_auprc": csc["auprc"],
                         "clinical_brier": csc["brier"], "clinical_fitted_auroc": lb.roc_auc_score(yt, p_fit)})
             row.update(lb.compare_predictions(yt, p, p_clin, n_boot, lb.seed_for("compare", regime, fs, t.cohort)))
-            # the frozen score added to the clinical covariates, cross validated on the same folds as the clinical model,
-            # so the two differ only by the frozen score
+            # the clinical covariates plus the frozen score, cross validated on the same folds as the clinical model
+            # so the two models differ only by the frozen score
             both = np.column_stack([Xc.to_numpy(dtype=float), logit(p)])
             p_comb = lb.cv_logistic(both, yt, c_clin, lb.seed_for("clinical_cv", t.cohort))
             comb = lb.compare_predictions(yt, p_comb, p_clin, n_boot, lb.seed_for("combined", regime, fs, t.cohort))
@@ -117,6 +121,7 @@ def run_block(task):
                         "combined_delta_auroc": comb["delta_auroc"], "combined_delta_auroc_lo": comb["delta_auroc_lo"],
                         "combined_delta_auroc_hi": comb["delta_auroc_hi"], "combined_delong_p": comb["delong_p"]})
         out["clinical"].append(row)
+        # the predictions for every person, which the later stages read
         out["pred"].append(pd.DataFrame({
             "regime": regime, "feature_set": fs, "target": t.cohort, "subject": lt.index, "label": yt,
             "p_signature": p, "p_clinical": p_clin if p_clin is not None else np.nan,
@@ -132,7 +137,8 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     ################## one block per regime and feature set ##################
-    # the gene level blocks take most of the time, the elastic net is fitted about 250 times in each
+    # the gene level blocks take most of the time
+    # the elastic net is fitted 1,066 times in each, 1,025 of them in the nested cross validation
     tasks = [(regime, fs) for regime in lb.settings()["regimes"] for fs in lb.FEATURE_SETS]
     if args.jobs > 1:
         with ProcessPoolExecutor(max_workers=args.jobs) as pool:
@@ -154,6 +160,7 @@ if __name__ == "__main__":
         return [row for b in blocks for row in b[key]]
 
     perf = pd.DataFrame(gather("perf"))
+    # q values over all the scores of each table
     perf["perm_q"] = lb.bh_adjust(perf["perm_p"])
     clin = pd.DataFrame(gather("clinical"))
     for col in ["delong_p", "combined_delong_p"]:
@@ -163,6 +170,7 @@ if __name__ == "__main__":
     lb.write_csv(clin, "clinical_comparison.csv")
     lb.write_csv(pd.DataFrame(gather("model")), "source_models.csv")
     weights = pd.DataFrame(gather("weights"))
+    # rank every module by its absolute weight inside its model
     weights["abs_rank"] = weights.groupby(["regime", "feature_set"])["weight"].transform(
         lambda s: s.abs().rank(ascending=False, method="first"))
     lb.write_csv(weights, "module_weights.csv")

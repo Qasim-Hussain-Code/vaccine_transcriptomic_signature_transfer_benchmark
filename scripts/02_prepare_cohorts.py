@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 # read the GEO files of every cohort, put the expression on genes and work out the response labels
-# writes one folder per cohort to data/processed/ and the sample, subject and exclusion tables to results/
-# the sample and subject counts are checked against config/cohorts.yaml, and the stage stops if they differ
+# write one folder per cohort to data/processed/
+# and the tables of samples, cohorts, gene mapping and exclusions to results/
+# the numbers of samples, subjects and labelled subjects are checked against config/cohorts.yaml
+# if any of them differs, the stage stops
 #
 # usage:
 #   python scripts/02_prepare_cohorts.py
@@ -20,7 +22,8 @@ CFG = lb.settings()
 COHORTS = lb.cohort_table()
 ANNOT = {"GPL6244": "GPL6244.annot.gz", "GPL13158": "GPL13158.annot.gz",
          "GPL570": "GPL570.annot.gz", "GPL10558": "GPL10558.annot.gz"}
-# the days any regime needs, samples from other days are not used
+# the days that any regime needs
+# samples from other days are not used
 DAYS_USED = sorted({0} | {int(r["day"]) for r in CFG["regimes"].values()})
 
 
@@ -37,16 +40,19 @@ def titer_value(x):
 
 
 def median_split(values):
-    # high responder when strictly above the median, the median itself counts as low
+    # high responder when strictly above the median
+    # a value at the median counts as low
     v = pd.Series(values, dtype=float)
     return (v > v.median()).astype(float).where(v.notna())
 
 
 ################## one reader per cohort ##################
-# each reader returns the samples (one row per GEO sample) and the subjects (one row per person)
+# each reader returns the samples, one row per GEO sample, and the subjects, one row per person
 def read_chi(cfg, s):
+    # the subject and the day come from the sample characteristics in GEO
     s = s.assign(subject=s["individual id"].astype(str),
                  day=pd.to_numeric(s["sample collection time"].str.extract(r"\(day(-?\d+)\)")[0]))
+    # titers on day 0 and day 70, one column per strain
     fields = cfg["titer_fields"]
     tit = s[fields].apply(lambda col: col.map(titer_value))
     tit[["subject", "day"]] = s[["subject", "day"]]
@@ -55,6 +61,8 @@ def read_chi(cfg, s):
     first = s.drop_duplicates("subject").set_index("subject")
     subj = pd.DataFrame(index=first.index)
     both = d0.index.intersection(d70.index)
+    # the response is the largest log2 fold change over the strains
+    # the baseline titer is the mean log2 titer on day 0
     subj["response"] = np.log2(d70.loc[both] / d0.loc[both]).max(axis=1)
     subj["baseline_titer"] = np.log2(d0).mean(axis=1)
     subj["age"] = pd.to_numeric(first["age"])
@@ -65,9 +73,12 @@ def read_chi(cfg, s):
 
 
 def read_emory(cfg, s):
+    # a GEO matrix can hold more than one group, the 2008 one also has the LAIV group
+    # the start of the sample title picks our cohort
     s = s.loc[s["title"].str.startswith(cfg["title_prefix"])].copy()
     s["subject"] = s["subject id"].astype(str)
     s["day"] = pd.to_numeric(s["time point"].str.replace("D", "", regex=False))
+    # HAI titers on day 0 and day 28, for the strains that have values in this cohort
     d0_cols = [c for c in s.columns if c.startswith("hai titer (day 0)") and s[c].notna().any()]
     d28_cols = [c.replace("(day 0)", "(day 28)") for c in d0_cols]
     first = s.drop_duplicates("subject").set_index("subject")
@@ -75,6 +86,8 @@ def read_emory(cfg, s):
     t28 = first[d28_cols].apply(lambda col: col.map(titer_value))
     t28.columns = t0.columns
     subj = pd.DataFrame(index=first.index)
+    # the response is the largest log2 fold change over the strains
+    # the baseline titer is the mean log2 titer on day 0
     subj["response"] = np.log2(t28 / t0).max(axis=1)
     subj["baseline_titer"] = np.log2(t0).mean(axis=1)
     subj["label"] = median_split(subj["response"])
@@ -86,9 +99,11 @@ def read_yale(cfg, s):
     s = s.assign(subject=s["title"].str.split("_").str[0], day=pd.to_numeric(s["blood draw date"]))
     first = s.drop_duplicates("subject").set_index("subject")
     subj = pd.DataFrame(index=first.index)
-    # the authors' groups are the label, there is no titer in GEO to split on
+    # the responder groups of the authors are the label
+    # there is no titer in GEO to split on
     subj["label"] = first["phenotype"].map({"R": 1.0, "NR": 0.0})
     subj["response"] = subj["label"]
+    # older is 1 for the age groups the authors call old and frail
     subj["older"] = first["age group"].isin(["Old", "Frail"]).astype(float)
     subj["age_group"] = first["age group"]
     subj["phenotype"] = first["phenotype"]
@@ -105,7 +120,8 @@ def read_yf(cfg, s):
     subj = pd.DataFrame(index=first.index)
     subj["trial"] = first["trial"]
     subj["response"] = pd.to_numeric(first["Neuralizing Antibody Titer"])
-    # the two trials are on different scales, so the median split is made inside each trial
+    # the titers of the two trials sit on different ranges
+    # so we split at the median inside each trial
     subj["label"] = subj.groupby("trial")["response"].transform(median_split)
     subj["no_label_reason"] = np.where(subj["label"].isna(), "no neutralizing titer in GEO", "")
     return s, subj
@@ -113,16 +129,19 @@ def read_yf(cfg, s):
 
 def read_mrna(cfg, s):
     s = s.assign(subject=s["pt_id"].astype(str))
-    # the authors pooled day 1 and day 2 after the first dose, we use that sample as day 1
+    # after each dose the authors took the next sample on day 1 or day 2, and a few people have both
+    # we count day 2 as day 1 and day 23 as day 22
     actual = {"BL": 0, "Day1": 1, "Day2": 2, "Day7": 7, "Day21": 21, "Day22": 22, "Day23": 23, "Day28": 28}
     s["day_actual"] = s["day"].map(actual)
     s["day"] = s["day_actual"].replace({2: 1, 23: 22})
+    # the titers come from the Source Data of Fig. 1b of the paper
     tit = pd.read_excel(lb.download_file(cfg["titers"]), sheet_name=cfg["titer_sheet"])
     tit = tit.loc[pd.to_numeric(tit["PID"], errors="coerce").notna()].copy()
     tit["subject"] = "PID" + pd.to_numeric(tit["PID"]).astype(int).astype(str)
     tit = tit.drop_duplicates("subject").set_index("subject")
     first = s.drop_duplicates("subject").set_index("subject")
     subj = pd.DataFrame(index=first.index)
+    # the response is the titer on day 42, 21 days after the second dose
     subj["response"] = pd.to_numeric(tit["D_42"], errors="coerce").reindex(subj.index)
     subj["baseline_titer"] = np.log2(pd.to_numeric(tit["D_0"], errors="coerce")).reindex(subj.index)
     subj["day21_titer"] = pd.to_numeric(tit["D_21"], errors="coerce").reindex(subj.index)
@@ -138,16 +157,19 @@ READERS = {"chi": read_chi, "emory": read_emory, "yale": read_yale, "yf": read_y
 
 ################## expression on genes ##################
 def to_log2(expr, cohort):
-    # GEO matrices are mostly on the log2 scale already, a 99th percentile above 50 means they are not
+    # most GEO matrices are on the log2 scale already
+    # a 99th percentile above 50 means this one is not
     q99 = float(np.nanpercentile(expr.to_numpy(), 99))
     if q99 > 50:
-        lb.say(STAGE, f"{cohort}: values look linear (99th percentile {q99:.0f}), taking log2")
+        lb.say(STAGE, f"{cohort}: the values are not on the log2 scale (99th percentile {q99:.0f}), so we take log2")
         return np.log2(expr.clip(lower=1.0)), True
     return expr, False
 
 
 def microarray_genes(cohort, cfg, expr, genes):
     expr, logged = to_log2(expr, cohort)
+    # the yellow fever platform names its probes after UniGene clusters
+    # the other platforms come with a GEO annotation file
     if cfg["platform"] == "GPL7567":
         probe_map = lb.unigene_to_genes(lb.download_file("gene2unigene"), expr.index, genes)
     else:
@@ -161,13 +183,16 @@ def microarray_genes(cohort, cfg, expr, genes):
 def rnaseq_genes(cfg, s, genes):
     counts = pd.read_csv(lb.download_file(cfg["counts"]), compression="gzip")
     names = counts.pop("gene_names").astype(str)
+    # the count table names the samples by their GEO title
     title_to_gsm = dict(zip(s["title"], s["gsm"]))
     counts = counts[[c for c in counts.columns if c in title_to_gsm]].rename(columns=title_to_gsm)
     # the library size counts every row, also the genes we cannot place
     lib_size = counts.sum(axis=0)
     gid = names.map(lambda n: genes.from_symbol(n))
     placed = counts.loc[gid.notna().values]
+    # rows that land on the same gene are added up
     summed = placed.groupby(gid.loc[gid.notna()].values).sum()
+    # log2 of the counts per million, plus 1
     g = np.log2(summed / lib_size * 1e6 + 1.0)
     info = {"probes": len(counts), "probes_on_one_gene": int(gid.notna().sum()), "genes": len(g), "log2_taken": True}
     return g, info
@@ -177,7 +202,7 @@ def rnaseq_genes(cfg, s, genes):
 def sample_qc(g):
     # correlation of each sample with the median profile of its cohort
     # turned into a z score with the median and the median absolute deviation
-    # the deviation has a floor (qc_mad_floor in config/analysis.yaml), see the note there
+    # the deviation never goes below qc_mad_floor, see the note in config/analysis.yaml
     m = g.dropna()
     med = m.median(axis=1)
     r = m.apply(lambda col: np.corrcoef(col, med)[0, 1])
@@ -186,7 +211,7 @@ def sample_qc(g):
     return r, z
 
 
-################## main ##################
+################## read every cohort ##################
 genes = lb.GeneMap(lb.download_file("Homo_sapiens.gene_info.gz"))
 lb.say(STAGE, f"{len(genes.id2sym)} current human gene ids in the NCBI gene table")
 
@@ -201,13 +226,15 @@ for order, (cohort, cfg) in enumerate(COHORTS.items()):
         s["day_actual"] = s["day"]
     s = s.reset_index(drop=True)
 
-    # every count is checked against config/cohorts.yaml before anything else is done
+    # compare the counts with config/cohorts.yaml
+    # a difference stops the stage once every cohort has been read
     found = {"expected_samples": len(s), "expected_subjects": s["subject"].nunique(),
              "expected_labelled": int(subj["label"].notna().sum())}
     for key, value in found.items():
         if int(cfg[key]) != value:
             problems.append(f"{cohort}: {key} is {value} in GEO and {cfg[key]} in config/cohorts.yaml")
 
+    # expression on genes, from counts for the RNA-seq cohort and from probes for the microarrays
     if cfg["parser"] == "mrna":
         g, info = rnaseq_genes(cfg, s, genes)
     else:
@@ -228,7 +255,7 @@ for order, (cohort, cfg) in enumerate(COHORTS.items()):
     s["used"] = s["reason"] == ""
 
     # technical replicates of the same person and day are averaged on the log2 scale
-    # if a person has samples from two actual days in one regime day, the earlier day is kept
+    # a person with samples from two actual days in one regime day keeps the earlier day
     use = s.loc[s["used"]].copy()
     first_day = use.groupby(["subject", "day"])["day_actual"].transform("min")
     later = use.index[use["day_actual"] != first_day]
@@ -243,7 +270,7 @@ for order, (cohort, cfg) in enumerate(COHORTS.items()):
     keys["n_arrays"] = n_arrays.loc[keys.index]
     keys.index.name = "sample_key"
 
-    # subjects with a label, the reason for the others
+    # write the expression, the samples and the subjects of this cohort to data/processed/
     subj.index.name = "subject"
     subj = subj.reset_index()
     out_dir = os.path.join(lb.PROCESSED_DIR, cohort)
@@ -252,6 +279,7 @@ for order, (cohort, cfg) in enumerate(COHORTS.items()):
     keys.reset_index().to_csv(os.path.join(out_dir, "samples.csv"), index=False, lineterminator="\n")
     subj.to_csv(os.path.join(out_dir, "subjects.csv"), index=False, lineterminator="\n")
 
+    # count the samples and subjects we leave out, with their reasons
     for reason, n in s.loc[~s["used"], "reason"].value_counts().items():
         exclusion_rows.append({"cohort": cohort, "geo": cfg["geo"], "level": "sample", "reason": reason, "n": int(n)})
     for reason, n in subj.loc[subj["label"].isna(), "no_label_reason"].value_counts().items():
@@ -262,6 +290,7 @@ for order, (cohort, cfg) in enumerate(COHORTS.items()):
                                "reason": f"technical replicate arrays averaged into {n_rep} samples (kept)",
                                "n": int(keys["n_arrays"].sum() - len(keys))})
 
+    # one row per cohort for results/cohort_manifest.csv
     lab = subj.loc[subj["label"].notna()]
     manifest_rows.append({
         "order": order, "cohort": cohort, "display": cfg["display"], "vaccine_group": cfg["vaccine_group"],
@@ -290,6 +319,7 @@ for item in lb.read_yaml("cohorts.yaml")["excluded"]:
     exclusion_rows.append({"cohort": "not included", "geo": item["geo"], "level": "cohort",
                            "reason": " ".join(str(item["reason"]).split()), "n": item["samples"]})
 
+################## tables ##################
 samples = pd.concat(sample_rows, ignore_index=True)
 cols = ["cohort"] + [c for c in samples.columns if c != "cohort"]
 lb.write_csv(samples[cols], "samples.csv")

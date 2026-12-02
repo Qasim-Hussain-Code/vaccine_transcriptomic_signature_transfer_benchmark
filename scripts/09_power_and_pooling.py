@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 # work out how large a transfer each target could have shown, and take the targets of one kind together
-# the first table gives, for the number of high and low responders of every target, the AUROC a frozen score needs
-# for a one sided p of 0.05, and the true AUROC that reaches the p values of stage 04 in 80% of cohorts of that size
-# the second table averages the AUROC over the influenza targets of a regime and over its heterologous targets,
-# with the bootstrap of stage 04 and new label permutations averaged draw by draw over the targets
+# the first table looks at every target on its own, with its numbers of high and low responders
+# it gives the AUROC a frozen score needs for a one sided p of 0.05
+# and the true AUROC that gets there in 80% of cohorts of that size, with the permutation test of stage 04
+# it does the same at the stricter level a score needs to hold up after the correction
+# the second table averages the AUROC over the influenza targets of a regime and over its heterologous targets
+# the bootstrap draws of stage 04 and new label permutations are averaged over the targets draw by draw
 #
 # usage:
 #   python scripts/09_power_and_pooling.py
@@ -24,7 +26,8 @@ ALPHA = 0.05
 POWER = 0.8
 N_SIM = 20000
 GRID = np.round(np.arange(0.5, 1.0, 0.005), 3)
-# the pooled means get more permutations than one target in stage 04, so their p values move less from seed to seed
+# the pooled means get more permutations than a single target in stage 04
+# so their p values move less from one seed to the next
 N_POOLED_PERM = 20000
 
 
@@ -46,8 +49,8 @@ def u_tail(n1, n0):
 
 def rejection_chance(tail, alpha, n_perm):
     # for every possible U, the chance that the permutation test of stage 04 gives p of alpha or below
-    # with n_perm draws the p value is (1 + k) / (1 + n_perm), where k draws reach the observed AUROC,
-    # and k follows a binomial distribution with the exact tail chance of the observed U
+    # with n_perm draws the p value is (1 + k) / (1 + n_perm), where k draws reach the observed AUROC
+    # k follows a binomial distribution with the exact tail chance of the observed U
     k_max = int(np.floor(alpha * (1 + n_perm) - 1 + 1e-9))
     if k_max < 0:
         return np.zeros(len(tail))
@@ -56,7 +59,8 @@ def rejection_chance(tail, alpha, n_perm):
 
 def auroc_for_power(n1, n0, reject, seed):
     # the smallest true AUROC at which the test gives a low enough p in 80% of simulated cohorts of this size
-    # scores are normal with the same spread in both groups, so a true AUROC A means a shift of sqrt(2) * z(A)
+    # the scores are normal with the same spread in both groups
+    # a true AUROC A then means a shift of sqrt(2) * z(A) between the groups
     # the same random numbers are used for every A, which keeps the power curve from going down by chance
     rng = np.random.default_rng(seed)
     high = rng.standard_normal((N_SIM, n1))
@@ -70,6 +74,7 @@ def auroc_for_power(n1, n0, reject, seed):
     return np.nan
 
 
+# the frozen scores of stage 04 and the pairs that were scored
 perf = pd.read_csv(os.path.join(lb.RESULTS_DIR, "transfer_performance.csv"))
 pairs = lb.scored_pairs()
 n_boot, n_perm = int(CFG["bootstrap"]), int(CFG["permutations"])
@@ -100,10 +105,10 @@ for r in detect.itertuples(index=False):
                   f"a true AUROC of {r.auroc_80_power:.3f} gets there 80% of the time")
 
 ################## the targets of one kind taken together ##################
-# the bootstrap draws of stage 04 come back exactly when its seeds are used on the same predictions,
-# so every target keeps its own draws and the mean over the targets is taken draw by draw
+# with the seeds of stage 04 on the same predictions we get the bootstrap draws of stage 04 back exactly
+# every target keeps its own draws, and we take the mean over the targets draw by draw
 # the targets are different people, so their draws are independent and the mean of the draws is a draw of the mean
-# the label permutations are drawn again, more of them, and averaged over the targets in the same way
+# the label permutations are drawn again, more of them this time, and averaged over the targets the same way
 pred = pd.read_csv(os.path.join(lb.PREDICTIONS_DIR, "transfer_predictions.csv"), dtype={"subject": str})
 pooled = []
 for (regime, role, fs), grp in perf.groupby(["regime", "role", "feature_set"], sort=False):

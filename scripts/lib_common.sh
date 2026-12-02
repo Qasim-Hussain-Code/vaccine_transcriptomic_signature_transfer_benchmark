@@ -9,8 +9,9 @@ SCRIPTS_DIR="${REPO_DIR}/scripts"
 LOG_DIR="${REPO_DIR}/logs"
 
 ################## find python ##################
-# the --python option wins, then python3, then python
-# on Windows python3 can be a shortcut to the app store that does not run, so we try each one
+# we try the --python option first, then python3, then python
+# on Windows python3 can be a shortcut to the app store that does not run
+# so we test each one and take the first that works
 vtsb_python() {
     local want="${1:-}" p
     for p in "$want" python3 python; do
@@ -26,7 +27,8 @@ vtsb_python() {
 
 ################## finished stages ##################
 # a finished stage leaves logs/<stage>.done and is skipped on the next run
-# once one stage has run again, every stage after it runs again too, because it reads what the earlier one wrote
+# once one stage has run again, every stage after it runs again too
+# the later stages read what the earlier ones wrote
 vtsb_stamp() { echo "${LOG_DIR}/${1}.done"; }
 
 VTSB_RAN_ONE=0
@@ -35,14 +37,17 @@ VTSB_RAN_ONE=0
 run_stage() {
     local num="$1" stage="$2"
     shift 2
+    # the stages before --from are left out
+    # the 10# is there because bash reads 08 and 09 as octal numbers
     (( 10#$num >= 10#$FROM )) || return 0
     local stamp
     stamp="$(vtsb_stamp "$stage")"
+    # with --force, or once an earlier stage has run again, we delete the old stamp
     if [[ "$FORCE" == "1" || "$VTSB_RAN_ONE" == "1" ]]; then
         rm -f "$stamp"
     fi
     if [[ -f "$stamp" ]]; then
-        echo "[${stage}] already finished on $(cat "$stamp"), skipping (use --force to run it again)"
+        echo "[${stage}] already finished on $(cat "$stamp"), so we skip it (use --force to run it again)"
         return 0
     fi
     echo "[${stage}] started $(date -Iseconds)"
@@ -54,6 +59,7 @@ run_stage() {
         echo "[error] ${stage} stopped, the full output is in logs/${stage}.log" >&2
         exit 1
     fi
+    # the stamp holds the time the stage finished
     date -Iseconds > "$stamp"
     VTSB_RAN_ONE=1
     vtsb_write_summary

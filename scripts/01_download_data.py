@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # download every file listed in config/sources.tsv into data/download/
-# files that are already there are kept, so you can stop this stage and start it again
+# files that are already there are kept
+# so you can stop this stage and start it again
 # the size and md5 of every file go to results/data_provenance.csv
 #
 # usage:
@@ -21,9 +22,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lib_bench as lb
 
 STAGE = "01_download_data"
-# on our connection NCBI answered 403 to the default name of the requests library, so we send our own
+# on our connection NCBI answered 403 to the default user agent of the requests library
+# so we send our own
 HEADERS = {"User-Agent": "vaccine-signature-benchmark/1.0"}
 
+################## read the options ##################
 parser = argparse.ArgumentParser(description="download the public files of the benchmark")
 parser.add_argument("--force", action="store_true", help="download every file again")
 parser.add_argument("--only", default="", help="comma separated source_id values of config/sources.tsv, the default is all of them")
@@ -32,9 +35,10 @@ args = parser.parse_args()
 
 def fetch(url, path, tries=6):
     # we write to a .part file and rename it at the end, so a broken download never looks finished
-    # the process id in its name lets two copies of this stage run side by side without writing into one file
-    # NCBI drops slow connections now and then, and answers 403 for a while when a computer asks too often
-    # so we wait one minute after the first failure and twice as long after each next one
+    # the process id in the name keeps two copies of this stage from writing into the same file
+    # NCBI drops slow connections now and then
+    # it also answers 403 for a while when one computer asks too often
+    # so we wait one minute after the first failure and twice as long after every further failure
     part = f"{path}.{os.getpid()}.part"
     for attempt in range(1, tries + 1):
         try:
@@ -55,6 +59,7 @@ def fetch(url, path, tries=6):
 
 
 ################## download ##################
+# download what is missing, or every file with --force
 os.makedirs(lb.DOWNLOAD_DIR, exist_ok=True)
 src = lb.sources()
 wanted = [x.strip() for x in args.only.split(",") if x.strip()]
@@ -77,14 +82,18 @@ for item in src.itertuples(index=False):
         time.sleep(5)
     else:
         lb.say(STAGE, f"{item.file} is already there")
-    # with --only the other files may not be there yet, they are left out of the table until they are
+    # with --only the other files may not be there yet
+    # they stay out of the table until they are downloaded
     if not os.path.exists(path):
         missing.append(item.file)
         continue
     size = os.path.getsize(path)
     md5 = lb.md5sum(path)
-    # an expected md5 in config/sources.tsv is checked, a different one is reported but does not stop the run
-    # GEO rebuilds its matrix files from time to time and the NCBI gene table changes every day
+    # when config/sources.tsv has an md5 column, every file is checked against it
+    # a different md5 is reported but does not stop the run
+    # our sources.tsv has no md5 column, because GEO rebuilds its matrix files from time to time
+    # and the NCBI gene table changes every day
+    # the md5 of every file we used goes to results/data_provenance.csv instead
     expected = getattr(item, "md5", None)
     if isinstance(expected, str) and expected and expected != md5:
         lb.say(STAGE, f"warning, {item.file} has md5 {md5} and config/sources.tsv expects {expected}")

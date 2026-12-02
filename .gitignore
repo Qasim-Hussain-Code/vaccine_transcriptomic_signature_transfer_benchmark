@@ -19,7 +19,8 @@ GSE*/
 *.npz
 
 # stage output and stamps
-# the time and memory tables and the package versions are tracked because the README quotes them
+# the time and memory tables, the package versions and the machine table are tracked
+# the README quotes them
 logs/*.log
 logs/*.done
 logs/*.tmp

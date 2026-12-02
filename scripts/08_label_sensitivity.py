@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 # repeat the frozen transfer with response labels that do not lean on the baseline titer
-# a fold change tends to be small when the titer was already high before vaccination,
+# a fold change tends to be small when the titer was already high before vaccination
 # so the median split of stage 02 partly sorts people by their baseline titer
-# here the response value is first corrected for the baseline titer with a straight line fitted inside each cohort,
-# and the high responders are the people above the median of what is left
-# only cohorts whose baseline titer varies get new labels (CHI 2009 and the Emory cohorts), the others keep theirs
-# every random step uses the seed of the same step in stage 04, so the two runs differ only in the labels
+# here we first correct the response value for the baseline titer, with a straight line fitted inside each cohort
+# the high responders are then the people above the median of what is left
+# only the cohorts whose baseline titer varies get new labels, CHI 2009 and the two Emory cohorts
+# the other cohorts keep their labels
+# every random step uses the seed of the same step in stage 04
+# so the two runs differ only in the labels
 #
 # usage:
 #   python scripts/08_label_sensitivity.py
@@ -33,6 +35,7 @@ def adjusted_labels(cohort):
     out["adjusted"] = out["label"]
     info = {"cohort": cohort, "labelled": len(subj), "corrected": False, "slope": np.nan}
     if "baseline_titer" in subj.columns and subj["baseline_titer"].nunique() > 1:
+        # a straight line of the response on the baseline titer, then a median split of what is left
         x = subj["baseline_titer"].to_numpy(dtype=float)
         design = np.column_stack([np.ones(len(x)), x])
         resp = subj["response"].to_numpy(dtype=float)

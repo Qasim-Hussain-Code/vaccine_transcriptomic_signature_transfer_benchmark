@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-# leakage audit, the frozen transfer of stage 04 set against a naive pipeline that normalizes source and target together
-# the naive pipeline puts the samples of both cohorts through one quantile normalization and then ComBat,
-# once with the cohort as the only batch term and once with the response label kept as a covariate,
-# which is how ComBat is often run to protect the biology, and which hands the target labels to the features
+# compare the frozen transfer of stage 04 with a naive pipeline that normalizes source and target together
+# the naive pipeline puts the samples of both cohorts through one quantile normalization and then ComBat
+# ComBat runs once with the cohort as the only batch term and once with the response label kept as a covariate
+# keeping the label is a common way to protect the biology, but here it hands the target labels to the features
 #
 # usage:
 #   python scripts/06_leakage_audit.py
@@ -33,7 +33,8 @@ def log2_samples(cohort, universe):
 
 def pooled_features(parts, day, arm, mats):
     # parts holds (expression, samples, labels) of the source and of the target
-    # sample keys get the name of their side in front, so two cohorts can never share a key
+    # every sample key gets the name of its side in front
+    # so two cohorts can never share a key
     keys, renamed = [], {}
     for name, (expr, smp, lab) in parts.items():
         need = smp.loc[smp["subject"].isin(lab["subject"]) & smp["day"].isin({0, day})]
@@ -41,10 +42,12 @@ def pooled_features(parts, day, arm, mats):
         e.columns = [f"{name}|{k}" for k in e.columns]
         keys.append(e)
         renamed[name] = smp.assign(sample_key=name + "|" + smp["sample_key"])
+    # one quantile normalization over the samples of both cohorts
     pooled = pd.concat(keys, axis=1)
     qn = pd.DataFrame(lb.quantile_normalize(pooled.to_numpy(dtype=float)), index=pooled.index, columns=pooled.columns)
 
-    # one row per subject, day 0 or the change from day 0, then ComBat over the subjects of both cohorts
+    # one row per subject, day 0 itself or the change from day 0
+    # then ComBat over the subjects of both cohorts
     subj_tables, subj_batch, subj_label = [], [], []
     for name, (expr, smp, lab) in parts.items():
         f = lb.subject_features(qn, renamed[name], lab["subject"].tolist(), day)
@@ -86,10 +89,11 @@ def run_pair(task):
         feats, batch = pooled_features(parts, day, arm, mats)
         for fs in lb.FEATURE_SETS:
             X = feats[fs]
-            # the seed of the frozen source model of stage 04, so both get the same folds when they pick C
-            # and the two scores differ only by how the features were normalized
+            # the seed of the frozen source model of stage 04, so both pick C on the same folds
+            # the two scores then differ only in how the features were normalized
             model = lb.SourceModel(fs, lb.seed_for("source_model", regime, fs)).fit(X[batch == "source"], ys)
             p_pool = model.predict(X[batch == "target"])
+            # the frozen predictions of stage 04 for the same people
             ref = strict.loc[(strict["regime"] == regime) & (strict["feature_set"] == fs) & (strict["target"] == target)]
             ref = ref.set_index("subject").loc[parts["target"][2]["subject"]]
             sc = lb.score_predictions(yt, p_pool, n_boot, lb.seed_for("leakage_boot", regime, fs, target, arm))
@@ -125,9 +129,11 @@ if __name__ == "__main__":
             lb.say(STAGE, f"{task[0]} {task[1]}: done, {time.time() - t0:.0f} s so far")
 
     res = pd.DataFrame(rows)
-    # each pooled arm asks its own question, so the correction runs over the 36 scores of one arm
+    # each pooled arm asks its own question
+    # so the correction runs over the 36 scores of one arm
     res["delong_q"] = res.groupby("arm")["delong_p"].transform(lambda s: lb.bh_adjust(s.to_numpy()))
     lb.write_csv(res, "leakage_audit.csv")
+    # one line per arm and feature set
     summary = res.groupby(["arm", "feature_set"]).agg(
         pairs=("inflation", "size"), mean_strict=("strict_auroc", "mean"), mean_pooled=("pooled_auroc", "mean"),
         mean_inflation=("inflation", "mean"), min_inflation=("inflation", "min"),
